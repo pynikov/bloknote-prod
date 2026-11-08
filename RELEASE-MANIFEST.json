@@ -36,7 +36,7 @@
     {
       "path": "README.md",
       "bytes": 48764,
-      "sha256": "7465a6256415f343a82dc76d5319e1deeda4fee7464b63c9a7baf37df4d14b7e"
+      "sha256": "2c60a40721b23044426aa947ceffa9368eaaf7f8a905d703be367c957595f66a"
     },
     {
       "path": "SECURITY.md",
@@ -141,17 +141,17 @@
     {
       "path": "docs/DIRECTORY_CATALOG.md",
       "bytes": 3191,
-      "sha256": "5dce64f78198bc16931ca3edc18d111d25e6279b0fb512556c7fe7af1162b2c9"
+      "sha256": "ddd48c2dcc482472e195d1d8481a4f0a0b5cfae6d8b5a0d61a22c9da483f1203"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "bytes": 35867,
-      "sha256": "635f36b4bea263ca6699ce2c0d81919d573b933f62186e844b9a8df757b0060f"
+      "bytes": 36191,
+      "sha256": "3b3a0cfbe3d4e6e6c76d2dcca485219ee7914efb571a0b78dd2840718dcc982c"
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 745,
-      "sha256": "b82d2f296a51a5dbd65cda4eb26686e174e6846864522d909089abe6459ecc7f"
+      "bytes": 1694,
+      "sha256": "284be4cbb40481e30f90f6a4d8b0a00efd067ba75083d100a220a22cb8800bad"
     },
     {
       "path": "docs/INSTALLATION.md",
@@ -170,8 +170,8 @@
     },
     {
       "path": "docs/REPOSITORY_INVENTORY.json",
-      "bytes": 31678,
-      "sha256": "e04bb95e7f07205ca72530e84bd2ee82faaea28ee052968f75fb909e7bf93bca"
+      "bytes": 31918,
+      "sha256": "cfb9f31781a674dfad18366d684fe9c70dd21d832de0144179eb03ae1fd0f6fe"
     },
     {
       "path": "docs/SCREEN_COVERAGE.md",
@@ -201,7 +201,7 @@
     {
       "path": "docs/assets/readme-structure.svg",
       "bytes": 4379,
-      "sha256": "510c946ff68cfc7af0074c841a2524e30dba32f177861364b21aa74141093cf7"
+      "sha256": "66f474d3d58a099ab7e9acf37cfbaa0b48b52cd7009002415a24b72d667e96d1"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -709,6 +709,11 @@
       "sha256": "ee0e67885893d4b8fa7ad5eca0b75c689dab7374abe9228f101283ae0e693ac2"
     },
     {
+      "path": "web/assets/css/demo-presentation.css",
+      "bytes": 3743,
+      "sha256": "5085999668944b15e8a79f8b1c469e20abe6f92c41087612ea5408deebc7ccf8"
+    },
+    {
       "path": "web/assets/css/demo-rail.css",
       "bytes": 4534,
       "sha256": "1ed80a8df51c4311d495ebdb72c866d8311ca1818fa49bd78eff02f4c9362b76"
@@ -979,6 +984,11 @@
       "sha256": "1561f044cf1c799d7c8557207997e9666058e79c5a6c1b2d26cba4988e32bfd4"
     },
     {
+      "path": "web/assets/js/demo-presentation.js",
+      "bytes": 2104,
+      "sha256": "90555d7acc9c248f1a26d7388e5ec88ab00658c3704cd2816baa1c2011b6bb3d"
+    },
+    {
       "path": "web/assets/js/demo-rail.js",
       "bytes": 893,
       "sha256": "93e5d8a86f61898b73dc262abb450571f2632346be469cceca222a8d0c3d8ad4"
@@ -1080,8 +1090,8 @@
     },
     {
       "path": "web/index.php",
-      "bytes": 15017,
-      "sha256": "c7a8f078692a550b4dc8433ba293dc68d32203b4d37fa4a38a1a85b1300c139a"
+      "bytes": 15081,
+      "sha256": "71471124a9df534d720ae8a5649f45cfdf6f9cbd94b2d1eac9752d3dcc00c104"
     },
     {
       "path": "web/login.php",
@@ -1120,8 +1130,8 @@
     },
     {
       "path": "web/templates/header.php",
-      "bytes": 6947,
-      "sha256": "5aadadc515ce59dde7553d6bf31e452c72cb96afddf9225adc8caa57d7aebc10"
+      "bytes": 9930,
+      "sha256": "68cfd199f3178490b3598e503033f24229ded2765bfb843c93b56935441ce0df"
     },
     {
       "path": "web/templates/sidebar.php",

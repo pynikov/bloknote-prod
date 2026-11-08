@@ -3,7 +3,7 @@
 Прямые количества учитывают только непосредственных детей каталога; рекурсивные включают его поддерево. Корень показан отдельно.
 
 <table width="100%"><thead><tr><th width="550">Каталог</th><th width="150">Файлов напрямую</th><th width="150">Подкаталогов напрямую</th><th width="150">Файлов рекурсивно</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td><td>236</td></tr>
+<tr><td><code>.</code></td><td>10</td><td>7</td><td>238</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td><td>1</td></tr>
 <tr><td><code>.github/workflows</code></td><td>1</td><td>0</td><td>1</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td></tr>
@@ -23,12 +23,12 @@
 <tr><td><code>screenshots/public</code></td><td>12</td><td>0</td><td>12</td></tr>
 <tr><td><code>screenshots/user</code></td><td>11</td><td>0</td><td>11</td></tr>
 <tr><td><code>tools</code></td><td>7</td><td>0</td><td>7</td></tr>
-<tr><td><code>web</code></td><td>12</td><td>6</td><td>113</td></tr>
+<tr><td><code>web</code></td><td>12</td><td>6</td><td>115</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td><td>5</td></tr>
-<tr><td><code>web/assets</code></td><td>0</td><td>4</td><td>75</td></tr>
-<tr><td><code>web/assets/css</code></td><td>26</td><td>0</td><td>26</td></tr>
+<tr><td><code>web/assets</code></td><td>0</td><td>4</td><td>77</td></tr>
+<tr><td><code>web/assets/css</code></td><td>27</td><td>0</td><td>27</td></tr>
 <tr><td><code>web/assets/img</code></td><td>39</td><td>0</td><td>39</td></tr>
-<tr><td><code>web/assets/js</code></td><td>3</td><td>0</td><td>3</td></tr>
+<tr><td><code>web/assets/js</code></td><td>4</td><td>0</td><td>4</td></tr>
 <tr><td><code>web/assets/vendor</code></td><td>1</td><td>1</td><td>7</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td><td>6</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome/css</code></td><td>1</td><td>0</td><td>1</td></tr>

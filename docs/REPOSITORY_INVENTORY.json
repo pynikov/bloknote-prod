@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 236,
+  "files_count": 238,
   "directories_count_excluding_root": 33,
   "files": [
     {
@@ -573,6 +573,10 @@
       "category": "Ресурс интерфейса"
     },
     {
+      "path": "web/assets/css/demo-presentation.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
       "path": "web/assets/css/demo-rail.css",
       "category": "Ресурс интерфейса"
     },
@@ -789,6 +793,10 @@
       "category": "Ресурс интерфейса"
     },
     {
+      "path": "web/assets/js/demo-presentation.js",
+      "category": "Ресурс интерфейса"
+    },
+    {
       "path": "web/assets/js/demo-rail.js",
       "category": "Ресурс интерфейса"
     },
@@ -954,7 +962,7 @@
       "path": ".",
       "direct_files": 10,
       "direct_directories": 7,
-      "recursive_files": 236
+      "recursive_files": 238
     },
     {
       "path": ".github",
@@ -1074,7 +1082,7 @@
       "path": "web",
       "direct_files": 12,
       "direct_directories": 6,
-      "recursive_files": 113
+      "recursive_files": 115
     },
     {
       "path": "web/admin",
@@ -1086,13 +1094,13 @@
       "path": "web/assets",
       "direct_files": 0,
       "direct_directories": 4,
-      "recursive_files": 75
+      "recursive_files": 77
     },
     {
       "path": "web/assets/css",
-      "direct_files": 26,
+      "direct_files": 27,
       "direct_directories": 0,
-      "recursive_files": 26
+      "recursive_files": 27
     },
     {
       "path": "web/assets/img",
@@ -1102,9 +1110,9 @@
     },
     {
       "path": "web/assets/js",
-      "direct_files": 3,
+      "direct_files": 4,
       "direct_directories": 0,
-      "recursive_files": 3
+      "recursive_files": 4
     },
     {
       "path": "web/assets/vendor",

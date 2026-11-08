@@ -176,9 +176,9 @@
 
 ## 📂 Структура проекта
 
-Состав выпуска 1.0.0: **236 файлов** и **33 каталога** без корня. <a href="docs/REPOSITORY_INVENTORY.json">Полный реестр</a> включает исходники, документацию, демонстрационный дамп и снимки интерфейса. Приватная конфигурация, сессии и байты пользовательских вложений в репозиторий не входят.
+Состав выпуска 1.0.0: **238 файлов** и **33 каталога** без корня. <a href="docs/REPOSITORY_INVENTORY.json">Полный реестр</a> включает исходники, документацию, демонстрационный дамп и снимки интерфейса. Приватная конфигурация, сессии и байты пользовательских вложений в репозиторий не входят.
 
-<p><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Блокнот.ORG: 236 файлов, 33 каталога"></a></p>
+<p><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Блокнот.ORG: 238 файлов, 33 каталога"></a></p>
 
 Прямые количества учитывают непосредственных детей каталога; корень показан отдельной строкой.
 
@@ -209,9 +209,9 @@
 <tr><td><code>web</code></td><td>12</td><td>6</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web/assets</code></td><td>0</td><td>4</td></tr>
-<tr><td><code>web/assets/css</code></td><td>26</td><td>0</td></tr>
+<tr><td><code>web/assets/css</code></td><td>27</td><td>0</td></tr>
 <tr><td><code>web/assets/img</code></td><td>39</td><td>0</td></tr>
-<tr><td><code>web/assets/js</code></td><td>3</td><td>0</td></tr>
+<tr><td><code>web/assets/js</code></td><td>4</td><td>0</td></tr>
 <tr><td><code>web/assets/vendor</code></td><td>1</td><td>1</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td></tr>
 <tr><td><code>web/assets/vendor/fontawesome/css</code></td><td>1</td><td>0</td></tr>

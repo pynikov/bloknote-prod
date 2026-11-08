@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **236**. Каталогов без корня: **33**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **238**. Каталогов без корня: **33**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -145,6 +145,7 @@
 <tr><td><a href="../web/assets/css/blog_view.css"><code>web/assets/css/blog_view.css</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/css/common.css"><code>web/assets/css/common.css</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/css/dashboard.css"><code>web/assets/css/dashboard.css</code></a></td><td>Ресурс интерфейса</td></tr>
+<tr><td><a href="../web/assets/css/demo-presentation.css"><code>web/assets/css/demo-presentation.css</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/css/demo-rail.css"><code>web/assets/css/demo-rail.css</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/css/edit_question.css"><code>web/assets/css/edit_question.css</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/css/footer.css"><code>web/assets/css/footer.css</code></a></td><td>Ресурс интерфейса</td></tr>
@@ -199,6 +200,7 @@
 <tr><td><a href="../web/assets/img/article-8.svg"><code>web/assets/img/article-8.svg</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/img/article-9.svg"><code>web/assets/img/article-9.svg</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/img/demo-cover.svg"><code>web/assets/img/demo-cover.svg</code></a></td><td>Ресурс интерфейса</td></tr>
+<tr><td><a href="../web/assets/js/demo-presentation.js"><code>web/assets/js/demo-presentation.js</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/js/demo-rail.js"><code>web/assets/js/demo-rail.js</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/js/home-chart.js"><code>web/assets/js/home-chart.js</code></a></td><td>Ресурс интерфейса</td></tr>
 <tr><td><a href="../web/assets/js/portfolio.js"><code>web/assets/js/portfolio.js</code></a></td><td>Ресурс интерфейса</td></tr>

@@ -1,4 +1,5 @@
 <?php
+header('X-Robots-Tag: index, follow, max-image-preview:large');
 require_once __DIR__.'/config.php';
 // Получаем мета-теги для страницы "home"
 $page = 'home';
