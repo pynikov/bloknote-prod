@@ -176,14 +176,14 @@
 
 ## 📂 Структура проекта
 
-Состав выпуска 1.0.0: **247 файлов** и **33 каталога** без корня. <a href="docs/REPOSITORY_INVENTORY.json">Полный реестр</a> включает исходники, документацию, демонстрационный дамп и снимки интерфейса. Приватная конфигурация, сессии и байты пользовательских вложений в репозиторий не входят.
+Состав выпуска 1.0.0: **247 файлов** и **34 каталога** без корня. <a href="docs/REPOSITORY_INVENTORY.json">Полный реестр</a> включает исходники, документацию, демонстрационный дамп и снимки интерфейса. Приватная конфигурация, сессии и байты пользовательских вложений в репозиторий не входят.
 
-<p><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Блокнот.ORG: 247 файлов, 33 каталога"></a></p>
+<p><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Блокнот.ORG: 247 файлов, 34 каталога"></a></p>
 
 Прямые количества учитывают непосредственных детей каталога; корень показан отдельной строкой.
 
 <details>
-<summary><strong>📂 Все 33 каталога и корень</strong></summary>
+<summary><strong>📂 Все 34 каталога и корень</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
 <tr><td><code>.</code></td><td>10</td><td>7</td></tr>
@@ -196,6 +196,7 @@
 <tr><td><code>docs</code></td><td>11</td><td>2</td></tr>
 <tr><td><code>docs/assets</code></td><td>6</td><td>2</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>11</td><td>0</td></tr>
+<tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td></tr>
 <tr><td><code>docs/licenses</code></td><td>1</td><td>0</td></tr>
 <tr><td><code>screenshots</code></td><td>2</td><td>4</td></tr>
 <tr><td><code>screenshots/admin</code></td><td>7</td><td>0</td></tr>
