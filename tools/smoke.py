@@ -22,6 +22,22 @@ def ok(label,condition):
 public=client()
 for path in ['/','/about.php','/blog/index.php','/login.php','/register.php','/privacy.php','/agreement.php']:
  status,body,_,_=request(public,path);ok('Страница '+path,status==200 and 'Создание сайтов WDSR.RU' in text(body))
+status,body,_,_=request(public,'/blog/index.php');blog_html=text(body)
+slugs=re.findall(r'href=["\']view\.php\?slug=([^"\']+)',blog_html)
+assert len(slugs)>=2,'Для проверки canonical нужны две публикации демонстрационной базы'
+canonicals=[]
+for slug in slugs[:2]:
+ status,body,_,_=request(public,'/blog/view.php?slug='+slug)
+ canonical=re.findall(r'<link rel="canonical" href="([^"]+)"',text(body))
+ expected=BASE+'/blog/view.php?slug='+urllib.parse.quote(urllib.parse.unquote_plus(slug),safe='')
+ ok('Canonical конкретной публикации',status==200 and canonical==[expected]);canonicals.extend(canonical)
+ok('У разных публикаций разные canonical',len(set(canonicals))==2)
+status,body,_,_=request(public,'/blog/index.php?q='+urllib.parse.quote('Квантовые вычисления'))
+ok('Пустой поиск сохраняет страницу и сообщение',status==200 and 'Нет публикаций.' in text(body) and '<article class="blog-item">' not in text(body) and 'Создание сайтов WDSR.RU' in text(body))
+status,body,_,_=request(public,'/blog/index.php?q='+'a'*120)
+ok('Поисковый запрос на границе120 символов',status==200)
+status,body,_,_=request(public,'/blog/index.php?q='+'a'*121);error_html=text(body)
+ok('Длинный поиск возвращает оформленный400',status==400 and '<!doctype html>' in error_html.lower() and '<h1>Поисковая строка слишком длинная</h1>' in error_html and 'rel="stylesheet"' in error_html and 'Создание сайтов WDSR.RU' in error_html)
 for path in ['/config.php','/core/portfolio.php','/templates/header.php','/database/demo.sql','/.private/config.php','/__portfolio_errors/500.html','/missing-install-check']:
  status,_,_,_=request(public,path);ok('Закрытый или отсутствующий адрес '+path,status==404)
 for role in ['user','admin']:

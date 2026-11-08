@@ -43,6 +43,8 @@ jobs:
         run: |
           find web deploy tools -type f -name '*.php' -print0 | xargs -0 -n1 php8.3 -l
           for file in web/assets/js/*.js; do node --check "$file"; done
+      - name: Canonical и оформление отказов без базы
+        run: python3 tools/check-web-regressions.py --php php8.3
       - name: Восстановление только в отдельную базу CI
         env:
           MYSQL_PWD: ci-local-only-password

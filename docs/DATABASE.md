@@ -27,7 +27,7 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 <a id="ads"></a>
 
 <details>
-<summary><strong>ads · 2 столбцов</strong></summary>
+<summary><strong>ads · 2 столбца</strong></summary>
 
 Объявления на страницах сайта.
 
@@ -194,7 +194,7 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 <a id="site_counters"></a>
 
 <details>
-<summary><strong>site_counters · 2 столбцов</strong></summary>
+<summary><strong>site_counters · 2 столбца</strong></summary>
 
 Поля настроек счётчиков.
 
@@ -208,7 +208,7 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 <a id="site_favicon"></a>
 
 <details>
-<summary><strong>site_favicon · 3 столбцов</strong></summary>
+<summary><strong>site_favicon · 3 столбца</strong></summary>
 
 Ссылка на значок сайта.
 

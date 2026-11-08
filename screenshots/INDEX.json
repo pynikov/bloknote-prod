@@ -11,7 +11,12 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/01-home.jpg"
+      "file": "public/01-home.jpg",
+      "image_width": 1425,
+      "image_height": 2837,
+      "method": "Скриншот страницы браузера",
+      "capturedAt": "2026-11-08T18:10:34.726Z",
+      "timestampBasis": "время сохранения исходного JPEG"
     },
     {
       "role": "посетитель",
@@ -22,7 +27,11 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/02-about.jpg"
+      "file": "public/02-about.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:31.992Z"
     },
     {
       "role": "посетитель",
@@ -33,7 +42,11 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/03-blog.jpg"
+      "file": "public/03-blog.jpg",
+      "image_width": 1440,
+      "image_height": 2732,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:33.017Z"
     },
     {
       "role": "посетитель",
@@ -44,7 +57,11 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/04-article.jpg"
+      "file": "public/04-article.jpg",
+      "image_width": 1440,
+      "image_height": 1544,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:33.842Z"
     },
     {
       "role": "посетитель",
@@ -55,18 +72,26 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/05-login.jpg"
+      "file": "public/05-login.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:34.627Z"
     },
     {
       "role": "посетитель",
-      "title": "Регистрация",
-      "state": "Текущее состояние страницы регистрации",
+      "title": "О демоверсии",
+      "state": "Доступ к кабинетам без регистрации",
       "route": "/register.php",
       "viewport_width": 1440,
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/06-register.jpg"
+      "file": "public/06-register.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:35.349Z"
     },
     {
       "role": "посетитель",
@@ -77,7 +102,11 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/07-privacy.jpg"
+      "file": "public/07-privacy.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:36.069Z"
     },
     {
       "role": "посетитель",
@@ -88,7 +117,325 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "public/08-agreement.jpg"
+      "file": "public/08-agreement.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:36.811Z"
+    },
+    {
+      "role": "пользователь",
+      "title": "Мои заметки",
+      "state": "Заполненный список",
+      "route": "/user/dashboard.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/01-notes.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Избранное",
+      "state": "Отобранные записи",
+      "route": "/user/dashboard.php?fav=1",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/02-favorites.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Новая заметка",
+      "state": "Форма записи и вложения",
+      "route": "/user/new_question.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/03-new-note.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Карточка заметки",
+      "state": "Текст, ответы и вложения",
+      "route": "/user/view_question.php?id=300",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/04-note.jpg",
+      "image_width": 1440,
+      "image_height": 1910,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Редактирование заметки",
+      "state": "Заполненная форма",
+      "route": "/user/edit_question.php?id=300",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/05-edit-note.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Уведомления",
+      "state": "Лента событий",
+      "route": "/user/notifications.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/04-notifications.jpg",
+      "image_width": 1440,
+      "image_height": 1390,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Поддержка",
+      "state": "Обращения и ответы",
+      "route": "/user/support.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/05-support.jpg",
+      "image_width": 1440,
+      "image_height": 3064,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Выход из кабинета",
+      "state": "Подтверждение выхода",
+      "route": "/logout.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "user/06-logout.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Запись не найдена",
+      "state": "HTTP 404",
+      "route": "/user/view_question.php?id=999999",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 404,
+      "file": "user/09-missing-note.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Недоступное изменение",
+      "state": "HTTP 403",
+      "route": "/user/favorite.php?id=1",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 403,
+      "file": "user/10-protected-action.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "пользователь",
+      "title": "Некорректный запрос",
+      "state": "HTTP 400",
+      "route": "/user/dashboard.php?page=abc",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 400,
+      "file": "user/11-invalid-request.jpg",
+      "image_width": 1440,
+      "image_height": 1000,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Панель администратора",
+      "state": "Показатели и настройки сайта",
+      "route": "/admin/index.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/01-dashboard.jpg",
+      "image_width": 1440,
+      "image_height": 2581,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Пользователи",
+      "state": "Заполненный реестр",
+      "route": "/admin/users.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/02-users.jpg",
+      "image_width": 1440,
+      "image_height": 2876,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Публикации",
+      "state": "Управление материалами",
+      "route": "/admin/blog_list.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/03-publications.jpg",
+      "image_width": 1440,
+      "image_height": 2320,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Новая публикация",
+      "state": "Форма материала",
+      "route": "/admin/blog_edit.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/04-new-publication.jpg",
+      "image_width": 1440,
+      "image_height": 1878,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Редактирование публикации",
+      "state": "Заполненная форма",
+      "route": "/admin/blog_edit.php?id=38",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/05-edit-publication.jpg",
+      "image_width": 1440,
+      "image_height": 1961,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Поддержка администратора",
+      "state": "Список обращений",
+      "route": "/user/support.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/05-support.jpg",
+      "image_width": 1440,
+      "image_height": 4310,
+      "method": "browser_capture"
+    },
+    {
+      "role": "администратор",
+      "title": "Выход администратора",
+      "state": "Подтверждение выхода",
+      "route": "/logout.php",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "admin/06-logout.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "browser_capture"
+    },
+    {
+      "role": "посетитель",
+      "title": "Некорректная ссылка на вложение",
+      "state": "HTTP 400",
+      "route": "/blog/download.php?id=0",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 400,
+      "file": "public/09-attachment-invalid.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:37.532Z"
+    },
+    {
+      "role": "посетитель",
+      "title": "Вложение не найдено",
+      "state": "HTTP 404",
+      "route": "/blog/download.php?id=999999",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 404,
+      "file": "public/10-attachment-missing.jpg",
+      "image_width": 1440,
+      "image_height": 1284,
+      "method": "automated_web_qa",
+      "capturedAt": "2026-11-08T18:36:38.250Z"
+    },
+    {
+      "role": "посетитель",
+      "title": "Поиск без результатов",
+      "state": "Пустой результат поиска",
+      "route": "/blog/index.php?q=%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D1%8B%D0%B5+%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "public/11-search-empty.jpg",
+      "image_width": 1425,
+      "image_height": 1284,
+      "method": "Скриншот страницы браузера",
+      "capturedAt": "2026-11-08T18:10:35.500Z",
+      "timestampBasis": "время сохранения исходного JPEG"
+    },
+    {
+      "role": "посетитель",
+      "title": "Слишком длинный поиск",
+      "state": "Оформленный HTTP 400",
+      "route": "/blog/index.php?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "viewport_width": 1440,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 400,
+      "file": "public/12-search-too-long.jpg",
+      "image_width": 1425,
+      "image_height": 1284,
+      "method": "Скриншот страницы браузера",
+      "capturedAt": "2026-11-08T18:10:36.290Z",
+      "timestampBasis": "время сохранения исходного JPEG"
     },
     {
       "role": "посетитель",
@@ -99,7 +446,12 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/01-home.jpg"
+      "file": "mobile/public/01-home.jpg",
+      "image_width": 375,
+      "image_height": 7015,
+      "method": "Скриншот страницы браузера",
+      "capturedAt": "2026-11-08T18:10:33.381Z",
+      "timestampBasis": "время сохранения исходного JPEG"
     },
     {
       "role": "посетитель",
@@ -110,7 +462,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/02-about.jpg"
+      "file": "mobile/public/02-about.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -121,7 +476,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/03-blog.jpg"
+      "file": "mobile/public/03-blog.jpg",
+      "image_width": 390,
+      "image_height": 6440,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -132,7 +490,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/04-article.jpg"
+      "file": "mobile/public/04-article.jpg",
+      "image_width": 390,
+      "image_height": 2150,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -143,18 +504,24 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/05-login.jpg"
+      "file": "mobile/public/05-login.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
-      "title": "Регистрация",
-      "state": "Текущее состояние страницы регистрации",
+      "title": "О демоверсии",
+      "state": "Доступ к кабинетам без регистрации",
       "route": "/register.php",
       "viewport_width": 390,
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/06-register.jpg"
+      "file": "mobile/public/06-register.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -165,7 +532,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/07-privacy.jpg"
+      "file": "mobile/public/07-privacy.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -176,128 +546,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/public/08-agreement.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Мои заметки",
-      "state": "Заполненный список",
-      "route": "/user/dashboard.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/01-notes.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Избранное",
-      "state": "Отобранные записи",
-      "route": "/user/dashboard.php?fav=1",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/02-favorites.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Новая заметка",
-      "state": "Форма записи и вложения",
-      "route": "/user/new_question.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/03-new-note.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Карточка заметки",
-      "state": "Текст, ответы и вложения",
-      "route": "/user/view_question.php?id=300",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/04-note.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Редактирование заметки",
-      "state": "Заполненная форма",
-      "route": "/user/edit_question.php?id=300",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/05-edit-note.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Уведомления",
-      "state": "Лента событий",
-      "route": "/user/notifications.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/04-notifications.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Поддержка",
-      "state": "Обращения и ответы",
-      "route": "/user/support.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/05-support.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Выход из кабинета",
-      "state": "Подтверждение выхода",
-      "route": "/logout.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "user/06-logout.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Запись не найдена",
-      "state": "HTTP 404",
-      "route": "/user/view_question.php?id=999999",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 404,
-      "file": "user/09-missing-note.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Недоступное изменение",
-      "state": "HTTP 403",
-      "route": "/user/favorite.php?id=1",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 403,
-      "file": "user/10-protected-action.jpg"
-    },
-    {
-      "role": "пользователь",
-      "title": "Некорректный запрос",
-      "state": "HTTP 400",
-      "route": "/user/dashboard.php?page=abc",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 400,
-      "file": "user/11-invalid-request.jpg"
+      "file": "mobile/public/08-agreement.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -308,7 +560,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/01-notes.jpg"
+      "file": "mobile/user/01-notes.jpg",
+      "image_width": 390,
+      "image_height": 6422,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -319,7 +574,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/02-favorites.jpg"
+      "file": "mobile/user/02-favorites.jpg",
+      "image_width": 390,
+      "image_height": 6422,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -330,7 +588,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/03-new-note.jpg"
+      "file": "mobile/user/03-new-note.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -341,7 +602,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/04-note.jpg"
+      "file": "mobile/user/04-note.jpg",
+      "image_width": 390,
+      "image_height": 2709,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -352,7 +616,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/05-edit-note.jpg"
+      "file": "mobile/user/05-edit-note.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -363,7 +630,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/04-notifications.jpg"
+      "file": "mobile/user/04-notifications.jpg",
+      "image_width": 390,
+      "image_height": 3681,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -374,7 +644,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/05-support.jpg"
+      "file": "mobile/user/05-support.jpg",
+      "image_width": 390,
+      "image_height": 11024,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -385,7 +658,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/user/06-logout.jpg"
+      "file": "mobile/user/06-logout.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -396,7 +672,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 404,
-      "file": "mobile/user/09-missing-note.jpg"
+      "file": "mobile/user/09-missing-note.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -407,7 +686,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 403,
-      "file": "mobile/user/10-protected-action.jpg"
+      "file": "mobile/user/10-protected-action.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "пользователь",
@@ -418,84 +700,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 400,
-      "file": "mobile/user/11-invalid-request.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Панель администратора",
-      "state": "Показатели и настройки сайта",
-      "route": "/admin/index.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/01-dashboard.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Пользователи",
-      "state": "Заполненный реестр",
-      "route": "/admin/users.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/02-users.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Публикации",
-      "state": "Управление материалами",
-      "route": "/admin/blog_list.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/03-publications.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Новая публикация",
-      "state": "Форма материала",
-      "route": "/admin/blog_edit.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/04-new-publication.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Редактирование публикации",
-      "state": "Заполненная форма",
-      "route": "/admin/blog_edit.php?id=38",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/05-edit-publication.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Поддержка администратора",
-      "state": "Список обращений",
-      "route": "/user/support.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/05-support.jpg"
-    },
-    {
-      "role": "администратор",
-      "title": "Выход администратора",
-      "state": "Подтверждение выхода",
-      "route": "/logout.php",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 200,
-      "file": "admin/06-logout.jpg"
+      "file": "mobile/user/11-invalid-request.jpg",
+      "image_width": 390,
+      "image_height": 1000,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -506,7 +714,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/01-dashboard.jpg"
+      "file": "mobile/admin/01-dashboard.jpg",
+      "image_width": 390,
+      "image_height": 3198,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -517,7 +728,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/02-users.jpg"
+      "file": "mobile/admin/02-users.jpg",
+      "image_width": 390,
+      "image_height": 15127,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -528,7 +742,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/03-publications.jpg"
+      "file": "mobile/admin/03-publications.jpg",
+      "image_width": 390,
+      "image_height": 14633,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -539,7 +756,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/04-new-publication.jpg"
+      "file": "mobile/admin/04-new-publication.jpg",
+      "image_width": 390,
+      "image_height": 2212,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -550,7 +770,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/05-edit-publication.jpg"
+      "file": "mobile/admin/05-edit-publication.jpg",
+      "image_width": 390,
+      "image_height": 2327,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -561,7 +784,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/05-support.jpg"
+      "file": "mobile/admin/05-support.jpg",
+      "image_width": 390,
+      "image_height": 13678,
+      "method": "browser_capture"
     },
     {
       "role": "администратор",
@@ -572,29 +798,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 200,
-      "file": "mobile/admin/06-logout.jpg"
-    },
-    {
-      "role": "посетитель",
-      "title": "Некорректная ссылка на вложение",
-      "state": "HTTP 400",
-      "route": "/blog/download.php?id=0",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 400,
-      "file": "public/09-attachment-invalid.jpg"
-    },
-    {
-      "role": "посетитель",
-      "title": "Вложение не найдено",
-      "state": "HTTP 404",
-      "route": "/blog/download.php?id=999999",
-      "viewport_width": 1440,
-      "viewport_height": 1000,
-      "full_page": true,
-      "http_status": 404,
-      "file": "public/10-attachment-missing.jpg"
+      "file": "mobile/admin/06-logout.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -605,7 +812,10 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 400,
-      "file": "mobile/public/09-attachment-invalid.jpg"
+      "file": "mobile/public/09-attachment-invalid.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
     },
     {
       "role": "посетитель",
@@ -616,7 +826,42 @@
       "viewport_height": 1000,
       "full_page": true,
       "http_status": 404,
-      "file": "mobile/public/10-attachment-missing.jpg"
+      "file": "mobile/public/10-attachment-missing.jpg",
+      "image_width": 390,
+      "image_height": 1632,
+      "method": "browser_capture"
+    },
+    {
+      "role": "посетитель",
+      "title": "Поиск без результатов",
+      "state": "Пустой результат поиска",
+      "route": "/blog/index.php?q=%D0%9A%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D1%8B%D0%B5+%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F",
+      "viewport_width": 390,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 200,
+      "file": "mobile/public/11-search-empty.jpg",
+      "image_width": 375,
+      "image_height": 1632,
+      "method": "Скриншот страницы браузера",
+      "capturedAt": "2026-11-08T18:10:31.733Z",
+      "timestampBasis": "время сохранения исходного JPEG"
+    },
+    {
+      "role": "посетитель",
+      "title": "Слишком длинный поиск",
+      "state": "Оформленный HTTP 400",
+      "route": "/blog/index.php?q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "viewport_width": 390,
+      "viewport_height": 1000,
+      "full_page": true,
+      "http_status": 400,
+      "file": "mobile/public/12-search-too-long.jpg",
+      "image_width": 375,
+      "image_height": 1632,
+      "method": "Скриншот страницы браузера",
+      "capturedAt": "2026-11-08T18:10:32.426Z",
+      "timestampBasis": "время сохранения исходного JPEG"
     }
   ]
 }

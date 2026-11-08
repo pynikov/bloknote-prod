@@ -27,7 +27,7 @@ ob_start('wrap_external_links');
     <meta name="description" content="<?= htmlspecialchars($page_description ?? '') ?>">
     <meta name="keywords"    content="<?= htmlspecialchars($page_keywords ?? '') ?>">
 
-    <link rel="canonical" href="https://bloknote.wdsr.ru<?=portfolio_escape(in_array($portfolioScript,['index.php',''],true)?'/':'/'.$portfolioScript)?>">
+    <link rel="canonical" href="<?=portfolio_escape(portfolio_canonical_url($portfolioScript,$_GET))?>">
     <!-- Глобальные стили -->
     <link rel="stylesheet" href="/assets/css/header.css?v=20261107-4">
     <link rel="stylesheet" href="/assets/css/common.css">
@@ -84,7 +84,7 @@ ob_start('wrap_external_links');
                     <li><a href="/about.php">О нас</a></li>
                     <li><a href="/blog/index.php">Блог&nbsp;разработчика</a></li>
                     <li><a href="/login.php">Войти</a></li>
-                    <li><a href="/register.php">Регистрация</a></li>
+                    <li><a href="/register.php">О демоверсии</a></li>
                 <?php endif; ?>
             </ul>
         </nav>

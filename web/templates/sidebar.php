@@ -29,7 +29,7 @@ $docs = [
     ['url' => 'https://www.ruby-lang.org/en/documentation/', 'title' => 'Ruby', 'desc' => 'Язык с удобным синтаксисом.'],
     ['url' => 'https://www.mysql.com/', 'title' => 'SQL', 'desc' => 'Язык запросов к базам данных.'],
     ['url' => 'https://learn.microsoft.com/en-us/previous-versions//t0aew7h6(v=vs.85)', 'title' => 'VBScript', 'desc' => 'Устаревший скриптовый язык Windows.'],
-    ['url' => 'https://developer.mozilla.org/docs/Web/XHTML', 'title' => 'XHTML', 'desc' => 'Строгая версия HTML на базе XML.'],
+    ['url' => 'https://developer.mozilla.org/en-US/docs/Glossary/XHTML', 'title' => 'XHTML', 'desc' => 'HTML с правилами синтаксиса XML.'],
     ['url' => 'https://www.w3.org/XML/', 'title' => 'XML', 'desc' => 'Язык разметки для данных.'],
 ];
 ?>

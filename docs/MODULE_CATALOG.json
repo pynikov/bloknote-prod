@@ -32,7 +32,7 @@
       "description": "Выбор роли и создание сессии."
     },
     {
-      "name": "Регистрация",
+      "name": "О демоверсии",
       "path": "web/register.php",
       "description": "Переход к доступным демонстрационным кабинетам."
     },
@@ -486,7 +486,7 @@
     },
     {
       "path": "web/register.php",
-      "name": "Регистрация",
+      "name": "О демоверсии",
       "role": "публичный доступ",
       "description": "Переход к доступным демонстрационным кабинетам."
     },
@@ -687,8 +687,8 @@
     },
     {
       "title": "XHTML",
-      "url": "https://developer.mozilla.org/docs/Web/XHTML",
-      "description": "Строгая версия HTML на базе XML."
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/XHTML",
+      "description": "HTML с правилами синтаксиса XML."
     },
     {
       "title": "XML",

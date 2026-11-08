@@ -57,7 +57,7 @@
 
 ## 💻 Основные экраны
 
-Снимки выпуска 1.0.0 от 8 ноября 2026 года. <a href="screenshots/README.md">Полный каталог: 56 изображений и 28 экранов/состояний</a> · <a href="docs/SCREEN_COVERAGE.md">Карта экранов и операций</a>.
+Снимки выпуска 1.0.0 от 8 ноября 2026 года. <a href="screenshots/README.md">Полный каталог: 60 изображений и 30 экранов/состояний</a> · <a href="docs/SCREEN_COVERAGE.md">Карта экранов и операций</a>.
 
 <details>
 <summary><strong>💻 Главная страница</strong></summary>
@@ -176,9 +176,9 @@
 
 ## 📂 Структура проекта
 
-Состав выпуска 1.0.0: **231 файл** и **33 каталога** без корня. <a href="docs/REPOSITORY_INVENTORY.json">Полный реестр</a> включает исходники, документацию, демонстрационный дамп и снимки интерфейса. Приватная конфигурация, сессии и байты пользовательских вложений в репозиторий не входят.
+Состав выпуска 1.0.0: **236 файлов** и **33 каталога** без корня. <a href="docs/REPOSITORY_INVENTORY.json">Полный реестр</a> включает исходники, документацию, демонстрационный дамп и снимки интерфейса. Приватная конфигурация, сессии и байты пользовательских вложений в репозиторий не входят.
 
-<p><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Блокнот.ORG: 231 файл, 33 каталога"></a></p>
+<p><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Блокнот.ORG: 236 файлов, 33 каталога"></a></p>
 
 Прямые количества учитывают непосредственных детей каталога; корень показан отдельной строкой.
 
@@ -201,11 +201,11 @@
 <tr><td><code>screenshots/admin</code></td><td>7</td><td>0</td></tr>
 <tr><td><code>screenshots/mobile</code></td><td>0</td><td>3</td></tr>
 <tr><td><code>screenshots/mobile/admin</code></td><td>7</td><td>0</td></tr>
-<tr><td><code>screenshots/mobile/public</code></td><td>10</td><td>0</td></tr>
+<tr><td><code>screenshots/mobile/public</code></td><td>12</td><td>0</td></tr>
 <tr><td><code>screenshots/mobile/user</code></td><td>11</td><td>0</td></tr>
-<tr><td><code>screenshots/public</code></td><td>10</td><td>0</td></tr>
+<tr><td><code>screenshots/public</code></td><td>12</td><td>0</td></tr>
 <tr><td><code>screenshots/user</code></td><td>11</td><td>0</td></tr>
-<tr><td><code>tools</code></td><td>6</td><td>0</td></tr>
+<tr><td><code>tools</code></td><td>7</td><td>0</td></tr>
 <tr><td><code>web</code></td><td>12</td><td>6</td></tr>
 <tr><td><code>web/admin</code></td><td>5</td><td>0</td></tr>
 <tr><td><code>web/assets</code></td><td>0</td><td>4</td></tr>
@@ -246,7 +246,7 @@
 <tr><td>Публикация</td><td>Текст статьи, теги, комментарии и сведения о вложениях.</td><td><a href="web/blog/view.php"><code>web/blog/view.php</code></a></td></tr>
 <tr><td>Файл публикации</td><td>Выдача существующего вложения по ID с проверкой пути.</td><td><a href="web/blog/download.php"><code>web/blog/download.php</code></a></td></tr>
 <tr><td>Выбор кабинета</td><td>Выбор роли и создание сессии.</td><td><a href="web/login.php"><code>web/login.php</code></a></td></tr>
-<tr><td>Регистрация</td><td>Переход к доступным демонстрационным кабинетам.</td><td><a href="web/register.php"><code>web/register.php</code></a></td></tr>
+<tr><td>О демоверсии</td><td>Переход к доступным демонстрационным кабинетам.</td><td><a href="web/register.php"><code>web/register.php</code></a></td></tr>
 <tr><td>Политика данных</td><td>Описание данных демонстрации.</td><td><a href="web/privacy.php"><code>web/privacy.php</code></a></td></tr>
 <tr><td>Условия использования</td><td>Правила доступа и использования.</td><td><a href="web/agreement.php"><code>web/agreement.php</code></a></td></tr>
 <tr><td>Подтверждение выхода</td><td>Подтверждение и завершение сессии.</td><td><a href="web/logout.php"><code>web/logout.php</code></a></td></tr>
@@ -413,6 +413,7 @@
 <tr><td>Демонстрационная база</td><td>Ручное восстановление database/demo.sql в отдельную MySQL-базу.</td></tr>
 <tr><td>Фоновые задания</td><td>Штатные cron и systemd-таймеры приложению не требуются.</td></tr>
 <tr><td>Проверка данных</td><td>tools/check-demo-data.php читает структуру и строки, сообщает наличие необязательных файлов.</td></tr>
+<tr><td>Общие веб-компоненты</td><td>tools/check-web-regressions.py проверяет canonical и оформление отказов без подключения к базе.</td></tr>
 <tr><td>Состав выпуска</td><td>tools/build-inventory.py, build-diagrams.py и build-release.py обновляют каталоги и контрольные суммы.</td></tr>
 </tbody></table>
 

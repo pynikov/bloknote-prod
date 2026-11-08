@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 231,
+  "files_count": 236,
   "directories_count_excluding_root": 33,
   "files": [
     {
@@ -325,6 +325,14 @@
       "category": "Снимок экрана"
     },
     {
+      "path": "screenshots/mobile/public/11-search-empty.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/12-search-too-long.jpg",
+      "category": "Снимок экрана"
+    },
+    {
       "path": "screenshots/mobile/user/01-notes.jpg",
       "category": "Снимок экрана"
     },
@@ -409,6 +417,14 @@
       "category": "Снимок экрана"
     },
     {
+      "path": "screenshots/public/11-search-empty.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/12-search-too-long.jpg",
+      "category": "Снимок экрана"
+    },
+    {
       "path": "screenshots/user/01-notes.jpg",
       "category": "Снимок экрана"
     },
@@ -470,6 +486,10 @@
     },
     {
       "path": "tools/check-release.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/check-web-regressions.py",
       "category": "Инструмент сопровождения"
     },
     {
@@ -934,7 +954,7 @@
       "path": ".",
       "direct_files": 10,
       "direct_directories": 7,
-      "recursive_files": 231
+      "recursive_files": 236
     },
     {
       "path": ".github",
@@ -1000,7 +1020,7 @@
       "path": "screenshots",
       "direct_files": 2,
       "direct_directories": 4,
-      "recursive_files": 58
+      "recursive_files": 62
     },
     {
       "path": "screenshots/admin",
@@ -1012,7 +1032,7 @@
       "path": "screenshots/mobile",
       "direct_files": 0,
       "direct_directories": 3,
-      "recursive_files": 28
+      "recursive_files": 30
     },
     {
       "path": "screenshots/mobile/admin",
@@ -1022,9 +1042,9 @@
     },
     {
       "path": "screenshots/mobile/public",
-      "direct_files": 10,
+      "direct_files": 12,
       "direct_directories": 0,
-      "recursive_files": 10
+      "recursive_files": 12
     },
     {
       "path": "screenshots/mobile/user",
@@ -1034,9 +1054,9 @@
     },
     {
       "path": "screenshots/public",
-      "direct_files": 10,
+      "direct_files": 12,
       "direct_directories": 0,
-      "recursive_files": 10
+      "recursive_files": 12
     },
     {
       "path": "screenshots/user",
@@ -1046,9 +1066,9 @@
     },
     {
       "path": "tools",
-      "direct_files": 6,
+      "direct_files": 7,
       "direct_directories": 0,
-      "recursive_files": 6
+      "recursive_files": 7
     },
     {
       "path": "web",

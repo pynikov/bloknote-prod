@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **231**. Каталогов без корня: **33**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **236**. Каталогов без корня: **33**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -83,6 +83,8 @@
 <tr><td><a href="../screenshots/mobile/public/08-agreement.jpg"><code>screenshots/mobile/public/08-agreement.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/mobile/public/09-attachment-invalid.jpg"><code>screenshots/mobile/public/09-attachment-invalid.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/mobile/public/10-attachment-missing.jpg"><code>screenshots/mobile/public/10-attachment-missing.jpg</code></a></td><td>Снимок экрана</td></tr>
+<tr><td><a href="../screenshots/mobile/public/11-search-empty.jpg"><code>screenshots/mobile/public/11-search-empty.jpg</code></a></td><td>Снимок экрана</td></tr>
+<tr><td><a href="../screenshots/mobile/public/12-search-too-long.jpg"><code>screenshots/mobile/public/12-search-too-long.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/mobile/user/01-notes.jpg"><code>screenshots/mobile/user/01-notes.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/mobile/user/02-favorites.jpg"><code>screenshots/mobile/user/02-favorites.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/mobile/user/03-new-note.jpg"><code>screenshots/mobile/user/03-new-note.jpg</code></a></td><td>Снимок экрана</td></tr>
@@ -104,6 +106,8 @@
 <tr><td><a href="../screenshots/public/08-agreement.jpg"><code>screenshots/public/08-agreement.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/public/09-attachment-invalid.jpg"><code>screenshots/public/09-attachment-invalid.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/public/10-attachment-missing.jpg"><code>screenshots/public/10-attachment-missing.jpg</code></a></td><td>Снимок экрана</td></tr>
+<tr><td><a href="../screenshots/public/11-search-empty.jpg"><code>screenshots/public/11-search-empty.jpg</code></a></td><td>Снимок экрана</td></tr>
+<tr><td><a href="../screenshots/public/12-search-too-long.jpg"><code>screenshots/public/12-search-too-long.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/user/01-notes.jpg"><code>screenshots/user/01-notes.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/user/02-favorites.jpg"><code>screenshots/user/02-favorites.jpg</code></a></td><td>Снимок экрана</td></tr>
 <tr><td><a href="../screenshots/user/03-new-note.jpg"><code>screenshots/user/03-new-note.jpg</code></a></td><td>Снимок экрана</td></tr>
@@ -120,6 +124,7 @@
 <tr><td><a href="../tools/build-release.py"><code>tools/build-release.py</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/check-demo-data.php"><code>tools/check-demo-data.php</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/check-release.py"><code>tools/check-release.py</code></a></td><td>Инструмент сопровождения</td></tr>
+<tr><td><a href="../tools/check-web-regressions.py"><code>tools/check-web-regressions.py</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../tools/smoke.py"><code>tools/smoke.py</code></a></td><td>Инструмент сопровождения</td></tr>
 <tr><td><a href="../web/.htaccess"><code>web/.htaccess</code></a></td><td>Веб-приложение</td></tr>
 <tr><td><a href="../web/about.php"><code>web/about.php</code></a></td><td>Веб-приложение</td></tr>

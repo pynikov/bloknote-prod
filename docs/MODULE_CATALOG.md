@@ -11,7 +11,7 @@
 <tr><td>Публикация</td><td><a href="../web/blog/view.php"><code>web/blog/view.php</code></a></td><td>Текст статьи, теги, комментарии и сведения о вложениях.</td></tr>
 <tr><td>Файл публикации</td><td><a href="../web/blog/download.php"><code>web/blog/download.php</code></a></td><td>Выдача существующего вложения по ID с проверкой пути.</td></tr>
 <tr><td>Выбор кабинета</td><td><a href="../web/login.php"><code>web/login.php</code></a></td><td>Выбор роли и создание сессии.</td></tr>
-<tr><td>Регистрация</td><td><a href="../web/register.php"><code>web/register.php</code></a></td><td>Переход к доступным демонстрационным кабинетам.</td></tr>
+<tr><td>О демоверсии</td><td><a href="../web/register.php"><code>web/register.php</code></a></td><td>Переход к доступным демонстрационным кабинетам.</td></tr>
 <tr><td>Политика данных</td><td><a href="../web/privacy.php"><code>web/privacy.php</code></a></td><td>Описание данных демонстрации.</td></tr>
 <tr><td>Условия использования</td><td><a href="../web/agreement.php"><code>web/agreement.php</code></a></td><td>Правила доступа и использования.</td></tr>
 <tr><td>Подтверждение выхода</td><td><a href="../web/logout.php"><code>web/logout.php</code></a></td><td>Подтверждение и завершение сессии.</td></tr>
@@ -152,6 +152,6 @@
 <tr><td><a href="https://www.ruby-lang.org/en/documentation/">Ruby</a></td><td>Язык с удобным синтаксисом.</td></tr>
 <tr><td><a href="https://www.mysql.com/">SQL</a></td><td>Язык запросов к базам данных.</td></tr>
 <tr><td><a href="https://learn.microsoft.com/en-us/previous-versions//t0aew7h6(v=vs.85)">VBScript</a></td><td>Устаревший скриптовый язык Windows.</td></tr>
-<tr><td><a href="https://developer.mozilla.org/docs/Web/XHTML">XHTML</a></td><td>Строгая версия HTML на базе XML.</td></tr>
+<tr><td><a href="https://developer.mozilla.org/en-US/docs/Glossary/XHTML">XHTML</a></td><td>HTML с правилами синтаксиса XML.</td></tr>
 <tr><td><a href="https://www.w3.org/XML/">XML</a></td><td>Язык разметки для данных.</td></tr>
 </tbody></table>

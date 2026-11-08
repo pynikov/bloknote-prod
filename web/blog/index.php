@@ -1,7 +1,8 @@
 <?php
 require_once __DIR__.'/../config.php';
 $page_title='Блог разработчика';$q=trim($_GET['q']??'');
-if(mb_strlen($q)>120){http_response_code(400);exit('Поисковая строка слишком длинная.');}
+$page_description='Разборы кода и практические заметки о программировании. Поиск публикаций по названию и тегам.';
+if(mb_strlen($q)>120){portfolio_page_message(400,'Поисковая строка слишком длинная','Введите не более 120 символов или откройте полный список публикаций.','/blog/index.php');}
 $match='%'.$q.'%';$per_page=12;$page=max(1,(int)($_GET['page']??1));
 $counter=$conn->prepare('SELECT COUNT(*) total FROM blog_posts WHERE publish_date<=NOW() AND (title LIKE ? OR tags LIKE ?)');$counter->bind_param('ss',$match,$match);$counter->execute();$total_rows=(int)$counter->get_result()->fetch_assoc()['total'];$counter->close();$total_pages=max(1,(int)ceil($total_rows/$per_page));
 if($page>$total_pages){http_response_code(404);include __DIR__.'/../templates/404.php';exit;}

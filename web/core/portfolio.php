@@ -4,6 +4,15 @@ require_once __DIR__.'/wdsr-attribution.php';
 
 const BLOKNOTE_DEMO = true;
 function portfolio_escape(mixed $text): string { return htmlspecialchars((string)$text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
+function portfolio_canonical_url(string $script,array $query=[]): string {
+    global $settings;
+    $base=$settings['base_url']??'https://bloknote.wdsr.ru';
+    if(!is_string($base)||!filter_var($base,FILTER_VALIDATE_URL)||!in_array(strtolower((string)parse_url($base,PHP_URL_SCHEME)),['http','https'],true)||parse_url($base,PHP_URL_USER)!==null||parse_url($base,PHP_URL_PASS)!==null||parse_url($base,PHP_URL_QUERY)!==null||parse_url($base,PHP_URL_FRAGMENT)!==null)$base='https://bloknote.wdsr.ru';
+    $script=ltrim($script,'/');
+    $path=in_array($script,['','index.php'],true)?'/':'/'.implode('/',array_map('rawurlencode',explode('/',$script)));
+    if($script==='blog/view.php'&&isset($query['slug'])&&is_string($query['slug'])&&trim($query['slug'])!=='')$path.='?slug='.rawurlencode(trim($query['slug']));
+    return rtrim($base,'/').$path;
+}
 function portfolio_pagination_pages(int $current,int $total): array {
     $total=max(1,$total);$current=max(1,min($current,$total));
     if($total<=7)return range(1,$total);
@@ -16,7 +25,7 @@ function portfolio_page_message(int $status,string $title,string $message,string
     global $portfolioScript,$conn;
     http_response_code($status);header('X-Robots-Tag: noindex, nofollow');header('Cache-Control: no-store');
     if(empty($_SESSION['csrf_token']))$_SESSION['csrf_token']=bin2hex(random_bytes(32));
-    $page_title=$title.' — Блокнот';include __DIR__.'/../templates/header.php';
+    $page_title=$title.' — Блокнот';$page_description=$message;include __DIR__.'/../templates/header.php';
     echo '<main class="portfolio-shell bn-session-page"><section class="bn-session-card"><h1>'.portfolio_escape($title).'</h1><p>'.portfolio_escape($message).'</p><a class="portfolio-button" href="'.portfolio_escape($returnUrl).'">Вернуться к списку</a></section></main>';
     include __DIR__.'/../templates/footer.php';exit;
 }
