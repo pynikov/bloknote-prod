@@ -1,0 +1,968 @@
+{
+  "release": "1.0.0",
+  "database_engine": "MySQL 8.0",
+  "charset": "utf8mb4",
+  "collation": "utf8mb4_0900_ai_ci",
+  "tables_count": 15,
+  "columns_count": 90,
+  "rows_count": 1161,
+  "tables": [
+    {
+      "name": "ads",
+      "description": "Объявления на страницах сайта",
+      "rows": 0,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "ads",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "ads",
+          "column": "content",
+          "default": null,
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "answers",
+      "description": "Ответы к личным заметкам",
+      "rows": 431,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "answers",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "table": "answers",
+          "column": "question_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "answers",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "answers",
+          "column": "content",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "",
+          "table": "answers",
+          "column": "created_at",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "answers",
+          "column": "a_created",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "blog_attachments",
+      "description": "Метаданные файлов публикаций",
+      "rows": 0,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "blog_attachments",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_attachments",
+          "column": "blog_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_attachments",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "blog_attachments",
+          "column": "original_name",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "blog_attachments",
+          "column": "stored_name",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_attachments",
+          "column": "file_size",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "blog_attachments",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_attachments",
+          "column": "download_count",
+          "default": "0",
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "blog_comments",
+      "description": "Комментарии и цепочки ответов к статьям",
+      "rows": 77,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "blog_comments",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_comments",
+          "column": "blog_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_comments",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_comments",
+          "column": "parent_id",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "blog_comments",
+          "column": "content",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "blog_comments",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        }
+      ]
+    },
+    {
+      "name": "blog_likes",
+      "description": "Оценки публикаций пользователями",
+      "rows": 87,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "blog_likes",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "table": "blog_likes",
+          "column": "blog_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "table": "blog_likes",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "tinyint",
+          "extra": "",
+          "table": "blog_likes",
+          "column": "value",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "DEFAULT_GENERATED",
+          "table": "blog_likes",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        }
+      ]
+    },
+    {
+      "name": "blog_posts",
+      "description": "Статьи, адреса публикаций и обложки",
+      "rows": 38,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "blog_posts",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "title",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "UNI",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "slug",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "short_desc",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "longtext",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "full_text",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "tags",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "thumbnail",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "",
+          "table": "blog_posts",
+          "column": "publish_date",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "blog_posts",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+          "table": "blog_posts",
+          "column": "updated_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "YES"
+        }
+      ]
+    },
+    {
+      "name": "files",
+      "description": "Метаданные вложений личных заметок",
+      "rows": 60,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "files",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "table": "files",
+          "column": "question_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "files",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(200)",
+          "extra": "",
+          "table": "files",
+          "column": "original_name",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(100)",
+          "extra": "",
+          "table": "files",
+          "column": "stored_name",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "files",
+          "column": "size",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "",
+          "table": "files",
+          "column": "uploaded_at",
+          "default": null,
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "notifications",
+      "description": "Общие уведомления кабинета",
+      "rows": 13,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "notifications",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "notifications",
+          "column": "title",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "notifications",
+          "column": "message",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "notifications",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "tinyint(1)",
+          "extra": "",
+          "table": "notifications",
+          "column": "is_active",
+          "default": "1",
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "questions",
+      "description": "Личные заметки, категории, статусы и избранное",
+      "rows": 300,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "questions",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "MUL",
+          "type": "int",
+          "extra": "",
+          "table": "questions",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "questions",
+          "column": "title",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "questions",
+          "column": "description",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(100)",
+          "extra": "",
+          "table": "questions",
+          "column": "category",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(10)",
+          "extra": "",
+          "table": "questions",
+          "column": "status",
+          "default": "unsolved",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "",
+          "table": "questions",
+          "column": "created_at",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "tinyint(1)",
+          "extra": "",
+          "table": "questions",
+          "column": "is_favorite",
+          "default": "0",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "questions",
+          "column": "q_created",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "site_counters",
+      "description": "Поля настроек счётчиков",
+      "rows": 1,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "site_counters",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "site_counters",
+          "column": "code",
+          "default": null,
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "site_favicon",
+      "description": "Ссылка на значок сайта",
+      "rows": 1,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "tinyint unsigned",
+          "extra": "",
+          "table": "site_favicon",
+          "column": "id",
+          "default": "1",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "site_favicon",
+          "column": "url",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "timestamp",
+          "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+          "table": "site_favicon",
+          "column": "updated_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "site_meta",
+      "description": "Заголовки и метаданные страниц",
+      "rows": 3,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "site_meta",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "UNI",
+          "type": "varchar(50)",
+          "extra": "",
+          "table": "site_meta",
+          "column": "page",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "site_meta",
+          "column": "meta_title",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "site_meta",
+          "column": "meta_description",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "site_meta",
+          "column": "meta_keywords",
+          "default": null,
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "support_messages",
+      "description": "Сообщения в обращениях поддержки",
+      "rows": 96,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "support_messages",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "support_messages",
+          "column": "ticket_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "support_messages",
+          "column": "user_id",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "text",
+          "extra": "",
+          "table": "support_messages",
+          "column": "message",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "support_messages",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        }
+      ]
+    },
+    {
+      "name": "support_tickets",
+      "description": "Обращения и их состояние",
+      "rows": 24,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "support_tickets",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "int",
+          "extra": "",
+          "table": "support_tickets",
+          "column": "user_id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "support_tickets",
+          "column": "subject",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "enum('open','closed')",
+          "extra": "",
+          "table": "support_tickets",
+          "column": "status",
+          "default": "open",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "support_tickets",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "",
+          "table": "support_tickets",
+          "column": "updated_at",
+          "default": null,
+          "nullable": "YES"
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "description": "Учётные записи и роли",
+      "rows": 30,
+      "columns": [
+        {
+          "key": "PRI",
+          "type": "int",
+          "extra": "auto_increment",
+          "table": "users",
+          "column": "id",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "UNI",
+          "type": "varchar(50)",
+          "extra": "",
+          "table": "users",
+          "column": "username",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(100)",
+          "extra": "",
+          "table": "users",
+          "column": "email",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "varchar(255)",
+          "extra": "",
+          "table": "users",
+          "column": "password",
+          "default": null,
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "tinyint(1)",
+          "extra": "",
+          "table": "users",
+          "column": "is_admin",
+          "default": "0",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "tinyint(1)",
+          "extra": "",
+          "table": "users",
+          "column": "active",
+          "default": "1",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "users",
+          "column": "created_at",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "",
+          "table": "users",
+          "column": "last_login",
+          "default": null,
+          "nullable": "YES"
+        },
+        {
+          "key": "",
+          "type": "datetime",
+          "extra": "DEFAULT_GENERATED",
+          "table": "users",
+          "column": "date_reg",
+          "default": "CURRENT_TIMESTAMP",
+          "nullable": "NO"
+        },
+        {
+          "key": "",
+          "type": "varchar(120)",
+          "extra": "",
+          "table": "users",
+          "column": "display_name",
+          "default": "",
+          "nullable": "NO"
+        }
+      ]
+    }
+  ],
+  "foreign_keys": [
+    {
+      "name": "answers_ibfk_1",
+      "table": "answers",
+      "column": "question_id",
+      "references_table": "questions",
+      "references_column": "id",
+      "rule": "ON DELETE CASCADE"
+    },
+    {
+      "name": "fk_likes_post",
+      "table": "blog_likes",
+      "column": "blog_id",
+      "references_table": "blog_posts",
+      "references_column": "id",
+      "rule": "ON DELETE CASCADE,"
+    },
+    {
+      "name": "fk_likes_user",
+      "table": "blog_likes",
+      "column": "user_id",
+      "references_table": "users",
+      "references_column": "id",
+      "rule": "ON DELETE CASCADE"
+    },
+    {
+      "name": "files_ibfk_1",
+      "table": "files",
+      "column": "question_id",
+      "references_table": "questions",
+      "references_column": "id",
+      "rule": "ON DELETE CASCADE"
+    },
+    {
+      "name": "questions_ibfk_1",
+      "table": "questions",
+      "column": "user_id",
+      "references_table": "users",
+      "references_column": "id",
+      "rule": "ON DELETE CASCADE"
+    }
+  ]
+}

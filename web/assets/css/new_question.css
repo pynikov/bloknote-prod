@@ -1,0 +1,22 @@
+/* ================================
+   Файл: new_question.css
+   Стили страницы нового вопроса (main.new-question-page)
+   ================================ */
+
+main.new-question-page {
+    background: var(--color-white);
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main.new-question-page h2 {
+    margin-bottom: 1rem;
+}
+
+form.question-form {
+    background: #fafafa;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}

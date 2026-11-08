@@ -1,0 +1,86 @@
+/* ================================
+   footer.css – стили подвала v3
+   Всё содержимое колонок центрировано
+   ================================ */
+
+footer.main-footer{
+    background:#0049a4;               /* насыщенный синий */
+    color:#ffffff;
+    padding:2.5rem 1.25rem 2rem;
+    font-family:sans-serif;
+    font-size:.95rem;
+    text-align:center;                /* общий центр */
+    display:flex;
+}
+
+/* --- сетка --- */
+.footer-grid{
+    max-width:1400px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:2rem 1.5rem;
+    justify-items:center;
+}
+
+/* --- колонки --- */
+.footer-col{ text-align:center; }
+.footer-col.stats img{ display:block; margin:0 auto; }
+
+.counter-placeholder{ display:none; }   /* больше не нужен */
+.footer-col h4{
+    margin:0 0 .8rem;
+    font-size:1.05rem;
+    font-weight:600;
+    color:#ffba08;
+}
+.footer-col ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+.footer-col ul li{margin-bottom:.4rem;}
+.footer-col a{
+    color:#ffffff;
+    text-decoration:none;
+    transition:opacity .2s;
+}
+.footer-col a:hover{opacity:.8;}
+
+/* --- логотип --- */
+.main-footer .logo-text{
+    font-size:1.9rem;
+    font-weight:800;
+    color:#ffffff;
+    text-decoration:none;
+}
+.main-footer .logo-accent{
+    background:linear-gradient(90deg,#ffba08 0%,#ff6a00 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+.main-footer .brand p{margin:.6rem 0 0;}
+
+/* --- контактный e‑mail --- */
+.contact-mail{
+    display:inline-block;
+    font-size:1.2rem;
+    font-weight:700;
+    margin-bottom:1rem;
+    color:#ffffff;
+    text-decoration:none;
+}
+.contact-mail:hover{opacity:.8;}
+
+/* --- плейс‑холдер счётчика --- */
+.counter-placeholder{
+    width:80px;
+    height:31px;
+    border-radius:4px;
+    opacity:.7;
+    margin-left: 50px;
+}
+
+footer.main-footer{display:block;width:100%;margin:0;left:auto;right:auto}.main-footer .footer-grid{width:100%;grid-template-columns:repeat(4,minmax(0,1fr))}.main-footer .footer-col{min-width:0}.main-footer .contact-mail{font-size:1rem;overflow-wrap:anywhere}.main-footer .stats strong{font-size:1.2rem}
+@media(max-width:900px){.main-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.main-footer .footer-grid{grid-template-columns:1fr;gap:26px}}

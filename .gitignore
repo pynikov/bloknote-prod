@@ -1,0 +1,28 @@
+# Локальная конфигурация и рабочие данные
+.env
+.env.*
+!.env.example
+.private/
+config/local.php
+web/config/local.php
+web/logs/
+web/cache/
+web/sessions/
+*.log
+*.pid
+*.bak
+*.tmp
+*.tgz
+*.tar
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+
+# Вложения пользователей хранятся отдельно от репозитория
+demo-storage/
+privateuploads/
+private-uploads/
+web/uploads/
+web/blog_uploads/

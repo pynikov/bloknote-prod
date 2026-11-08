@@ -1,0 +1,157 @@
+/* admin_dashboard.css — компактная адаптивная панель */
+
+:root {
+    --clr-bg:        #ffffff;
+    --clr-border:    #d1d5db;
+    --clr-primary:   #1e3a8a;
+    --clr-accent:    #0ea5e9;
+    --clr-success:   #16a34a;
+    --clr-warning:   #d97706;
+    --clr-danger:    #dc2626;
+    --radius:        6px;
+    --shadow-sm:     0 1px 2px rgba(0,0,0,.06);
+}
+
+main.admin-dashboard {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 2rem clamp(1rem, 4vw, 2rem);
+    background: var(--clr-bg);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+
+/* ---------- навигация ---------- */
+.admin-nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0 0 2rem;
+    padding: 0;
+}
+.admin-nav a {
+    padding: .5rem 1.2rem;
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--clr-primary);
+    transition: background .2s;
+}
+.admin-nav a:hover { background: #eef2ff; }
+
+/* ---------- статистика ---------- */
+.stats-block {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.stat-card {
+    padding: 1.1rem .8rem;
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius);
+    text-align: center;
+    background: #f9fafb;
+    box-shadow: var(--shadow-sm);
+}
+.stat-value {
+    display: block;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--clr-primary);
+    margin-bottom: .35rem;
+}
+.stat-label { font-size: .92rem; color: #475569; }
+
+/* цветовые полосы */
+.stat-card.solved    { border-left: 5px solid var(--clr-success); }
+.stat-card.unsolved  { border-left: 5px solid var(--clr-warning); }
+.stat-card.canceled  { border-left: 5px solid var(--clr-danger); }
+.stat-card.news      { border-left: 5px solid var(--clr-accent); }
+.stat-card.comments  { border-left: 5px solid #6366f1; } /* indigo‑500 */
+.stat-card.likes     { border-left: 5px solid var(--clr-success); }
+.stat-card.dislikes  { border-left: 5px solid var(--clr-danger); }
+
+/* ---------- общие стили для форм ---------- */
+.meta-form,
+.favicon-form,
+.notice-block,
+.metrics-form {
+    background: #f8fafc;
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius);
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 2rem;
+}
+h3 { margin: 0 0 1rem; color: var(--clr-primary); }
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: .9rem;
+}
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: .55rem .7rem;
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius);
+    font-size: .94rem;
+    background: #fff;
+    box-sizing: border-box;
+    transition: border-color .2s;
+}
+input[type="text"]:focus,
+textarea:focus {
+    border-color: var(--clr-accent);
+    outline: none;
+}
+button[type="submit"] {
+    margin-top: 1rem;
+    padding: .6rem 1.3rem;
+    background: var(--clr-primary);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+}
+button[type="submit"]:hover  { background: #162b63; }
+button[type="submit"]:active { transform: scale(.97); }
+
+/* ---------- алерты ---------- */
+.alert {
+    padding: .7rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: var(--radius);
+    font-size: .9rem;
+}
+.alert.success {
+    background: #d1fae5;
+    border: 1px solid #10b981;
+    color: #065f46;
+}
+
+/* ---------- тёмная тема ---------- */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --clr-bg:     #1f2937;
+        --clr-border: #374151;
+        --clr-primary:#93c5fd;
+        --clr-accent: #38bdf8;
+    }
+    main.admin-dashboard,
+    .meta-form,
+    .favicon-form,
+    .notice-block,
+    .metrics-form {
+        background: #111827;
+        color: #e5e7eb;
+    }
+    input[type="text"],
+    textarea { background: #1f2937; color: #f3f4f6; }
+    .stat-card { background: #1e293b; }
+}

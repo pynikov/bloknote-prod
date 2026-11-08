@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /user/
+Disallow: /login.php
+Disallow: /logout.php
+Disallow: /register.php
+Disallow: /config.php
+Disallow: /core/
+Disallow: /templates/
+Disallow: /uploads/
+Disallow: /blog_uploads/
+Disallow: /blog/download.php
+Disallow: /blog/like.php
+Disallow: /blog/add_comment.php
+Disallow: /blog/
+Sitemap: https://bloknote.wdsr.ru/sitemap.xml

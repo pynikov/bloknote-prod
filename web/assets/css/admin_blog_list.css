@@ -1,0 +1,154 @@
+/* =============================================================
+   File: admin_blog_list.css (SECURE + Pagination)
+   ============================================================= */
+
+:root{
+    --list-bg:#ffffff;
+    --list-primary:#1e3a8a;
+    --list-primary-dark:#162b63;
+    --list-secondary:#0ea5e9;
+    --list-secondary-dark:#0284c7;
+    --list-muted:#6b7280;
+    --list-border:#d1d5db;
+    --list-radius:6px;
+    --list-shadow-sm:0 1px 2px rgba(0,0,0,.06);
+    --list-shadow-md:0 4px 8px rgba(0,0,0,.05);
+    --list-max-w:1000px;
+}
+
+/* ---------- Container ---------- */
+main.admin-blog-list{
+    max-width:var(--list-max-w);
+    margin:2rem auto;
+    background:var(--list-bg);
+    padding:clamp(1rem,2vw,1.4rem);
+    border:1px solid var(--list-border);
+    border-radius:var(--list-radius);
+    box-shadow:var(--list-shadow-sm);
+    transition:box-shadow .2s;
+}
+main.admin-blog-list:hover{box-shadow:var(--list-shadow-md);}
+
+main.admin-blog-list h1{
+    margin:.15rem 0 1.2rem;
+    font-size:clamp(1.6rem,2vw + 1rem,2.25rem);
+    color:var(--list-primary);
+    text-align:center;
+}
+
+main.admin-blog-list p a{
+    display:inline-block;
+    background:var(--list-primary);
+    color:#fff;
+    padding:.55rem 1.1rem;
+    border-radius:var(--list-radius);
+    text-decoration:none;
+    font-weight:600;
+    transition:background .2s,transform .1s;
+}
+main.admin-blog-list p a:hover{background:var(--list-primary-dark);}
+main.admin-blog-list p a:active{transform:scale(.97);}
+
+/* ---------- Table ---------- */
+.admin-blog-list table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:.93rem;
+}
+.admin-blog-list th,
+.admin-blog-list td{
+    padding:.65rem .9rem;
+    border:1px solid var(--list-border);
+    text-align:left;
+}
+.admin-blog-list th{
+    background:#f3f4f6;
+    color:var(--list-primary);
+    font-weight:600;
+}
+.admin-blog-list tbody tr:nth-child(odd){background:#f9fafb;}
+.admin-blog-list tbody tr:hover{background:#eef2ff;}
+
+.admin-blog-list a{
+    color:var(--list-secondary);
+    text-decoration:none;
+    transition:color .2s;
+}
+.admin-blog-list a:hover{color:var(--list-secondary-dark);text-decoration:underline;}
+
+/* ---------- Pagination ---------- */
+nav.pager{
+    margin:1.4rem 0 .4rem;
+    text-align:center;
+    display:flex;
+    flex-wrap:wrap;
+    gap:.4rem;
+    justify-content:center;
+}
+.pager-btn,
+.pager-num{
+    display:inline-block;
+    padding:.45rem .85rem;
+    border:1px solid var(--list-border);
+    border-radius:var(--list-radius);
+    background:#f9fafb;
+    font-size:.9rem;
+    text-decoration:none;
+    color:var(--list-primary);
+    transition:background .2s,border-color .2s;
+}
+.pager-btn:hover,
+.pager-num:hover{
+    background:#e0e7ff;
+}
+.pager-num.active{
+    background:var(--list-primary);
+    color:#fff;
+    cursor:default;
+    border-color:var(--list-primary);
+}
+
+/* ---------- Responsive (stacked table) ---------- */
+@media(max-width:600px){
+    .admin-blog-list table,
+    .admin-blog-list thead,
+    .admin-blog-list tbody,
+    .admin-blog-list th,
+    .admin-blog-list td,
+    .admin-blog-list tr{display:block;}
+
+    .admin-blog-list tr{
+        margin-bottom:.9rem;
+        border:1px solid var(--list-border);
+        border-radius:var(--list-radius);
+        overflow:hidden;
+    }
+    .admin-blog-list td{
+        border:none;
+        padding:.55rem .8rem;
+    }
+    .admin-blog-list td::before{
+        content:attr(data-label);
+        font-weight:600;
+        color:var(--list-muted);
+        display:block;
+        margin-bottom:.25rem;
+    }
+    .admin-blog-list th{display:none;}
+}
+
+/* ---------- Dark mode ---------- */
+@media(prefers-color-scheme:dark){
+    :root{
+        --list-bg:#1f2937;
+        --list-border:#374151;
+        --list-muted:#9ca3af;
+    }
+    main.admin-blog-list{color:#f3f4f6;}
+    .admin-blog-list th{background:#374151;}
+    .admin-blog-list tbody tr:nth-child(odd){background:#374151;}
+    .admin-blog-list tbody tr:hover{background:#312e81;}
+    .pager-btn,
+    .pager-num{background:#374151;color:#e5e7eb;}
+    .pager-num.active{background:var(--list-secondary);border-color:var(--list-secondary);}
+}

@@ -1,0 +1,147 @@
+/* =============================================================
+   File: admin_blog_edit.css (SECURE REVISION)
+   Purpose: Styling for /admin/blog_edit.php
+   ============================================================= */
+
+/* ---------- Variables ---------- */
+:root{
+    --adm-bg:#ffffff;
+    --adm-primary:#1e3a8a;
+    --adm-primary-dark:#162b63;
+    --adm-secondary:#0ea5e9;
+    --adm-secondary-dark:#0284c7;
+    --adm-border:#d1d5db;
+    --adm-radius:6px;
+    --adm-shadow-sm:0 1px 2px rgba(0,0,0,.06);
+    --adm-shadow-md:0 4px 8px rgba(0,0,0,.05);
+    --adm-max-w:1000px;
+}
+
+/* ---------- Container ---------- */
+main.admin-blog-edit{
+    max-width:var(--adm-max-w);
+    margin:2rem auto;
+    background:var(--adm-bg);
+    padding:clamp(1rem,2vw,1.25rem);
+    border:1px solid var(--adm-border);
+    border-radius:var(--adm-radius);
+    box-shadow:var(--adm-shadow-sm);
+    transition:box-shadow .2s;
+}
+main.admin-blog-edit:hover{box-shadow:var(--adm-shadow-md);}
+
+main.admin-blog-edit h1{
+    margin:.25rem 0 1rem;
+    font-size:clamp(1.5rem,2vw + 1rem,2.2rem);
+    color:var(--adm-primary);
+    text-align:center;
+}
+
+/* ---------- Form ---------- */
+.admin-blog-edit form{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:.9rem;                /* было 1.4rem, сделали плотнее */
+}
+
+.admin-blog-edit label{
+    font-weight:500;
+    color:var(--adm-primary);
+}
+
+.admin-blog-edit input[type="text"],
+.admin-blog-edit input[type="datetime-local"],
+.admin-blog-edit input[type="file"],
+.admin-blog-edit textarea{
+    width:100%;
+    padding:.55rem .65rem;
+    border:1px solid var(--adm-border);
+    border-radius:var(--adm-radius);
+    font-size:.94rem;
+    transition:border-color .2s,box-shadow .2s;
+}
+
+.admin-blog-edit textarea{
+    min-height:110px;
+    resize:vertical;
+}
+
+.admin-blog-edit input:focus,
+.admin-blog-edit textarea:focus{
+    border-color:var(--adm-secondary);
+    box-shadow:0 0 0 3px rgba(14,165,233,.2);
+    outline:none;
+}
+
+/* ---------- Attachments list ---------- */
+.admin-blog-edit ul{
+    list-style:none;
+    margin:.2rem 0 0;
+    padding:0;
+}
+.admin-blog-edit ul li{
+    background:#f3f4f6;
+    border:1px solid var(--adm-border);
+    border-radius:var(--adm-radius);
+    padding:.35rem .5rem;
+    margin-bottom:.35rem;
+    font-size:.88rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.admin-blog-edit a.att-del{
+    color:#b91c1c;
+    text-decoration:none;
+    font-weight:700;
+    margin-left:.75rem;
+}
+.admin-blog-edit a.att-del:hover{color:#7f1d1d;}
+
+/* ---------- Button ---------- */
+.admin-blog-edit button[type="submit"]{
+    background:var(--adm-primary);
+    color:#fff;
+    border:none;
+    padding:.7rem 1.8rem;
+    font-weight:600;
+    border-radius:var(--adm-radius);
+    cursor:pointer;
+    transition:background .2s,transform .1s;
+}
+.admin-blog-edit button[type="submit"]:hover{background:var(--adm-primary-dark);}
+.admin-blog-edit button[type="submit"]:active{transform:scale(.97);}
+
+/* ---------- CKEditor frame ---------- */
+#cke_full_text{
+    border:1px solid var(--adm-border);
+    border-radius:var(--adm-radius);
+    overflow:hidden;
+}
+
+/* ---------- Responsive ---------- */
+@media(min-width:600px){
+    .admin-blog-edit form{grid-template-columns:1fr 1fr;}
+    .admin-blog-edit label{
+        grid-column:1 / 3;    /* label span 2 */
+        margin-bottom:-.35rem; /* сжимаем вертикальный отступ */
+    }
+    .admin-blog-edit input,
+    .admin-blog-edit textarea,
+    .admin-blog-edit input[type="datetime-local"],
+    .admin-blog-edit input[type="file"]{
+        grid-column:1 / 3;
+    }
+}
+
+/* ---------- Dark mode ---------- */
+@media(prefers-color-scheme:dark){
+    :root{
+        --adm-bg:#1f2937;
+        --adm-border:#374151;
+    }
+    main.admin-blog-edit{color:#f3f4f6;}
+    .admin-blog-edit input,
+    .admin-blog-edit textarea{background:#374151;color:#f3f4f6;}
+    .admin-blog-edit ul li{background:#374151;color:#e5e7eb;}
+}

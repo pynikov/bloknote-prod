@@ -1,0 +1,331 @@
+/* =============================================================
+   view_question.css  (v7)
+   ============================================================= */
+
+/* ---------- базовая палитра (если blog_view.css не подключён) -- */
+:root{
+    --vw-bg:#ffffff;
+    --vw-surface:#f8fafc;
+    --vw-primary:#1e3a8a;
+    --vw-primary-dark:#162b63;
+    --vw-secondary:#0369a1;
+    --vw-secondary-dark:#0a5276;
+    --vw-success:#16a34a;
+    --vw-error:#dc2626;
+    --vw-muted:#6b7280;
+    --vw-border:#e2e8f0;
+    --vw-radius:8px;
+    --vw-shadow-sm:0 1px 3px rgba(0,0,0,.05);
+    --vw-shadow-md:0 4px 12px rgba(0,0,0,.06);
+    --vw-max:920px;
+}
+
+/* =============================================================
+   1.  Контейнер страницы
+   ============================================================= */
+main.view-question-page{
+    max-width: 1200px;
+    margin:1.8rem auto;
+    padding:clamp(1rem,2vw,1.6rem);
+    background:var(--vw-bg);
+    border-radius:var(--vw-radius);
+    box-shadow:var(--vw-shadow-md);
+}
+
+/* =============================================================
+   2.  Универсальная &laquo;карточка&raquo;
+   ============================================================= */
+.view-question-page .card{
+    border-radius:var(--vw-radius);
+    background:var(--vw-surface);
+    margin-bottom:2rem;
+    box-shadow:var(--vw-shadow-sm);
+    overflow:hidden;                 /* чтобы скругление обрезало градиент */
+}
+
+/* — градиентная шапка — */
+.view-question-page .card-header{
+    background:linear-gradient(135deg,var(--vw-primary) 0%,var(--vw-secondary) 100%);
+    color:#fff;
+    padding:1rem 1.35rem;
+    font-size:1.1rem;
+    font-weight:600;
+}
+.view-question-page .card-body{
+    padding:1.35rem 1.5rem;
+}
+
+/* =============================================================
+   3.  Заголовок вопроса + мета
+   ============================================================= */
+.question-title{
+    font-size:clamp(1.6rem,1.4vw + 1rem,1.9rem);
+    font-weight:700;
+    margin:0 0 .65rem;
+    color:var(--vw-primary);
+}
+
+/* — мета‑линия — */
+.question-meta{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+    flex-wrap:wrap;
+    font-size:.9rem;
+    margin-bottom:1.2rem;
+    line-height:1;
+}
+.question-meta .date{color:var(--vw-muted);}
+.question-meta .category{
+    background:var(--vw-primary);
+    color:#fff;
+    padding:.15rem .55rem;
+    border-radius:50rem;
+    font-size:.8rem;
+    font-weight:500;
+}
+
+/* бейдж статуса */
+.status-label{margin-left:auto;}
+.status-label .status{
+    display:inline-flex;align-items:center;gap:.35rem;
+    padding:.22rem .7rem;
+    border-radius:50rem;
+    font-size:.78rem;
+    font-weight:600;
+    color:#fff;
+}
+.status.solved   {background:var(--vw-success);}
+.status.unsolved {background:var(--vw-secondary-dark);}
+.status.canceled {background:var(--vw-error);}
+
+/* =============================================================
+   4.  Описание + вложения
+   ============================================================= */
+.question-description{
+    margin:1.2rem 0 1.6rem;
+    line-height:1.7;
+    color:#334155;
+    white-space:pre-line;
+}
+.question-description pre{
+    background:#0d1117;
+    color:#e2e8f0;
+    border-radius:var(--vw-radius);
+    padding:1.1rem 1.25rem;
+    overflow:auto;
+    font-size:.92rem;
+    line-height:1.5;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.05);
+}
+
+/* вложения‑список */
+.attachments-section{
+    margin-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.7rem;
+    font-size:.9rem;
+}
+.attachments-section a{
+    display:inline-flex;align-items:center;gap:.35rem;
+    color:var(--vw-primary);
+    text-decoration:none;
+    background:#e0f2fe;
+    padding:.2rem .55rem;
+    border-radius:4px;
+    transition:.15s background;
+}
+.attachments-section a:hover{background:#bae6fd;}
+
+/* =============================================================
+   5.  Кнопка &laquo;Редактировать&raquo;
+   ============================================================= */
+.question-actions{text-align:right;margin-top:1.2rem;}
+.question-actions .btn{
+    background:#ffffff;
+    border:1px solid var(--vw-primary);
+    color:var(--vw-primary);
+    padding:.45rem 1rem;
+    border-radius:var(--vw-radius);
+    font-size:.88rem;
+    text-decoration:none;
+    transition:.2s background,.2s color;
+}
+.question-actions .btn:hover{
+    background:var(--vw-primary);
+    color:#fff;
+}
+
+/* =============================================================
+   6.  Ответы
+   ============================================================= */
+.answers-section .answer-item{
+    position:relative;
+    padding:1.25rem 0;
+    border-bottom:1px solid var(--vw-border);
+}
+.answers-section .answer-item:nth-child(odd){
+    background:rgba(2,132,199,.04);   /* лёгкая &laquo;зебра&raquo; */
+}
+.answers-section .answer-content{
+    margin-bottom:.6rem;
+    line-height:1.65;
+    white-space:pre-line;
+    color:#334155;
+}
+.answer-content pre{
+    background:#0d1117;
+    color:#e2e8f0;
+    border-radius:var(--vw-radius);
+    padding:1rem 1.15rem;
+    overflow:auto;
+    font-size:.9rem;
+    margin:0 0 1rem;
+}
+
+/* мета ответа */
+.answer-meta{
+    font-size:.8rem;
+    color:var(--vw-muted);
+}
+.answer-meta em{font-style:normal;margin-right:.6rem;}
+
+/* крестик‑удаление */
+.delete-answer{
+    position:absolute;top:8px;right:8px;
+    background:none;border:none;padding:2px;
+    font-size:.9rem;color:#94a3b8;cursor:pointer;
+    transition:.15s color;
+}
+.delete-answer:hover{color:#ef4444;}
+
+/* =============================================================
+   7.  Пагинация
+   ============================================================= */
+.pagination{
+    margin:1.3rem 0 0;
+    display:flex;flex-wrap:wrap;gap:.5rem;
+}
+.pagination a,
+.pagination strong{
+    padding:.35rem .65rem;
+    border-radius:4px;
+    font-size:.8rem;
+    text-decoration:none;
+}
+.pagination a{
+    background:#e2e8f0;
+    color:#334155;
+    transition:.15s background;
+}
+.pagination a:hover{background:#cbd5e1;}
+.pagination strong{
+    background:var(--vw-secondary);
+    color:#fff;
+}
+
+/* =============================================================
+   8.  Форма ответа
+   ============================================================= */
+form.answer-form{
+    background:#f1f5f9;
+    border-radius:var(--vw-radius);
+    padding:1.2rem 1.35rem;
+}
+.answer-form textarea{
+    width:100%;min-height:140px;
+    border:1px solid var(--vw-border);
+    border-radius:4px;
+    padding:.7rem .8rem;
+    font-size:.94rem;
+    resize:vertical;
+}
+.answer-form textarea:focus{
+    border-color:var(--vw-secondary);
+    outline:none;
+}
+.answer-form .btn{
+    background:var(--vw-primary);
+    color:#fff;
+    border:none;
+    border-radius:var(--vw-radius);
+    padding:.7rem 1.6rem;
+    font-size:.93rem;
+    cursor:pointer;
+    margin-top:.9rem;
+    transition:.15s background,.1s transform;
+}
+.answer-form .btn:hover{background:var(--vw-primary-dark);}
+.answer-form .btn:active{transform:scale(.97);}
+
+/* =============================================================
+   9.  Адаптив
+   ============================================================= */
+@media(max-width:640px){
+    .question-meta{gap:.55rem;}
+    .status-label{margin-left:0;}
+    .question-actions{text-align:left;margin-top:1rem;}
+}
+
+/* =============================================================
+   10. Dark mode
+   ============================================================= */
+@media(prefers-color-scheme:dark){
+    :root{
+        --vw-bg:#1e293b;
+        --vw-surface:#273549;
+        --vw-border:#334155;
+        --vw-muted:#94a3b8;
+    }
+    body{color:#f1f5f9;}
+    main.view-question-page{box-shadow:var(--vw-shadow-sm);}
+    .question-description,
+    .answers-section .answer-content{color:#e2e8f0;}
+    .attachments-section a{background:#334155;color:#e0f2fe;}
+    .attachments-section a:hover{background:#3b82f6;color:#fff;}
+    .pagination a{background:#334155;color:#e2e8f0;}
+    .pagination a:hover{background:#475569;}
+    form.answer-form{background:#334155;}
+}
+
+/* =============================================================
+   11. PATCH: стили для контента CKEditor (только эта страница)
+   ============================================================= */
+.view-question-page .ck-content{
+    white-space:normal;          /* отключаем pre‑line */
+    line-height:1.65;
+    color:#334155;
+}
+
+.view-question-page .ck-content p{margin:0 0 1em;}
+
+.view-question-page .ck-content h1,
+.view-question-page .ck-content h2,
+.view-question-page .ck-content h3,
+.view-question-page .ck-content h4,
+.view-question-page .ck-content h5,
+.view-question-page .ck-content h6{
+    margin:1.2em 0 .6em;
+    font-weight:600;
+    color:var(--vw-primary);
+}
+
+.view-question-page .ck-content ul,
+.view-question-page .ck-content ol{
+    margin:0 0 1em 1.4em;
+    padding:0;
+}
+.view-question-page .ck-content li{margin:0 0 .35em;}
+
+.view-question-page .ck-content pre{
+    background:#0d1117;
+    color:#e2e8f0;
+    padding:1rem 1.25rem;
+    border-radius:8px;
+    overflow:auto;
+    font-size:.9rem;
+}
+
+/* режим plain‑text для старых ответов */
+.view-question-page .plain-text{
+    white-space:pre-line;
+}

@@ -1,0 +1,69 @@
+name: Проверка выпуска
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  documentation:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Документация, ссылки, схемы и состав
+        run: python3 tools/check-release.py
+  application:
+    runs-on: ubuntu-24.04
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: ci-local-only-password
+          MYSQL_DATABASE: bloknote_demo
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-local-only-password"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=15
+    env:
+      BLOKNOTE_PRIVATE_CONFIG: ${{ github.workspace }}/.private/config.php
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: PHP и клиент MySQL
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y php8.3-cli php8.3-mysql php8.3-mbstring php8.3-xml mysql-client
+      - name: Синтаксис PHP и JavaScript
+        run: |
+          find web deploy tools -type f -name '*.php' -print0 | xargs -0 -n1 php8.3 -l
+          for file in web/assets/js/*.js; do node --check "$file"; done
+      - name: Восстановление только в отдельную базу CI
+        env:
+          MYSQL_PWD: ci-local-only-password
+        run: |
+          mysql -h 127.0.0.1 -uroot bloknote_demo < database/demo.sql
+          mysql -h 127.0.0.1 -uroot -e "CREATE USER 'bloknote_reader'@'%' IDENTIFIED BY 'ci-demo-reader'; GRANT SELECT ON bloknote_demo.* TO 'bloknote_reader'@'%';"
+          mkdir -p .private/sessions
+          python3 - <<'PY'
+          from pathlib import Path
+          sample=Path('deploy/private-config.example.php').read_text()
+          Path('.private/config.php').write_text(sample.replace('CHANGE_ME','ci-demo-reader'))
+          PY
+      - name: Структура и данные без обязательных вложений
+        run: php8.3 tools/check-demo-data.php
+      - name: Страницы, кабинеты, права и выход
+        run: |
+          php8.3 -S 127.0.0.1:8080 -t web deploy/php-router.php >/tmp/bloknote-ci.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in 1 2 3 4 5; do
+            if curl --silent --fail http://127.0.0.1:8080/ >/dev/null; then break; fi
+            sleep 1
+          done
+          python3 tools/smoke.py --base-url http://127.0.0.1:8080

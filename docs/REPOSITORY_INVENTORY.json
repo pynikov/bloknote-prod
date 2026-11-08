@@ -1,0 +1,1138 @@
+{
+  "release": "1.0.0",
+  "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
+  "files_count": 231,
+  "directories_count_excluding_root": 33,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": ".github/workflows/checks.yml",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": ".gitignore",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "LICENSE",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "NOTICE",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "README.md",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "RELEASE-MANIFEST.json",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "SECURITY.md",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "VERSION",
+      "category": "Описание и условия выпуска"
+    },
+    {
+      "path": "database/catalog.json",
+      "category": "База данных"
+    },
+    {
+      "path": "database/demo.sql",
+      "category": "База данных"
+    },
+    {
+      "path": "database/schema.sql",
+      "category": "База данных"
+    },
+    {
+      "path": "deploy/nginx/bloknote.conf.example",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/400.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/403.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/404.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/405.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/413.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/500.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/502.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/nginx/errors/503.html",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/php-router.php",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "deploy/private-config.example.php",
+      "category": "Развёртывание"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/DATABASE.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/DEPENDENCIES.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/DIRECTORY_CATALOG.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/FILE_CATALOG.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/MODULE_CATALOG.json",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/MODULE_CATALOG.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/REPOSITORY_INVENTORY.json",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/SCREEN_COVERAGE.md",
+      "category": "Документация"
+    },
+    {
+      "path": "docs/assets/bloknote-logo.png",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/readme-er.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/readme-platform-architecture.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/readme-server-architecture.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/readme-structure.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/readme-technologies.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/LICENSE",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/SOURCE.json",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/css3.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/git.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/github.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/html5.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/javascript.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/linux.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/mysql.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/nginx.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/assets/technology-logos/php.svg",
+      "category": "Иллюстрация или исходный логотип"
+    },
+    {
+      "path": "docs/licenses/chartjs-LICENSE.md",
+      "category": "Документация"
+    },
+    {
+      "path": "screenshots/INDEX.json",
+      "category": "Каталог экранов"
+    },
+    {
+      "path": "screenshots/README.md",
+      "category": "Каталог экранов"
+    },
+    {
+      "path": "screenshots/admin/01-dashboard.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/admin/02-users.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/admin/03-publications.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/admin/04-new-publication.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/admin/05-edit-publication.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/admin/05-support.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/admin/06-logout.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/01-dashboard.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/02-users.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/03-publications.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/04-new-publication.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/05-edit-publication.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/05-support.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/admin/06-logout.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/01-home.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/02-about.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/03-blog.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/04-article.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/05-login.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/06-register.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/07-privacy.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/08-agreement.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/09-attachment-invalid.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/public/10-attachment-missing.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/01-notes.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/02-favorites.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/03-new-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/04-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/04-notifications.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/05-edit-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/05-support.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/06-logout.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/09-missing-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/10-protected-action.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/mobile/user/11-invalid-request.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/01-home.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/02-about.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/03-blog.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/04-article.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/05-login.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/06-register.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/07-privacy.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/08-agreement.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/09-attachment-invalid.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/public/10-attachment-missing.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/01-notes.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/02-favorites.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/03-new-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/04-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/04-notifications.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/05-edit-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/05-support.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/06-logout.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/09-missing-note.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/10-protected-action.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "screenshots/user/11-invalid-request.jpg",
+      "category": "Снимок экрана"
+    },
+    {
+      "path": "tools/build-diagrams.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/build-inventory.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/build-release.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/check-demo-data.php",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/check-release.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "tools/smoke.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
+      "path": "web/.htaccess",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/about.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/admin/blog_edit.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/admin/blog_list.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/admin/index.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/admin/user_action.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/admin/users.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/agreement.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/assets/css/about.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/admin_blog_edit.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/admin_blog_list.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/admin_dashboard.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/admin_users.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/agreement.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/auth.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/blog_index.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/blog_view.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/common.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/dashboard.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/demo-rail.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/edit_question.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/footer.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/header.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/home-original-responsive.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/home.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/new_question.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/notifications.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/page.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/portfolio.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/sidebar.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/support.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/view_question.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/wdsr-attribution.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/css/workspace-ui.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-1.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-10.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-11.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-12.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-13.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-14.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-15.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-16.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-17.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-18.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-19.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-2.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-20.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-21.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-22.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-23.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-24.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-25.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-26.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-27.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-28.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-29.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-3.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-30.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-31.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-32.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-33.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-34.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-35.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-36.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-37.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-38.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-4.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-5.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-6.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-7.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-8.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/article-9.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/img/demo-cover.svg",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/js/demo-rail.js",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/js/home-chart.js",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/js/portfolio.js",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/chart.umd.min.js",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/LICENSE.txt",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/css/all.min.css",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-brands-400.woff2",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-regular-400.woff2",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-solid-900.woff2",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-v4compatibility.woff2",
+      "category": "Ресурс интерфейса"
+    },
+    {
+      "path": "web/blog/add_comment.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/blog/download.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/blog/index.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/blog/like.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/blog/view.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/config.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/core/functions.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/core/portfolio.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/core/wdsr-attribution.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/favicon.ico",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/index.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/login.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/logout.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/privacy.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/register.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/robots.txt",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/sitemap.xml",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/templates/footer.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/templates/header.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/templates/sidebar.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/add_answer.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/dashboard.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/delete_file.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/download.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/edit_question.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/favorite.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/new_question.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/notifications.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/support.php",
+      "category": "Веб-приложение"
+    },
+    {
+      "path": "web/user/view_question.php",
+      "category": "Веб-приложение"
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "direct_files": 10,
+      "direct_directories": 7,
+      "recursive_files": 231
+    },
+    {
+      "path": ".github",
+      "direct_files": 0,
+      "direct_directories": 1,
+      "recursive_files": 1
+    },
+    {
+      "path": ".github/workflows",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1
+    },
+    {
+      "path": "database",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3
+    },
+    {
+      "path": "deploy",
+      "direct_files": 2,
+      "direct_directories": 1,
+      "recursive_files": 11
+    },
+    {
+      "path": "deploy/nginx",
+      "direct_files": 1,
+      "direct_directories": 1,
+      "recursive_files": 9
+    },
+    {
+      "path": "deploy/nginx/errors",
+      "direct_files": 8,
+      "direct_directories": 0,
+      "recursive_files": 8
+    },
+    {
+      "path": "docs",
+      "direct_files": 11,
+      "direct_directories": 2,
+      "recursive_files": 29
+    },
+    {
+      "path": "docs/assets",
+      "direct_files": 6,
+      "direct_directories": 1,
+      "recursive_files": 17
+    },
+    {
+      "path": "docs/assets/technology-logos",
+      "direct_files": 11,
+      "direct_directories": 0,
+      "recursive_files": 11
+    },
+    {
+      "path": "docs/licenses",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1
+    },
+    {
+      "path": "screenshots",
+      "direct_files": 2,
+      "direct_directories": 4,
+      "recursive_files": 58
+    },
+    {
+      "path": "screenshots/admin",
+      "direct_files": 7,
+      "direct_directories": 0,
+      "recursive_files": 7
+    },
+    {
+      "path": "screenshots/mobile",
+      "direct_files": 0,
+      "direct_directories": 3,
+      "recursive_files": 28
+    },
+    {
+      "path": "screenshots/mobile/admin",
+      "direct_files": 7,
+      "direct_directories": 0,
+      "recursive_files": 7
+    },
+    {
+      "path": "screenshots/mobile/public",
+      "direct_files": 10,
+      "direct_directories": 0,
+      "recursive_files": 10
+    },
+    {
+      "path": "screenshots/mobile/user",
+      "direct_files": 11,
+      "direct_directories": 0,
+      "recursive_files": 11
+    },
+    {
+      "path": "screenshots/public",
+      "direct_files": 10,
+      "direct_directories": 0,
+      "recursive_files": 10
+    },
+    {
+      "path": "screenshots/user",
+      "direct_files": 11,
+      "direct_directories": 0,
+      "recursive_files": 11
+    },
+    {
+      "path": "tools",
+      "direct_files": 6,
+      "direct_directories": 0,
+      "recursive_files": 6
+    },
+    {
+      "path": "web",
+      "direct_files": 12,
+      "direct_directories": 6,
+      "recursive_files": 113
+    },
+    {
+      "path": "web/admin",
+      "direct_files": 5,
+      "direct_directories": 0,
+      "recursive_files": 5
+    },
+    {
+      "path": "web/assets",
+      "direct_files": 0,
+      "direct_directories": 4,
+      "recursive_files": 75
+    },
+    {
+      "path": "web/assets/css",
+      "direct_files": 26,
+      "direct_directories": 0,
+      "recursive_files": 26
+    },
+    {
+      "path": "web/assets/img",
+      "direct_files": 39,
+      "direct_directories": 0,
+      "recursive_files": 39
+    },
+    {
+      "path": "web/assets/js",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3
+    },
+    {
+      "path": "web/assets/vendor",
+      "direct_files": 1,
+      "direct_directories": 1,
+      "recursive_files": 7
+    },
+    {
+      "path": "web/assets/vendor/fontawesome",
+      "direct_files": 1,
+      "direct_directories": 2,
+      "recursive_files": 6
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/css",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts",
+      "direct_files": 4,
+      "direct_directories": 0,
+      "recursive_files": 4
+    },
+    {
+      "path": "web/blog",
+      "direct_files": 5,
+      "direct_directories": 0,
+      "recursive_files": 5
+    },
+    {
+      "path": "web/core",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3
+    },
+    {
+      "path": "web/templates",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3
+    },
+    {
+      "path": "web/user",
+      "direct_files": 10,
+      "direct_directories": 0,
+      "recursive_files": 10
+    }
+  ]
+}

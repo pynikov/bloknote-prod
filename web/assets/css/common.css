@@ -1,0 +1,109 @@
+/* ================================
+   Файл: common.css
+   Общие стили для всего сайта
+   ================================ */
+
+/* Сброс базовых отступов, полей и стандартных стилей */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Используем переменные для основной цветовой гаммы */
+:root {
+    --color-primary: #0049a4;
+    --color-secondary: #2980b9;
+    --color-bg: #f9f9f9;
+    --color-white: #fff;
+    --color-black: #000;
+    --color-success: #27ae60;
+    --color-error: #e74c3c;
+    --font-main: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* Базовые стили body */
+body {
+    font-family: var(--font-main);
+    background: var(--color-bg);
+    color: var(--color-primary);
+    line-height: 1.5;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.5em;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* Ссылки */
+a {
+    color: var(--color-secondary);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Кнопки-ссылки */
+.btn-link {
+    color: var(--color-error);
+    font-weight: 500;
+    cursor: pointer;
+}
+.btn-link:hover {
+    color: #c0392b; /* немного темнее при наведении */
+}
+
+/* Основные alert-блоки */
+.alert {
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 4px;
+    font-weight: 500;
+}
+.alert.error {
+    background-color: rgba(231, 76, 60, 0.1);
+    color: var(--color-error);
+    border: 1px solid var(--color-error);
+}
+.alert.success {
+    background-color: rgba(39, 174, 96, 0.1);
+    color: var(--color-success);
+    border: 1px solid var(--color-success);
+}
+
+/* Простые формы */
+form {
+    margin: 1rem 0;
+}
+label {
+    display: block;
+    margin: 0.5rem 0 0.2rem;
+    font-weight: 500;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+button[type="submit"] {
+    background: var(--color-secondary);
+    color: var(--color-white);
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+button[type="submit"]:hover {
+    background: #1f5f7f; /* затемняем при наведении */
+}

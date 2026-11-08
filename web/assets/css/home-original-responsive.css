@@ -1,0 +1,47 @@
+/* Original homepage: one content gutter, with a separate reference column. */
+.content-wrapper:has(> .original-home-layout){padding:28px 24px 36px;color:#334155}
+.original-home-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;max-width:1400px;margin:0 auto;align-items:start;text-align:left}
+.original-home-layout .semi-transparent-block{display:block;width:100%;max-width:none;min-width:0;margin:0;padding:36px;background:#fff;border-radius:12px;box-shadow:0 4px 20px rgba(15,23,42,.05)}
+.original-home-layout main.public-home{max-width:100%;padding:0;background:transparent;color:#334155}
+.original-home-layout aside.sidebar{display:block;width:auto;min-width:0;margin:0;padding:18px;background:#f1f5f9;border-color:#dbe2ea}
+.original-home-layout .home-content,.original-home-layout .info-blocks,.original-home-layout .kb-stats-extended,.original-home-layout .monthly-stats,.original-home-layout .call-to-action{width:100%;max-width:100%;margin-left:0;margin-right:0}
+.original-home-layout .home-content{margin-bottom:32px}
+.original-home-layout .home-content .main-heading{font-size:clamp(26px,2.5vw,34px);line-height:1.25;max-width:840px;margin:0 auto 20px;color:#1e293b}
+.original-home-layout .home-content p{color:#475569;line-height:1.65;margin-bottom:12px}
+.original-home-layout .home-content .intro-text{font-size:17px}
+.original-home-layout .info-blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.original-home-layout .info-card{min-width:0;max-width:100%;width:100%;margin:0;padding:24px;border-color:#dbe2ea;border-radius:8px;box-shadow:none}
+.original-home-layout .info-card h2{font-size:20px;line-height:1.35;margin-bottom:14px}
+.original-home-layout .info-card p,.original-home-layout .info-card ul{font-size:15px;line-height:1.65;color:#475569}
+.original-home-layout .info-card p+p{margin-top:12px}
+.original-home-layout .info-card li+li{margin-top:9px}
+.original-home-layout .stat-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.original-home-layout .stat-card{width:auto;min-width:0;margin:0}
+.original-home-layout .stat-label{font-size:14px!important;line-height:1.5}
+.original-home-layout .stats-grid{display:block;width:100%;max-width:100%;padding:0}
+.original-home-layout .chart-container{width:100%;min-width:0;height:300px}
+.original-home-layout .sidebar ul{max-width:100%}
+.original-home-layout .monthly-stats{border-radius:8px}
+.original-home-layout .sidebar .sidebar-section{margin-bottom:0}
+@media(max-width:1050px){.original-home-layout{grid-template-columns:minmax(0,1fr)}.original-home-layout .docs-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.original-home-layout .docs-list li{border-right:1px solid #eee}}
+@media(max-width:700px){
+ .content-wrapper:has(> .original-home-layout){padding:16px 12px 24px}
+ .original-home-layout{gap:16px}
+ .original-home-layout .semi-transparent-block{padding:24px 18px;margin:0}
+ .original-home-layout .home-content .main-heading{font-size:27px;line-height:1.3;margin-bottom:18px}
+ .original-home-layout .home-content .intro-text{font-size:16px}
+ .original-home-layout .home-content{text-align:left;margin-bottom:26px}
+ .original-home-layout .home-content p{font-size:15px;line-height:1.65}
+ .original-home-layout .info-blocks{grid-template-columns:1fr;gap:16px}
+ .original-home-layout .info-card{padding:20px 16px}
+ .original-home-layout .info-card h2{font-size:19px}
+ .original-home-layout .stat-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .original-home-layout .stat-card{padding:14px 10px}
+ .original-home-layout .stat-label{font-size:13px!important}
+ .original-home-layout .docs-list{grid-template-columns:1fr}
+ .original-home-layout .chart-container{height:280px;padding:8px}
+ .original-home-layout .call-to-action{padding:8px 0;margin-bottom:8px}
+ .original-home-layout .call-to-action h2{font-size:24px}
+ .original-home-layout .monthly-stats{overflow:hidden;padding:22px 10px}
+ .original-home-layout .kb-stats-extended h2,.original-home-layout .monthly-stats h2{font-size:22px;line-height:1.35}
+}

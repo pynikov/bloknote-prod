@@ -1,0 +1,225 @@
+/* =============================================================
+   blog_view.css (v4) – полный стиль страницы поста
+   ============================================================= */
+
+:root{
+    --vw-bg:#fff;
+    --vw-primary:#1e3a8a;
+    --vw-primary-dark:#162b63;
+    --vw-secondary: #015e83;
+    --vw-secondary-dark:#0284c7;
+    --vw-muted:#6b7280;
+    --vw-border:#d1d5db;
+    --vw-radius:6px;
+    --vw-shadow-sm:0 1px 2px rgba(0,0,0,.06);
+    --vw-shadow-md:0 4px 8px rgba(0,0,0,.05);
+    --vw-max:1000px;
+}
+
+/* ---------- Container ---------- */
+main.blog-view{
+    max-width:var(--vw-max);
+    margin:1.2rem auto;
+    padding:clamp(.9rem,2vw,1.4rem);
+    background:var(--vw-bg);
+    border:1px solid var(--vw-border);
+    border-radius:var(--vw-radius);
+    box-shadow:var(--vw-shadow-sm);
+    transition:.2s box-shadow;
+}
+main.blog-view:hover{box-shadow:var(--vw-shadow-md);}
+
+/* ---------- Headings ---------- */
+.blog-view h1{
+    margin:0 0 .4em;
+    font-size:clamp(1.6rem,2vw + 1rem,2.1rem);
+    color:var(--vw-primary);
+}
+
+/* ---------- Meta & tags ---------- */
+.meta{font-size:.9rem;color:var(--vw-muted);margin-bottom:.9rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem;}
+.tag{background:#eef2ff;color:#3730a3;padding:.25em .55em;font-size:.78rem;border-radius:4px;}
+
+/* ---------- Thumbnail ---------- */
+figure.thumb{
+    margin:0 0 1rem;
+    text-align:center;
+}
+figure.thumb img{
+    width:100%;
+    max-width:600px;
+    height:auto;
+    border:1px solid var(--vw-border);
+    border-radius:4px;
+    cursor:zoom-in;
+    transition:opacity .15s;
+}
+figure.thumb img:hover{opacity:.9;}
+
+/* ---------- Body (текст + код) ---------- */
+.article-body{
+    position:relative;
+    margin:1.4rem auto 0;
+    max-width:900px;          /* &laquo;коридор&raquo; для чтения */
+    padding:1.35rem 1.6rem;
+    line-height:1.65;
+    color:#374151;
+    background:rgba(255,255,255,.80);
+    border:1px solid rgba(0,0,0,.05);
+    border-radius:var(--vw-radius);
+    box-shadow:var(--vw-shadow-sm);
+    backdrop-filter:blur(4px);
+    transition:box-shadow .25s;
+}
+.article-body:hover{box-shadow:var(--vw-shadow-md);}
+
+/* ---------- Code blocks ---------- */
+.article-body pre{
+    background:#0d1117;       /* github‑dark */
+    border-radius:6px;
+    padding:1rem;
+    overflow:auto;
+    font-size:.95rem;
+    line-height:1.45;
+    margin:0 0 1.2rem;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.04),
+    0 2px 3px rgba(0,0,0,.08);
+}
+.article-body pre code{display:block}
+
+/* ---------- Likes ---------- */
+.likes-block{display:inline-flex;gap:.55rem;margin:1.1rem 0;}
+.likes-block button{
+    border:1px solid var(--vw-border);
+    background:#f9fafb;
+    padding:.42rem .85rem;
+    font-size:1rem;line-height:1;
+    border-radius:var(--vw-radius);
+    display:flex;align-items:center;gap:.33rem;
+    cursor:pointer;
+    transition:.15s background,.15s border-color,.1s transform;
+}
+.likes-block button.active,
+.likes-block button:hover{
+    background:var(--vw-secondary);color:#fff;
+    border-color:var(--vw-secondary-dark);
+}
+.likes-block button:active{transform:scale(.97);}
+
+/* ---------- Attachments ---------- */
+.attachments h3{margin:.2rem 0 1rem;font-size:1.2rem;}
+
+/* современная таблица */
+.attach-table{
+    border-collapse:separate;
+    border-spacing:0;
+    width:100%;
+    font-size:.93rem;
+    box-shadow:var(--vw-shadow-sm);
+    overflow:hidden;          /* чтобы углы не &laquo;торчали&raquo; */
+}
+.attach-table thead tr{
+    background:linear-gradient(135deg,var(--vw-secondary) 0%,var(--vw-secondary-dark) 100%);
+    color:#fff;
+}
+.attach-table th,
+.attach-table td{
+    border:none;
+    padding:.60rem .75rem;
+}
+.attach-table th:first-child{border-top-left-radius:var(--vw-radius);}
+.attach-table th:last-child {border-top-right-radius:var(--vw-radius);}
+.attach-table tr:last-child td:first-child{border-bottom-left-radius:var(--vw-radius);}
+.attach-table tr:last-child td:last-child {border-bottom-right-radius:var(--vw-radius);}
+
+/* зебра + hover */
+.attach-table tbody tr:nth-child(odd){background:rgba(99,102,241,.05);}
+.attach-table tbody tr:hover        {background:rgba(99,102,241,.12);}
+
+.attach-table td.count{text-align:center;}
+.attach-table a{
+    display:inline-flex;
+    align-items:center;
+    gap:.4rem;
+    color:var(--vw-primary);
+    text-decoration:none;
+    transition:color .15s;
+}
+.attach-table a::before{
+    content:'⬇';
+    font-size:.8rem;
+    opacity:.6;
+    transition:opacity .25s,transform .25s;
+}
+.attach-table a:hover{
+    color:var(--vw-secondary-dark);
+}
+.attach-table a:hover::before{
+    opacity:1;
+    transform:translateY(2px);
+}
+
+/* ---------- Comments ---------- */
+.comments h3{margin:0 0 .9rem;font-size:1.2rem;color:var(--vw-primary);}
+.comments div{margin-bottom:.75rem;line-height:1.45;}
+.comments strong{color:var(--vw-primary);}
+.comments em{font-size:.8rem;color:var(--vw-muted);}
+.comments textarea{
+    width:100%;min-height:90px;
+    border:1px solid var(--vw-border);border-radius:4px;
+    padding:.55rem .65rem;font-size:.93rem;resize:vertical;
+}
+.comments textarea:focus{border-color:var(--vw-secondary);outline:none;}
+.comments button[type="submit"]{
+    background:var(--vw-primary);color:#fff;
+    border:none;border-radius:var(--vw-radius);
+    padding:.6rem 1.4rem;margin-top:.4rem;
+    font-size:.93rem;cursor:pointer;
+    transition:.2s background,.1s transform;
+}
+.comments button[type="submit"]:hover{background:var(--vw-primary-dark);}
+.comments button[type="submit"]:active{transform:scale(.97);}
+
+/* ---------- Pagination ---------- */
+.pagination{margin:1rem 0;display:flex;flex-wrap:wrap;gap:.45rem;}
+.pagination a,
+.pagination strong{
+    padding:.3rem .6rem;border:1px solid var(--vw-border);
+    border-radius:4px;font-size:.85rem;text-decoration:none;
+}
+.pagination a{color:var(--vw-primary);}
+.pagination a:hover{background:#e0e7ff;}
+.pagination strong{
+    background:var(--vw-secondary);color:#fff;border-color:var(--vw-secondary-dark);
+}
+
+/* ---------- Responsive tweaks ---------- */
+@media(max-width:700px){
+    .likes-block button{padding:.38rem .65rem;}
+}
+@media(max-width:600px){
+    .article-body{padding:1rem;}
+    .attach-table{font-size:.9rem;}
+}
+
+/* ---------- Dark mode ----------------------------------------- */
+@media(prefers-color-scheme:dark){
+    :root{
+        --vw-bg:#1f2937;--vw-border:#374151;--vw-muted:#9ca3af;
+    }
+    body{color:#e5e7eb;}
+    .article-body{
+        color:#e5e7eb;
+        background:rgba(31,41,55,.70);
+        border-color:rgba(255,255,255,.08);
+    }
+    .attach-table thead tr{background:linear-gradient(135deg,var(--vw-secondary-dark) 0%,var(--vw-primary-dark) 100%);}
+    .attach-table tbody tr:nth-child(odd){background:rgba(99,102,241,.10);}
+    .attach-table tbody tr:hover{background:rgba(99,102,241,.18);}
+    .likes-block button{
+        background:#374151;border-color:#4b5563;color:#f3f4f6;
+    }
+    .likes-block button.active,
+    .likes-block button:hover{background:var(--vw-secondary-dark);}
+}

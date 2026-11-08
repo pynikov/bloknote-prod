@@ -1,0 +1,197 @@
+/* ================================
+   Файл: dashboard.css
+   Стили личного кабинета (main.dashboard, .filter-form и т.д.)
+   ================================ */
+
+main.dashboard {
+    background: var(--color-white);
+    padding: 1rem 2rem;
+    margin-bottom: 20px;
+}
+
+main.dashboard h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* --- Фильтр-форма --- */
+.filter-form {
+    display: flex;
+    flex-wrap: wrap;     /* Разрешаем перенос, если не хватает места */
+    gap: 1rem;           /* Расстояние между элементами по обеим осям */
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+
+}
+
+/* Поле поиска — может растягиваться на свободное место */
+.filter-form .search-input {
+    flex: 1 1 250px;    /* Базовая ширина ~250px, может расти при наличии места */
+    min-width: 150px;   /* Не даём сжиматься слишком сильно */
+}
+
+/* Селекты — фиксированная (или узкая гибкая) ширина */
+.filter-form select {
+    flex: 0 0 160px;    /* Занимают 160px, не растягиваются */
+}
+
+/* Диапазон дат (с ... по ...) */
+.date-range {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 0 0 auto;       /* Не растягивается, остаётся "по содержимому" */
+}
+
+.date-range input[type="date"] {
+    width: 120px;         /* Фиксированная ширина каждого поля даты */
+}
+
+/* Кнопки фильтра/избранного */
+.filter-form button {
+    flex: 0 0 120px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* --- Таблица вопросов --- */
+.questions-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--color-white);
+}
+
+.questions-table thead {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+.questions-table th,
+.questions-table td {
+    text-align: left;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+}
+
+/* Ширина столбцов через nth-child (пример на 6 столбцов: №, *, Дата, Категория, Вопрос, Статус) */
+.questions-table th:nth-child(1),
+.questions-table td:nth-child(1) {
+    width: 30px;   /* № */
+}
+.questions-table th:nth-child(2),
+.questions-table td:nth-child(2) {
+    width: 30px;   /* * (избранное) */
+}
+.questions-table th:nth-child(3),
+.questions-table td:nth-child(3) {
+    width: 100px;  /* Дата */
+}
+.questions-table th:nth-child(4),
+.questions-table td:nth-child(4) {
+    width: 100px;  /* Категория */
+}
+.questions-table th:nth-child(5),
+.questions-table td:nth-child(5) {
+    width: 400px;  /* Вопрос */
+}
+.questions-table th:nth-child(6),
+.questions-table td:nth-child(6) {
+    width: 100px;  /* Статус */
+}
+.questions-table th:nth-child(7),
+.questions-table td:nth-child(7) {
+    width: 100px;  /* Статус */
+}
+/* Иконка "звездочка" (избранное) */
+.fav-icon {
+    color: #f1c40f;
+    cursor: pointer;
+}
+.fav-icon.fa-regular {
+    opacity: 0.6;
+}
+.fav-icon.fa-solid {
+    opacity: 1;
+}
+
+/* Статусы вопросов */
+.status {
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    color: var(--color-white);
+}
+.status.solved {
+    background: var(--color-success);
+}
+.status.unsolved {
+    background: var(--color-secondary);
+}
+.status.canceled {
+    background: var(--color-error);
+}
+
+/* --- Пагинация --- */
+.pagination {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+.pagination a {
+    display: inline-block;
+    margin: 0 0.3rem;
+    padding: 0.5rem 1rem;
+    background: #eee;
+    color: var(--color-primary);
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.pagination a:hover {
+    background: #ccc;
+}
+.pagination a.current {
+    background: var(--color-secondary);
+    color: var(--color-white);
+    pointer-events: none;
+    cursor: default;
+}
+
+/* -------------------------------------------------
+   Таблица вопросов: размеры колонок + выравнивание
+   ------------------------------------------------- */
+.questions-table{
+    table-layout: fixed;   /* ширины соблюдаются, текст сворачивается */
+}
+
+/* центруем всё… */
+.questions-table th,
+.questions-table td{
+    text-align: center;
+}
+
+/* …кроме колонки &laquo;Вопрос&raquo; (5‑я) */
+.questions-table th:nth-child(5),
+.questions-table td:nth-child(5){
+    text-align: left;
+}
+
+/* актуальные ширины (подгоняйте при желании) */
+.questions-table th:nth-child(1),
+.questions-table td:nth-child(1){width:70px;}      /* № */
+
+.questions-table th:nth-child(2),
+.questions-table td:nth-child(2){width:120px;}      /* ★ избранное */
+
+.questions-table th:nth-child(3),
+.questions-table td:nth-child(3){width:160px;}     /* Дата */
+
+.questions-table th:nth-child(4),
+.questions-table td:nth-child(4){width:160px;}     /* Категория */
+
+.questions-table th:nth-child(5),
+.questions-table td:nth-child(5){width:auto;}      /* Вопрос – свободная */
+
+.questions-table th:nth-child(6),
+.questions-table td:nth-child(6){width:130px;}     /* Статус */
+
+.questions-table th:nth-child(7),
+.questions-table td:nth-child(7){width:110px;}     /* Действие */

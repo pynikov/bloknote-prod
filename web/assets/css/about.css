@@ -1,0 +1,95 @@
+/* = about.css ===================================================== */
+
+:root{
+
+    --font-size:   1rem;          /* базовый 16 px */
+    --line:        1.6;
+    --primary:     #1e3a8a;
+    --secondary:   #0ea5e9;
+    --accent:      #ff9800;
+    --text-main:   #374151;
+    --text-muted:  #6b7280;
+    --card-bg:     #ffffffee;
+    --radius:      12px;
+    --shadow:      0 8px 24px rgba(0,0,0,.08);
+    --max:         1100px;
+}
+
+/* ---------- базовая сетка / контейнер --------------------------- */
+.center-wrapper{
+    display:flex;justify-content:center;
+    margin:40px auto;
+}
+.semi-transparent-block{
+    width:100%;max-width:var(--max);
+    padding:32px 40px;
+    background:var(--card-bg);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    box-sizing:border-box;
+    backdrop-filter:blur(4px);
+}
+
+/* ---------- типографика ---------------------------------------- */
+.about-page{font-family:var(--font-main);font-size:var(--font-size);
+    line-height:var(--line);color:var(--text-main);}
+
+/* ---------- HERO ------------------------------------------------ */
+.about-hero{text-align:center;margin:-60px auto 40px;}
+.about-hero .center-wrapper{margin:0;}
+.about-hero h1{font-size:2.75rem;font-weight:800;margin:0;color:var(--primary);}
+.about-hero .subtitle{margin-top:8px;font-size:1rem;color:var(--text-muted);}
+
+/* ---------- Секции --------------------------------------------- */
+.about-block{margin:48px 0;}
+.about-block .semi-transparent-block{padding:32px 40px;}
+.about-block h2{
+    font-size:1.75rem;font-weight:700;
+    margin:0 0 24px;color:var(--primary);
+}
+
+/* ---------- Факты ---------------------------------------------- */
+.facts-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.fact-card{
+    flex:1 1 200px;max-width:240px;text-align:center;
+    background:var(--card-bg);border:1px solid #e5e7eb;
+    border-radius:10px;padding:28px 20px;box-shadow:var(--shadow);
+}
+.fact-num{font-size:2rem;font-weight:700;color:var(--secondary);}
+.fact-label{font-size:.875rem;color:var(--text-muted);}
+
+/* ---------- Принципы ------------------------------------------- */
+.principle-list{list-style:none;padding:0;display:grid;gap:16px;}
+.principle-list li{display:flex;gap:12px;align-items:flex-start;}
+.principle-list i{color:var(--secondary);padding-top:.2rem;font-size:1.1rem;}
+
+/* ---------- Roadmap ------------------------------------------- */
+.roadmap-list{list-style:none;padding:0;counter-reset:step;}
+.roadmap-list li{position:relative;padding-left:40px;margin-bottom:16px;}
+.roadmap-list li::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;
+    background:var(--primary);color:#fff;display:grid;place-items:center;
+    font-size:.875rem;font-weight:600;
+}
+
+/* ---------- CTA ------------------------------------------------ */
+.about-cta{text-align:center;margin:56px 0 64px;}
+.about-cta .semi-transparent-block{padding:48px 32px 60px;}
+.about-cta h2{font-size:2rem;margin:0 0 24px;}
+.btn-primary{
+    display:inline-block;padding:16px 48px;font-weight:600;
+    background:var(--primary);color:#fff;border-radius:8px;text-decoration:none;
+    transition:background .2s,transform .1s;
+}
+.btn-primary:hover{background:#162b63;}
+.btn-primary:active{transform:scale(.97);}
+
+/* ---------- Responsive (&le;700px) -------------------------------- */
+@media(max-width:700px){
+    .semi-transparent-block{padding:24px;}
+    .about-hero .semi-transparent-block{padding:48px 24px 56px;}
+    .about-block h2{font-size:1.5rem;}
+    .btn-primary{padding:14px 40px;font-size:.9375rem;}
+    .facts-grid{flex-direction:column;align-items:center;}
+}

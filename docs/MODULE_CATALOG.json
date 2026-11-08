@@ -1,0 +1,699 @@
+{
+  "release": "1.0.0",
+  "public_modules": [
+    {
+      "name": "Главная",
+      "path": "web/index.php",
+      "description": "Описание сервиса, общие показатели и график активности по месяцам."
+    },
+    {
+      "name": "О проекте",
+      "path": "web/about.php",
+      "description": "Назначение Блокнота и основные возможности."
+    },
+    {
+      "name": "Каталог публикаций",
+      "path": "web/blog/index.php",
+      "description": "Статьи, поиск по материалам и переход в полный текст."
+    },
+    {
+      "name": "Публикация",
+      "path": "web/blog/view.php",
+      "description": "Текст статьи, теги, комментарии и сведения о вложениях."
+    },
+    {
+      "name": "Файл публикации",
+      "path": "web/blog/download.php",
+      "description": "Выдача существующего вложения по ID с проверкой пути."
+    },
+    {
+      "name": "Выбор кабинета",
+      "path": "web/login.php",
+      "description": "Выбор роли и создание сессии."
+    },
+    {
+      "name": "Регистрация",
+      "path": "web/register.php",
+      "description": "Переход к доступным демонстрационным кабинетам."
+    },
+    {
+      "name": "Политика данных",
+      "path": "web/privacy.php",
+      "description": "Описание данных демонстрации."
+    },
+    {
+      "name": "Условия использования",
+      "path": "web/agreement.php",
+      "description": "Правила доступа и использования."
+    },
+    {
+      "name": "Подтверждение выхода",
+      "path": "web/logout.php",
+      "description": "Подтверждение и завершение сессии."
+    }
+  ],
+  "workspace_modules": [
+    {
+      "name": "Мои заметки",
+      "path": "web/user/dashboard.php",
+      "description": "Таблица личных записей с датами, категориями и статусами."
+    },
+    {
+      "name": "Поиск и фильтры",
+      "path": "web/user/dashboard.php",
+      "description": "Поиск по тексту, категория, статус, диапазон дат и серверная пагинация."
+    },
+    {
+      "name": "Избранное",
+      "path": "web/user/dashboard.php",
+      "description": "Режим избранных записей с сохранением текущего поиска."
+    },
+    {
+      "name": "Карточка заметки",
+      "path": "web/user/view_question.php",
+      "description": "Описание, ответы, состояние записи и вложения."
+    },
+    {
+      "name": "Скачивание вложения",
+      "path": "web/user/download.php",
+      "description": "Чтение файла после проверки владельца записи и разрешённого каталога."
+    },
+    {
+      "name": "Новая заметка",
+      "path": "web/user/new_question.php",
+      "description": "Форма заголовка, текста, категории, статуса и вложений."
+    },
+    {
+      "name": "Редактирование заметки",
+      "path": "web/user/edit_question.php",
+      "description": "Заполненная форма выбранной личной записи."
+    },
+    {
+      "name": "Уведомления",
+      "path": "web/user/notifications.php",
+      "description": "Лента объявлений и событий сайта."
+    },
+    {
+      "name": "Обращения",
+      "path": "web/user/support.php",
+      "description": "История обращений и переписка пользователя."
+    },
+    {
+      "name": "Форма обращения",
+      "path": "web/user/support.php",
+      "description": "Тема и исходное сообщение."
+    },
+    {
+      "name": "Ответ в обращении",
+      "path": "web/user/support.php",
+      "description": "Форма сообщения внутри выбранного обращения."
+    },
+    {
+      "name": "Навигация по кабинетам",
+      "path": "web/templates/header.php",
+      "description": "Верхнее меню и панель выбора роли."
+    },
+    {
+      "name": "Справочники",
+      "path": "web/templates/sidebar.php",
+      "description": "25 ссылок на документацию языков и технологий."
+    }
+  ],
+  "administration_modules": [
+    {
+      "name": "Общие показатели",
+      "path": "web/admin/index.php",
+      "description": "Десять показателей по пользователям, заметкам, ответам и статусам."
+    },
+    {
+      "name": "Метаданные главной",
+      "path": "web/admin/index.php",
+      "description": "Поля заголовка, описания и ключевых слов."
+    },
+    {
+      "name": "Значок сайта",
+      "path": "web/admin/index.php",
+      "description": "Поле адреса favicon."
+    },
+    {
+      "name": "Общее уведомление",
+      "path": "web/admin/index.php",
+      "description": "Форма заголовка и текста объявления."
+    },
+    {
+      "name": "Поля счётчиков",
+      "path": "web/admin/index.php",
+      "description": "Поле кода аналитики; исполнение кода из базы отключено."
+    },
+    {
+      "name": "Пользователи",
+      "path": "web/admin/users.php",
+      "description": "Реестр учётных записей и признаки их активности."
+    },
+    {
+      "name": "Добавление пользователя",
+      "path": "web/admin/users.php",
+      "description": "Форма имени, почты и пароля."
+    },
+    {
+      "name": "Состояние учётной записи",
+      "path": "web/admin/user_action.php",
+      "description": "Адреса блокировки, разблокировки и удаления пользователя."
+    },
+    {
+      "name": "Публикации",
+      "path": "web/admin/blog_list.php",
+      "description": "Реестр статей с датами и переходами к редактору."
+    },
+    {
+      "name": "Новая публикация",
+      "path": "web/admin/blog_edit.php",
+      "description": "Заголовок, адрес, анонс, текст, теги и дата публикации."
+    },
+    {
+      "name": "Редактор публикации",
+      "path": "web/admin/blog_edit.php",
+      "description": "Заполненная форма, обложка и файлы существующего материала."
+    },
+    {
+      "name": "Поддержка",
+      "path": "web/user/support.php",
+      "description": "Обзор обращений, ответов и формы удаления обращения."
+    },
+    {
+      "name": "Управление уведомлениями",
+      "path": "web/user/notifications.php",
+      "description": "Лента уведомлений с административными действиями."
+    }
+  ],
+  "operations": [
+    {
+      "name": "Вход в кабинет",
+      "path": "web/login.php",
+      "method": "POST",
+      "parameters": "csrf_token, role",
+      "response": "303; 400/403 при отказе"
+    },
+    {
+      "name": "Выход из кабинета",
+      "path": "web/logout.php",
+      "method": "POST",
+      "parameters": "csrf_token",
+      "response": "303; 403 при отказе"
+    },
+    {
+      "name": "Создание заметки",
+      "path": "web/user/new_question.php",
+      "method": "POST",
+      "parameters": "title, description, category, status, attachments[]",
+      "response": "403"
+    },
+    {
+      "name": "Изменение заметки",
+      "path": "web/user/edit_question.php",
+      "method": "POST",
+      "parameters": "id, title, description, category, status, attachments[]",
+      "response": "403"
+    },
+    {
+      "name": "Ответ к заметке",
+      "path": "web/user/add_answer.php",
+      "method": "POST",
+      "parameters": "question_id, content, csrf_token",
+      "response": "403"
+    },
+    {
+      "name": "Удаление ответа",
+      "path": "web/user/view_question.php",
+      "method": "POST JSON",
+      "parameters": "id, answer_id, csrf_token; XMLHttpRequest",
+      "response": "403"
+    },
+    {
+      "name": "Переключение избранного",
+      "path": "web/user/favorite.php",
+      "method": "GET",
+      "parameters": "id, return",
+      "response": "403"
+    },
+    {
+      "name": "Удаление файла",
+      "path": "web/user/delete_file.php",
+      "method": "GET",
+      "parameters": "id",
+      "response": "403"
+    },
+    {
+      "name": "Удаление уведомления",
+      "path": "web/user/notifications.php",
+      "method": "POST",
+      "parameters": "delete_id, csrf_token",
+      "response": "403"
+    },
+    {
+      "name": "Создание обращения",
+      "path": "web/user/support.php",
+      "method": "POST",
+      "parameters": "action=create_ticket, subject, message",
+      "response": "403"
+    },
+    {
+      "name": "Ответ в обращении",
+      "path": "web/user/support.php",
+      "method": "POST",
+      "parameters": "action=add_message, ticket_id, new_message",
+      "response": "403"
+    },
+    {
+      "name": "Удаление обращения",
+      "path": "web/user/support.php",
+      "method": "POST",
+      "parameters": "action=delete_ticket, ticket_id",
+      "response": "403"
+    },
+    {
+      "name": "Добавление пользователя",
+      "path": "web/admin/users.php",
+      "method": "POST",
+      "parameters": "new_username, new_email, new_password",
+      "response": "403"
+    },
+    {
+      "name": "Блокировка пользователя",
+      "path": "web/admin/user_action.php",
+      "method": "GET",
+      "parameters": "action=freeze, id",
+      "response": "403"
+    },
+    {
+      "name": "Разблокировка пользователя",
+      "path": "web/admin/user_action.php",
+      "method": "GET",
+      "parameters": "action=unfreeze, id",
+      "response": "403"
+    },
+    {
+      "name": "Удаление пользователя",
+      "path": "web/admin/user_action.php",
+      "method": "GET",
+      "parameters": "action=delete, id",
+      "response": "403"
+    },
+    {
+      "name": "Метаданные главной",
+      "path": "web/admin/index.php",
+      "method": "POST",
+      "parameters": "meta_title, meta_description, meta_keywords",
+      "response": "403"
+    },
+    {
+      "name": "Значок сайта",
+      "path": "web/admin/index.php",
+      "method": "POST",
+      "parameters": "favicon_url",
+      "response": "403"
+    },
+    {
+      "name": "Общее уведомление",
+      "path": "web/admin/index.php",
+      "method": "POST",
+      "parameters": "title, message",
+      "response": "403"
+    },
+    {
+      "name": "Поля счётчиков",
+      "path": "web/admin/index.php",
+      "method": "POST",
+      "parameters": "metrics_code",
+      "response": "403"
+    },
+    {
+      "name": "Сохранение публикации",
+      "path": "web/admin/blog_edit.php",
+      "method": "POST",
+      "parameters": "title, slug, short_desc, full_text, tags, publish_date, attachments[]",
+      "response": "403"
+    },
+    {
+      "name": "Удаление публикации",
+      "path": "web/admin/blog_list.php",
+      "method": "GET",
+      "parameters": "action=delete, id, token",
+      "response": "403"
+    },
+    {
+      "name": "Комментарий к публикации",
+      "path": "web/blog/add_comment.php",
+      "method": "POST",
+      "parameters": "blog_id, content, parent_id, csrf_token",
+      "response": "403"
+    },
+    {
+      "name": "Оценка публикации",
+      "path": "web/blog/like.php",
+      "method": "POST",
+      "parameters": "blog_id, value, csrf_token",
+      "response": "403"
+    },
+    {
+      "name": "Удаление комментария",
+      "path": "web/blog/view.php",
+      "method": "POST",
+      "parameters": "slug; action=delete_comment, comment_id, csrf_token",
+      "response": "403"
+    }
+  ],
+  "php_files": [
+    {
+      "path": "web/about.php",
+      "name": "О проекте",
+      "role": "публичный доступ",
+      "description": "Назначение Блокнота и основные возможности."
+    },
+    {
+      "path": "web/admin/blog_edit.php",
+      "name": "Редактор публикации",
+      "role": "администратор",
+      "description": "Заполненная форма, обложка и файлы существующего материала."
+    },
+    {
+      "path": "web/admin/blog_list.php",
+      "name": "Публикации",
+      "role": "администратор",
+      "description": "Реестр статей с датами и переходами к редактору."
+    },
+    {
+      "path": "web/admin/index.php",
+      "name": "Поля счётчиков",
+      "role": "администратор",
+      "description": "Поле кода аналитики; исполнение кода из базы отключено."
+    },
+    {
+      "path": "web/admin/user_action.php",
+      "name": "Состояние учётной записи",
+      "role": "администратор",
+      "description": "Адреса блокировки, разблокировки и удаления пользователя."
+    },
+    {
+      "path": "web/admin/users.php",
+      "name": "Добавление пользователя",
+      "role": "администратор",
+      "description": "Форма имени, почты и пароля."
+    },
+    {
+      "path": "web/agreement.php",
+      "name": "Условия использования",
+      "role": "публичный доступ",
+      "description": "Правила доступа и использования."
+    },
+    {
+      "path": "web/blog/add_comment.php",
+      "name": "Комментарий к публикации",
+      "role": "пользователь или администратор",
+      "description": "Обработчик действия; фактический HTTP-код 403."
+    },
+    {
+      "path": "web/blog/download.php",
+      "name": "Файл публикации",
+      "role": "публичный доступ",
+      "description": "Выдача существующего вложения по ID с проверкой пути."
+    },
+    {
+      "path": "web/blog/index.php",
+      "name": "Каталог публикаций",
+      "role": "публичный доступ",
+      "description": "Статьи, поиск по материалам и переход в полный текст."
+    },
+    {
+      "path": "web/blog/like.php",
+      "name": "Оценка публикации",
+      "role": "пользователь или администратор",
+      "description": "Обработчик действия; фактический HTTP-код 403."
+    },
+    {
+      "path": "web/blog/view.php",
+      "name": "Публикация",
+      "role": "публичный доступ",
+      "description": "Текст статьи, теги, комментарии и сведения о вложениях."
+    },
+    {
+      "path": "web/config.php",
+      "name": "config.php",
+      "role": "внутренний компонент",
+      "description": "Загрузка приватной конфигурации, соединение mysqli и проверка действующей сессии."
+    },
+    {
+      "path": "web/core/functions.php",
+      "name": "core/functions.php",
+      "role": "внутренний компонент",
+      "description": "Обработка внешних ссылок и общей HTML-выдачи."
+    },
+    {
+      "path": "web/core/portfolio.php",
+      "name": "core/portfolio.php",
+      "role": "внутренний компонент",
+      "description": "Проверки доступа, Origin/CSRF, режим демонстрации, фильтр HTML и оформление ошибок."
+    },
+    {
+      "path": "web/core/wdsr-attribution.php",
+      "name": "core/wdsr-attribution.php",
+      "role": "внутренний компонент",
+      "description": "Уведомление правообладателя WDSR.RU."
+    },
+    {
+      "path": "web/index.php",
+      "name": "Главная",
+      "role": "публичный доступ",
+      "description": "Описание сервиса, общие показатели и график активности по месяцам."
+    },
+    {
+      "path": "web/login.php",
+      "name": "Выбор кабинета",
+      "role": "публичный доступ",
+      "description": "Выбор роли и создание сессии."
+    },
+    {
+      "path": "web/logout.php",
+      "name": "Подтверждение выхода",
+      "role": "публичный доступ",
+      "description": "Подтверждение и завершение сессии."
+    },
+    {
+      "path": "web/privacy.php",
+      "name": "Политика данных",
+      "role": "публичный доступ",
+      "description": "Описание данных демонстрации."
+    },
+    {
+      "path": "web/register.php",
+      "name": "Регистрация",
+      "role": "публичный доступ",
+      "description": "Переход к доступным демонстрационным кабинетам."
+    },
+    {
+      "path": "web/templates/footer.php",
+      "name": "templates/footer.php",
+      "role": "внутренний компонент",
+      "description": "Подвал сайта и уведомление правообладателя."
+    },
+    {
+      "path": "web/templates/header.php",
+      "name": "templates/header.php",
+      "role": "внутренний компонент",
+      "description": "Метаданные, стили, меню и выбор кабинета."
+    },
+    {
+      "path": "web/templates/sidebar.php",
+      "name": "templates/sidebar.php",
+      "role": "внутренний компонент",
+      "description": "Справочники языков и технологий."
+    },
+    {
+      "path": "web/user/add_answer.php",
+      "name": "Ответ к заметке",
+      "role": "пользователь или администратор",
+      "description": "Обработчик действия; фактический HTTP-код 403."
+    },
+    {
+      "path": "web/user/dashboard.php",
+      "name": "Избранное",
+      "role": "пользователь",
+      "description": "Режим избранных записей с сохранением текущего поиска."
+    },
+    {
+      "path": "web/user/delete_file.php",
+      "name": "Удаление файла",
+      "role": "пользователь или администратор",
+      "description": "Обработчик действия; фактический HTTP-код 403."
+    },
+    {
+      "path": "web/user/download.php",
+      "name": "Скачивание вложения",
+      "role": "пользователь",
+      "description": "Чтение файла после проверки владельца записи и разрешённого каталога."
+    },
+    {
+      "path": "web/user/edit_question.php",
+      "name": "Редактирование заметки",
+      "role": "пользователь",
+      "description": "Заполненная форма выбранной личной записи."
+    },
+    {
+      "path": "web/user/favorite.php",
+      "name": "Переключение избранного",
+      "role": "пользователь или администратор",
+      "description": "Обработчик действия; фактический HTTP-код 403."
+    },
+    {
+      "path": "web/user/new_question.php",
+      "name": "Новая заметка",
+      "role": "пользователь",
+      "description": "Форма заголовка, текста, категории, статуса и вложений."
+    },
+    {
+      "path": "web/user/notifications.php",
+      "name": "Уведомления",
+      "role": "пользователь",
+      "description": "Лента объявлений и событий сайта."
+    },
+    {
+      "path": "web/user/support.php",
+      "name": "Ответ в обращении",
+      "role": "пользователь",
+      "description": "Форма сообщения внутри выбранного обращения."
+    },
+    {
+      "path": "web/user/view_question.php",
+      "name": "Карточка заметки",
+      "role": "пользователь",
+      "description": "Описание, ответы, состояние записи и вложения."
+    }
+  ],
+  "language_references": [
+    {
+      "title": "Apache",
+      "url": "https://httpd.apache.org/",
+      "description": "Документация веб-сервера Apache."
+    },
+    {
+      "title": "Bash",
+      "url": "https://www.gnu.org/software/bash/",
+      "description": "Командная оболочка Unix/Linux."
+    },
+    {
+      "title": "CoffeeScript",
+      "url": "https://coffeescript.org/",
+      "description": "Язык, компилирующийся в JavaScript."
+    },
+    {
+      "title": "C++",
+      "url": "https://isocpp.org/",
+      "description": "Язык общего назначения с ООП."
+    },
+    {
+      "title": "C#",
+      "url": "https://learn.microsoft.com/dotnet/csharp/",
+      "description": "Язык от Microsoft для .NET."
+    },
+    {
+      "title": "CSS",
+      "url": "https://developer.mozilla.org/docs/Web/CSS",
+      "description": "Язык стилей для веб-страниц."
+    },
+    {
+      "title": "Diff",
+      "url": "https://en.wikipedia.org/wiki/Diff",
+      "description": "Формат различий между файлами."
+    },
+    {
+      "title": "HTML",
+      "url": "https://developer.mozilla.org/docs/Web/HTML",
+      "description": "Язык разметки для веба."
+    },
+    {
+      "title": "HTTP",
+      "url": "https://developer.mozilla.org/docs/Web/HTTP",
+      "description": "Протокол передачи данных."
+    },
+    {
+      "title": "INI",
+      "url": "https://en.wikipedia.org/wiki/INI_file",
+      "description": "Формат конфигурационных файлов."
+    },
+    {
+      "title": "Java",
+      "url": "https://www.java.com/en/",
+      "description": "Объектно-ориентированный язык."
+    },
+    {
+      "title": "JavaScript",
+      "url": "https://developer.mozilla.org/docs/Web/JavaScript",
+      "description": "Скриптовый язык веба."
+    },
+    {
+      "title": "JSON",
+      "url": "https://www.json.org/",
+      "description": "Формат обмена данными."
+    },
+    {
+      "title": "Makefile",
+      "url": "https://www.gnu.org/software/make/manual/html_node/Makefile-Basics.html",
+      "description": "Автоматизация сборки проектов."
+    },
+    {
+      "title": "Markdown",
+      "url": "https://www.markdownguide.org/",
+      "description": "Простой язык разметки."
+    },
+    {
+      "title": "Nginx",
+      "url": "https://nginx.org/en/docs/",
+      "description": "Конфигурация сервера Nginx."
+    },
+    {
+      "title": "Objective-C",
+      "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html",
+      "description": "Язык от Apple для macOS/iOS."
+    },
+    {
+      "title": "Perl",
+      "url": "https://www.perl.org/docs.html",
+      "description": "Язык для обработки текста и скриптов."
+    },
+    {
+      "title": "PHP",
+      "url": "https://www.php.net/manual/en/",
+      "description": "Серверный язык для веб-разработки."
+    },
+    {
+      "title": "Python",
+      "url": "https://www.python.org/doc/",
+      "description": "Универсальный и популярный язык."
+    },
+    {
+      "title": "Ruby",
+      "url": "https://www.ruby-lang.org/en/documentation/",
+      "description": "Язык с удобным синтаксисом."
+    },
+    {
+      "title": "SQL",
+      "url": "https://www.mysql.com/",
+      "description": "Язык запросов к базам данных."
+    },
+    {
+      "title": "VBScript",
+      "url": "https://learn.microsoft.com/en-us/previous-versions//t0aew7h6(v=vs.85)",
+      "description": "Устаревший скриптовый язык Windows."
+    },
+    {
+      "title": "XHTML",
+      "url": "https://developer.mozilla.org/docs/Web/XHTML",
+      "description": "Строгая версия HTML на базе XML."
+    },
+    {
+      "title": "XML",
+      "url": "https://www.w3.org/XML/",
+      "description": "Язык разметки для данных."
+    }
+  ]
+}

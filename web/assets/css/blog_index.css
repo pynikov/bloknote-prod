@@ -1,0 +1,125 @@
+/* =============================================================
+   blog_index.css   –   компактный список новостей
+   ============================================================= */
+
+:root{
+    --bi-bg:#f2f2f2;
+    --bi-white:#fff;
+    --bi-border:#ddd;
+    --bi-shadow:0 2px 4px rgba(0,0,0,.05);
+    --bi-primary:#2980b9;
+    --bi-primary-dark:#1e3a8a;
+    --bi-muted:#777;
+    --bi-radius:4px;
+}
+
+/* ---------- Base ---------- */
+body{margin:0;padding:0;background:var(--bi-bg);}
+
+/* ---------- Container ---------- */
+main.blog-index-fullwidth{
+    width:100%;
+    padding:clamp(1.2rem,2.5vw,2rem);
+    box-sizing:border-box;
+}
+
+/* ---------- Заголовок ---------- */
+.blog-index-fullwidth h1{
+    text-align:center;
+    font-size:clamp(1.6rem,2vw + 1rem,2.2rem);
+    margin:0 0 1.5rem;
+    color:var(--bi-primary-dark);
+}
+
+/* ---------- Один пост ---------- */
+.blog-item{
+    display:flex;
+    gap:1rem;
+    background:var(--bi-white);
+    border:1px solid var(--bi-border);
+    border-radius:var(--bi-radius);
+    padding:1.2rem 1.4rem;
+    margin-bottom:1.2rem;
+    box-shadow:var(--bi-shadow);
+}
+.post-thumbnail{
+    flex:0 0 auto;
+    max-width:180px;
+    height:auto;
+    border:1px solid var(--bi-border);
+    border-radius:3px;
+}
+.post-body{flex:1 1 auto;}
+
+/* заголовок */
+.blog-item h2{
+    margin:.1rem 0 .4rem;
+    font-size:1.25rem;
+}
+.blog-item h2 a{
+    color:var(--bi-primary);
+    text-decoration:none;
+}
+.blog-item h2 a:hover{color:var(--bi-primary-dark);text-decoration:underline;}
+
+.meta{
+    font-size:.9rem;
+    color:var(--bi-muted);
+    margin-bottom:.6rem;
+    line-height:1.4;
+}
+
+.blog-item p{margin:0;line-height:1.45;}
+
+/* ---------- Пагинация ---------- */
+.pagination{
+    margin:1.6rem 0 .4rem;
+    text-align:center;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:.35rem;
+}
+.pagination a,
+.pagination strong{
+    display:inline-block;
+    padding:.45rem .85rem;
+    border:1px solid var(--bi-border);
+    border-radius:var(--bi-radius);
+    text-decoration:none;
+    font-size:.9rem;
+    transition:background .2s,border-color .2s;
+    color:var(--bi-primary-dark);
+}
+.pagination a:hover{background:#e5e7eb;}
+.current-page{
+    background:var(--bi-primary);
+    color:#fff;
+    border-color:var(--bi-primary);
+    cursor:default;
+}
+.pager-btn{font-weight:600;}
+
+/* ---------- Responsive ---------- */
+@media(max-width:600px){
+    .blog-item{flex-direction:column;}
+    .post-thumbnail{max-width:100%;margin:0 0 .8rem 0;}
+}
+
+/* ---------- Dark mode ---------- */
+@media(prefers-color-scheme:dark){
+    :root{
+        --bi-bg:#1f2937;
+        --bi-white:#374151;
+        --bi-border:#4b5563;
+        --bi-primary:#0ea5e9;
+        --bi-primary-dark:#0284c7;
+        --bi-muted:#9ca3af;
+    }
+    body{color:#e5e7eb;}
+    .pagination a,.pagination strong{color:#e5e7eb;}
+}
+
+.content-wrapper:has(> .blog-index-fullwidth){padding:28px 24px}.blog-index-fullwidth{max-width:1400px;margin:0 auto}main.blog-index-fullwidth{padding:0}.blog-item{padding:22px;gap:22px;border-radius:9px;border-color:#dce3ec;box-shadow:0 2px 8px #17335b05}.blog-item .post-body{min-width:0}.blog-item p{color:#52647e;line-height:1.65;font-size:15px}.blog-item .post-thumbnail{align-self:flex-start;width:180px;height:auto;aspect-ratio:1000/520;object-fit:contain;border:0;border-radius:6px}.blog-search{display:flex;gap:14px;align-items:flex-end;margin:0 0 24px}.blog-search label{display:block;flex:1;min-width:0;margin:0;color:#687a93;font-size:13px}.blog-search input{display:block;width:100%;height:42px;border:1px solid #d4ddea;border-radius:7px;background:white;padding:9px 13px;margin:6px 0 0;font:15px system-ui;color:#334155}.blog-search button{height:42px;border-radius:7px;font-weight:600}.blog-item .meta{font-size:12px;color:#8794a8}
+@media(max-width:700px){.content-wrapper:has(> .blog-index-fullwidth){padding:22px 12px}.blog-item{padding:18px}.blog-item .post-thumbnail{width:100%;max-width:100%;height:auto}.blog-search{gap:8px}.blog-search button{padding:8px 16px}.blog-search label{font-size:12px}.blog-item p{font-size:14px}.blog-item h2{font-size:20px;line-height:1.4}}
+@media(prefers-color-scheme:dark){.blog-item p{color:#d4deed}.blog-item{border-color:#506079}.blog-item .meta{color:#b2c0d4}}

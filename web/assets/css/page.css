@@ -1,0 +1,135 @@
+/* =======================================================================
+   /assets/css/page.css — универсальные стили внутренних страниц БлокнотORG
+   ======================================================================= */
+/* page background */
+.bnorg-page {
+    --accent: #0d6efd;
+    --bg-light: #f7f9fc;
+
+    background: var(--bg-light);   /* <- добавили */
+}
+/* ─── Базовые переменные (только внутри bnorg‑page) ──────────────────── */
+.bnorg-page {
+    --accent: #0d6efd;    /* фирменный синий */
+    --bg-light: #f7f9fc;  /* можно использовать при необходимости */
+}
+
+/* ─── Контейнер и сетка ──────────────────────────────────────────────── */
+.bnorg-container {
+    width: 1200px;
+    margin: 32px auto 64px;    /* чуть‑чуть воздуха сверху и снизу */
+    padding: 48px 64px;
+
+    background: #fff;          /* <- новый белый фон блока */
+    border-radius: 8px;        /* <- скругление как в оригинале */
+    box-shadow: 0 2px 6px rgba(0,0,0,.06); /* лёгкая тень */
+}
+
+/* ─── HERO ───────────────────────────────────────────────────────────── */
+.bnorg-hero {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.bnorg-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.bnorg-accent   { color: var(--accent); }
+
+.bnorg-subtitle {
+    font-size: 20px;
+    color: #555;
+    margin: 0 0 16px;
+}
+
+.bnorg-legal-note {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 820px;
+    margin: 0 auto;
+    color: #666;
+}
+
+/* ─── Секции ─────────────────────────────────────────────────────────── */
+.bnorg-section          { margin-bottom: 64px; }
+
+.bnorg-section h2 {
+    font-size: 32px;
+    margin: 0 0 24px;
+    color: var(--accent);
+}
+
+.bnorg-section h3 {
+    font-size: 22px;
+    margin: 32px 0 12px;
+    color: #333;
+}
+
+.bnorg-section p,
+.bnorg-section li {
+    font-size: 18px;
+    line-height: 1.65;
+    color: #222;
+}
+
+.bnorg-section ol,
+.bnorg-section ul {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.bnorg-section ul { list-style: disc; }
+
+/* ─── Двухколоночный список ──────────────────────────────────────────── */
+.bnorg-grid-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.bnorg-grid-two ul {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+/* ─── Список преимуществ ─────────────────────────────────────────────── */
+.bnorg-adv-list {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.bnorg-adv-list li { margin-bottom: 12px; }
+
+/* ─── Кнопка CTA ─────────────────────────────────────────────────────── */
+.bnorg-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 1;
+    transition: opacity .2s ease;
+}
+
+.bnorg-btn:hover { opacity: .85; }
+
+/* ─── Контактные блоки ───────────────────────────────────────────────── */
+.bnorg-contact p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ─── Ссылки (scoped) ────────────────────────────────────────────────── */
+.bnorg-page a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.bnorg-page a:hover { text-decoration: underline; }

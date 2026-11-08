@@ -1,0 +1,213 @@
+/* support.css */
+/* Базовые стили для страницы "Поддержка" */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.support-page {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.support-page h1 {
+    margin-top: 0;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center; /* Заголовок посередине */
+}
+
+/* Блок для вывода ошибок */
+.alert.error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 0.8rem 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+/* Форма для создания/редактирования тикета */
+.new-ticket-section {
+    margin-bottom: 2rem;
+}
+.support-form {
+    background: #fafafa;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.support-form label {
+    font-weight: 600;
+    color: #444;
+}
+.support-form input[type="text"],
+.support-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.3rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+.support-form button {
+    display: inline-block;
+    background: #28a745;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+.support-form button:hover {
+    background: #218838;
+}
+
+/* Список тикетов */
+.tickets-list-section h2 {
+    margin-top: 0;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+.tickets-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.tickets-table th,
+.tickets-table td {
+    border: 1px solid #ccc;
+    padding: 0.6rem 0.8rem;
+    text-align: center;        /* Горизонтальное выравнивание */
+    vertical-align: middle;    /* Вертикальное выравнивание */
+    font-size: 0.95rem;
+}
+.tickets-table th {
+    background: #f0f0f0;
+    font-weight: 600;
+}
+
+/* Ссылки в таблице (если есть) */
+.tickets-table a {
+    color: #007bff;
+    text-decoration: none;
+}
+.tickets-table a:hover {
+    text-decoration: underline;
+}
+
+/* Блок переписки (messages) внутри <details> */
+details {
+    margin-top: 0.6rem;
+}
+details summary {
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    outline: none; /* убираем пунктир при клике на summary */
+}
+
+/* Блок, в котором выводятся сообщения */
+.ticket-messages-block {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* Каждое сообщение */
+.single-message {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+.single-message:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.single-message .author-label {
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+.single-message .message-text {
+    margin-bottom: 0.2rem;
+    line-height: 1.4;
+    text-align: left; /* Текст сообщений обычно удобнее выравнивать влево */
+}
+.single-message .message-date {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Форма для ответа (внутри переписки) */
+.add-reply-form {
+    margin-top: 1rem;
+}
+.add-reply-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.3rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+.add-reply-form button {
+    background: #007bff;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+.add-reply-form button:hover {
+    background: #0056b3;
+}
+
+/* Кнопки удаления (в таблице) – как мини-кнопки */
+.tickets-table button {
+    background: #dc3545;
+    color: #fff;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+.tickets-table button:hover {
+    background: #c82333;
+}
+
+/* Пагинация */
+.pagination {
+    margin-top: 1rem;
+    text-align: center;
+}
+.pagination a,
+.pagination strong {
+    display: inline-block;
+    margin: 0 0.3rem;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    text-decoration: none;
+    color: #333;
+}
+.pagination a:hover {
+    background: #e9ecef;
+}
+.pagination strong {
+    background: #007bff;
+    color: #fff;
+    border-color: #007bff;
+}

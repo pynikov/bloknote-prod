@@ -1,0 +1,52 @@
+# Пример: корень проекта /srv/bloknote, публичный корень только /srv/bloknote/web.
+# Для HTTPS настройте listen 443 ssl, ssl_certificate и ssl_certificate_key,
+# base_url=https://ваш-домен и cookie_secure=true в приватной конфигурации.
+server {
+    listen 80;
+    server_name bloknote.local;
+    root /srv/bloknote/web;
+    index index.php;
+    charset utf-8;
+    autoindex off;
+    server_tokens off;
+    client_max_body_size 32k;
+    fastcgi_intercept_errors off;
+    recursive_error_pages off;
+    error_page 400 /__portfolio_errors/400.html;
+    error_page 403 /__portfolio_errors/403.html;
+    error_page 404 /__portfolio_errors/404.html;
+    error_page 405 /__portfolio_errors/405.html;
+    error_page 413 /__portfolio_errors/413.html;
+    error_page 500 /__portfolio_errors/500.html;
+    error_page 502 /__portfolio_errors/502.html;
+    error_page 503 /__portfolio_errors/503.html;
+    location ^~ /__portfolio_errors/ {
+        internal;
+        alias /srv/bloknote/deploy/nginx/errors/;
+        default_type text/html;
+        charset utf-8;
+        etag off;
+        if_modified_since off;
+        max_ranges 0;
+        add_header Cache-Control "no-store" always;
+        add_header X-Content-Type-Options "nosniff" always;
+        add_header Referrer-Policy "no-referrer" always;
+        add_header X-Frame-Options "DENY" always;
+        add_header Content-Security-Policy "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" always;
+    }
+    location = /logout { rewrite ^ /logout.php last; }
+    location = /router.php { return 404; }
+    location ^~ /vendor/ { return 404; }
+    location ~ /\. { return 404; }
+    location ~* \.(?:sql|log|bak|ini|old|orig|md|sh|py|tar|gz|zip|7z|sqlite|db|env|json|ya?ml)$ { return 404; }
+    location ~ ^/(?:config|core|includes|templates|logs|backups|uploads|blog_uploads|private|tests|tools)(?:/|$) { return 404; }
+    location ~ ^/(?:config|db|auth|functions|helpers|header|footer|install|compare_environments|fix_hosting_config|fix_permissions|db_test|info|test|import_questions|update_admin_password)\.php$ { return 404; }
+    location / { try_files $uri $uri/ =404; }
+    location ~ \.php$ {
+        try_files $uri =404;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param BLOKNOTE_PRIVATE_CONFIG /srv/bloknote/.private/config.php;
+        fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+    }
+}
