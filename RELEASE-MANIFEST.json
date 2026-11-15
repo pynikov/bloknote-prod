@@ -5,8 +5,8 @@
   "files": [
     {
       "path": ".editorconfig",
-      "bytes": 161,
-      "sha256": "ac6bcfd3002fddd5886be1df49658cb4ebcbb528d9758ca1dd8de14dfbd30cb5"
+      "bytes": 151,
+      "sha256": "fbb87bedc2547f38f12c655e34a4b44f568aa0e5e40d77b14d75bb5a1079a347"
     },
     {
       "path": ".gitattributes",
@@ -45,8 +45,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 51167,
-      "sha256": "66cdb46107c92053108696e2cea563882afea4eec7487366183270f6e289112f"
+      "bytes": 51742,
+      "sha256": "6491eb0458660a437603a95f0489e90fee383f62d28e98732256cff59503a14a"
     },
     {
       "path": "SECURITY.md",
