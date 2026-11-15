@@ -2,13 +2,49 @@
 
 Лицензия Блокнот.ORG сохраняет собственные условия перечисленных ниже компонентов.
 
-| Компонент | Версия | Лицензия | Текст лицензии |
-|---|---|---|---|
-| Chart.js | 4.5.1 | MIT | [Полный текст](docs/licenses/chartjs-LICENSE.md) |
-| Font Awesome Free: CSS | 6.7.2 | MIT | [Лицензии поставки](web/assets/vendor/fontawesome/LICENSE.txt) |
-| Font Awesome Free: шрифты | 6.7.2 | SIL OFL 1.1 | [Лицензии поставки](web/assets/vendor/fontawesome/LICENSE.txt) |
-| Font Awesome Free: иконки | 6.7.2 | CC BY 4.0 | [Лицензии поставки](web/assets/vendor/fontawesome/LICENSE.txt) |
-| Логотипы Devicon в документации | редакция 54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08 | MIT | [Полный текст](docs/assets/technology-logos/LICENSE) |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="190">Компонент</th>
+<th align="left" width="170">Версия</th>
+<th align="left" width="250">Лицензия</th>
+<th align="left" width="390">Текст лицензии</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chart.js</td>
+<td>4.5.1</td>
+<td>MIT</td>
+<td><a href="docs/licenses/chartjs-LICENSE.md">Полный текст</a></td>
+</tr>
+<tr>
+<td>Font Awesome Free: CSS</td>
+<td>6.7.2</td>
+<td>MIT</td>
+<td><a href="web/assets/vendor/fontawesome/LICENSE.txt">Лицензии поставки</a></td>
+</tr>
+<tr>
+<td>Font Awesome Free: шрифты</td>
+<td>6.7.2</td>
+<td>SIL OFL 1.1</td>
+<td><a href="web/assets/vendor/fontawesome/LICENSE.txt">Лицензии поставки</a></td>
+</tr>
+<tr>
+<td>Font Awesome Free: иконки</td>
+<td>6.7.2</td>
+<td>CC BY 4.0</td>
+<td><a href="web/assets/vendor/fontawesome/LICENSE.txt">Лицензии поставки</a></td>
+</tr>
+<tr>
+<td>Логотипы Devicon в документации</td>
+<td>редакция 54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08</td>
+<td>MIT</td>
+<td><a href="docs/assets/technology-logos/LICENSE">Полный текст</a></td>
+</tr>
+</tbody>
+</table>
+
 
 Chart.js: [официальный исходник 4.5.1](https://github.com/chartjs/Chart.js/tree/v4.5.1), [лицензия этого выпуска](https://github.com/chartjs/Chart.js/blob/v4.5.1/LICENSE.md).
 

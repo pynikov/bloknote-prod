@@ -20,12 +20,12 @@ jobs:
       mysql:
         image: mysql:8.0
         env:
-          MYSQL_ROOT_PASSWORD: ci-local-only-password
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
           MYSQL_DATABASE: bloknote_demo
         ports:
-          - 3306:3306
+          - 127.0.0.1:3306:3306
         options: >-
-          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-local-only-password"
+          --health-cmd="mysqladmin ping -h 127.0.0.1"
           --health-interval=10s
           --health-timeout=5s
           --health-retries=15
@@ -46,16 +46,20 @@ jobs:
       - name: Canonical и оформление отказов без базы
         run: python3 tools/check-web-regressions.py --php php8.3
       - name: Восстановление только в отдельную базу CI
-        env:
-          MYSQL_PWD: ci-local-only-password
         run: |
           mysql -h 127.0.0.1 -uroot bloknote_demo < database/demo.sql
-          mysql -h 127.0.0.1 -uroot -e "CREATE USER 'bloknote_reader'@'%' IDENTIFIED BY 'ci-demo-reader'; GRANT SELECT ON bloknote_demo.* TO 'bloknote_reader'@'%';"
           mkdir -p .private/sessions
           python3 - <<'PY'
           from pathlib import Path
+          import secrets, subprocess
+          password=secrets.token_hex(32)
+          print('::add-mask::'+password)
+          sql="CREATE USER 'bloknote_reader'@'%' IDENTIFIED BY '"+password+"'; GRANT SELECT ON bloknote_demo.* TO 'bloknote_reader'@'%';"
+          subprocess.run(['mysql','-h','127.0.0.1','-uroot'],input=sql,text=True,check=True)
           sample=Path('deploy/private-config.example.php').read_text()
-          Path('.private/config.php').write_text(sample.replace('CHANGE_ME','ci-demo-reader'))
+          target=Path('.private/config.php')
+          target.write_text(sample.replace('CHANGE_ME',password))
+          target.chmod(0o600)
           PY
       - name: Структура и данные без обязательных вложений
         run: php8.3 tools/check-demo-data.php

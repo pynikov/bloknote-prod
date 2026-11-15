@@ -4,14 +4,24 @@
   "scope": "Все файлы выпуска, кроме самого RELEASE-MANIFEST.json; полный перечень включает его в docs/REPOSITORY_INVENTORY.json.",
   "files": [
     {
+      "path": ".editorconfig",
+      "bytes": 161,
+      "sha256": "ac6bcfd3002fddd5886be1df49658cb4ebcbb528d9758ca1dd8de14dfbd30cb5"
+    },
+    {
       "path": ".gitattributes",
       "bytes": 220,
       "sha256": "20d85f5adc6cd1abba7ef4dc9e13524c51b165f51aa43661992b46552c59b891"
     },
     {
       "path": ".github/workflows/checks.yml",
-      "bytes": 2958,
-      "sha256": "068d0ca8aaad547edb1db831ebd89f5a72199477e9875243603ab1c85a17e731"
+      "bytes": 3107,
+      "sha256": "ace813a015575e13f0f51823eb25267258510f0797bbb5ca3d63e2c92153ac15"
+    },
+    {
+      "path": ".github/workflows/publication.yml",
+      "bytes": 1268,
+      "sha256": "925d6d5115c942b1b0350f0d706af53e8927171e86f7c68b87f5d820d9572e5a"
     },
     {
       "path": ".gitignore",
@@ -35,8 +45,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 50555,
-      "sha256": "58a9e82efb37064779716d43b35b4a0d23c39ba85a298d1c76fd020c63acf62f"
+      "bytes": 51167,
+      "sha256": "22a082412dd7261eda3b07fab81da281c898117ab8dc9906bd1f6192b18a94c2"
     },
     {
       "path": "SECURITY.md",
@@ -45,8 +55,8 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 2047,
-      "sha256": "0db60dcdf5d580db6cfbb34248758a58b8e9db19c366f8036924b211648c3bbd"
+      "bytes": 2471,
+      "sha256": "69e127b05fcc4852bce1f5aeff015b7799e4ffb830e7f4f6cc8a293f85af965e"
     },
     {
       "path": "VERSION",
@@ -140,23 +150,38 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "bytes": 3269,
-      "sha256": "16e55bab98eef765ed1e9adaf733481217dd9a76b0bab96fe9df3999196bae0d"
+      "bytes": 3271,
+      "sha256": "2b3add5db6f114a306abf3bb20140facd3dbf142f9ca1494c08605cf5a4c1861"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "bytes": 37749,
-      "sha256": "3d4c54da8af03783022c069aa9f5ba8be7cbda829d7458f0ae09f87b5a090754"
+      "bytes": 39406,
+      "sha256": "fc40bdf08689f59d98119aafb384e511e8f88c0ac202663f7b711e1cfa5fc519"
+    },
+    {
+      "path": "docs/GIT_DIRECTORIES.md",
+      "bytes": 4445,
+      "sha256": "a2ac157e5d6004294d6e4f6d9b4d123ddce09a59abca3361fcb8afc2f73318ff"
+    },
+    {
+      "path": "docs/GIT_FILES.md",
+      "bytes": 46684,
+      "sha256": "0df2f2eae97aa352cffdafe58f26b36f478c8c05220021bc0a1f691afbd04651"
+    },
+    {
+      "path": "docs/GIT_TREE.json",
+      "bytes": 14483,
+      "sha256": "c30bdb4cfa30231a1f20b031f785ba4b6f8b3b01cdc682de6726e76460c7b0ac"
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1694,
-      "sha256": "284be4cbb40481e30f90f6a4d8b0a00efd067ba75083d100a220a22cb8800bad"
+      "bytes": 2101,
+      "sha256": "b904da72983cc7a34ddbcf3fa296a1ce873fce79795bc3585e541cef66905124"
     },
     {
       "path": "docs/INSTALLATION.md",
-      "bytes": 10978,
-      "sha256": "22c16cacd2eed7a8ca6254aa43aeebaf274789b3200e8262ad6c6bbf3e3fbf32"
+      "bytes": 11221,
+      "sha256": "746386a287c6fc4a901e8827a1cc2e5488c58975cb780e93f0620418d8a36e79"
     },
     {
       "path": "docs/MODULE_CATALOG.json",
@@ -170,8 +195,8 @@
     },
     {
       "path": "docs/REPOSITORY_INVENTORY.json",
-      "bytes": 33304,
-      "sha256": "2e29be6913bbe99675d38c6c5033f7ef0109da0b81623ed99e45b353c4f2379d"
+      "bytes": 34610,
+      "sha256": "58b093f1067732f869c9ddab524da64334590f0e76676f33b2165681e0e20030"
     },
     {
       "path": "docs/SCREEN_COVERAGE.md",
@@ -200,8 +225,8 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "bytes": 4379,
-      "sha256": "9c3d14b30f348324192df4708d042239ccba42fc49658634475d0a48395964e5"
+      "bytes": 2292,
+      "sha256": "b9f55c71bbbe1bfe1dabe6731ef979f7bbad37cbd3e93274963b438afc6ab818"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -652,6 +677,21 @@
       "path": "tools/check-web-regressions.py",
       "bytes": 5078,
       "sha256": "f315e665007161725154ecc181d23bf30c5129672a18dc270f75a9e65ddac007"
+    },
+    {
+      "path": "tools/check_publication.py",
+      "bytes": 5266,
+      "sha256": "e5988189f7c4de8863e581677b648b2ab7ece93733e9aee355c8490f249d3391"
+    },
+    {
+      "path": "tools/refresh_repository_catalog.py",
+      "bytes": 11476,
+      "sha256": "f884b5fd9b67a5a36d68dca25cbce98282fc72d46aa739e5fc31199419bb6059"
+    },
+    {
+      "path": "tools/security_public_values.json",
+      "bytes": 320,
+      "sha256": "a051f7e5f5d392c2976f6ac0e691276062d98cfd8cb9061276b3e5531c0a8909"
     },
     {
       "path": "tools/smoke.py",

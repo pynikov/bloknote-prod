@@ -4,13 +4,37 @@
 
 ## Требования
 
-| Компонент | Требование |
-|---|---|
-| PHP | 8.3; проверенная версия 8.3.6 |
-| Расширения PHP | mysqli с mysqlnd, DOM/libxml, mbstring, fileinfo, session, JSON |
-| База данных | MySQL 8.0; проверенная версия 8.0.46 |
-| Кодировка | utf8mb4, сопоставление utf8mb4_0900_ai_ci |
-| Веб-сервер | Nginx с PHP-FPM для постоянной установки; встроенный сервер PHP для локального запуска |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Компонент</th>
+<th align="left" width="670">Требование</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PHP</td>
+<td>8.3; проверенная версия 8.3.6</td>
+</tr>
+<tr>
+<td>Расширения PHP</td>
+<td>mysqli с mysqlnd, DOM/libxml, mbstring, fileinfo, session, JSON</td>
+</tr>
+<tr>
+<td>База данных</td>
+<td>MySQL 8.0; проверенная версия 8.0.46</td>
+</tr>
+<tr>
+<td>Кодировка</td>
+<td>utf8mb4, сопоставление utf8mb4_0900_ai_ci</td>
+</tr>
+<tr>
+<td>Веб-сервер</td>
+<td>Nginx с PHP-FPM для постоянной установки; встроенный сервер PHP для локального запуска</td>
+</tr>
+</tbody>
+</table>
+
 
 Composer и npm для запуска не требуются: браузерные библиотеки входят в `web/assets/vendor/`. MariaDB не является заменой MySQL для этого дампа без изменения сопоставления и отдельной проверки.
 
