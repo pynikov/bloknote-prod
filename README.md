@@ -13,9 +13,9 @@
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview">📌<br><strong>О<wbr>б<wbr>з<wbr>о<wbr>р</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>О<wbr>с<wbr>н<wbr>о<wbr>в<wbr>н<wbr>ы<wbr>е э<wbr>к<wbr>р<wbr>а<wbr>н<wbr>ы</strong></a></td><td align="center" width="250"><a href="#architecture">🧭<br><strong>А<wbr>р<wbr>х<wbr>и<wbr>т<wbr>е<wbr>к<wbr>т<wbr>у<wbr>р<wbr>а</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>С<wbr>т<wbr>р<wbr>у<wbr>к<wbr>т<wbr>у<wbr>р<wbr>а</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#public">🌐<br><strong>П<wbr>у<wbr>б<wbr>л<wbr>и<wbr>ч<wbr>н<wbr>а<wbr>я ч<wbr>а<wbr>с<wbr>т<wbr>ь</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>К<wbr>а<wbr>б<wbr>и<wbr>н<wbr>е<wbr>т<wbr>ы</strong></a></td><td align="center" width="250"><a href="#administration">🔐<br><strong>А<wbr>д<wbr>м<wbr>и<wbr>н<wbr>и<wbr>с<wbr>т<wbr>р<wbr>и<wbr>р<wbr>о<wbr>в<wbr>а<wbr>н<wbr>и<wbr>е</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>С<wbr>е<wbr>р<wbr>в<wbr>е<wbr>р<wbr>н<wbr>а<wbr>я ч<wbr>а<wbr>с<wbr>т<wbr>ь</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#technologies">🧰<br><strong>Т<wbr>е<wbr>х<wbr>н<wbr>о<wbr>л<wbr>о<wbr>г<wbr>и<wbr>и</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Б<wbr>а<wbr>з<wbr>а д<wbr>а<wbr>н<wbr>н<wbr>ы<wbr>х</strong></a></td><td align="center" width="250"><a href="#history">🕘<br><strong>И<wbr>с<wbr>т<wbr>о<wbr>р<wbr>и<wbr>я</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Д<wbr>о<wbr>к<wbr>у<wbr>м<wbr>е<wbr>н<wbr>т<wbr>а<wbr>ц<wbr>и<wbr>я</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#overview"><img src="docs/assets/menu/01.svg" width="160" height="64" alt="📌 О б з о р"></a></td><td align="center" width="250"><a href="#screens"><img src="docs/assets/menu/02.svg" width="160" height="64" alt="💻 О с н о в н ы е э к р а н ы"></a></td><td align="center" width="250"><a href="#architecture"><img src="docs/assets/menu/03.svg" width="160" height="64" alt="🧭 А р х и т е к т у р а"></a></td><td align="center" width="250"><a href="#structure"><img src="docs/assets/menu/04.svg" width="160" height="64" alt="📂 С т р у к т у р а"></a></td></tr>
+<tr><td align="center" width="250"><a href="#public"><img src="docs/assets/menu/05.svg" width="160" height="64" alt="🌐 П у б л и ч н а я ч а с т ь"></a></td><td align="center" width="250"><a href="#workspaces"><img src="docs/assets/menu/06.svg" width="160" height="64" alt="👥 К а б и н е т ы"></a></td><td align="center" width="250"><a href="#administration"><img src="docs/assets/menu/07.svg" width="160" height="64" alt="🔐 А д м и н и с т р и р о в а н и е"></a></td><td align="center" width="250"><a href="#backend"><img src="docs/assets/menu/08.svg" width="160" height="64" alt="🔧 С е р в е р н а я ч а с т ь"></a></td></tr>
+<tr><td align="center" width="250"><a href="#technologies"><img src="docs/assets/menu/09.svg" width="160" height="64" alt="🧰 Т е х н о л о г и и"></a></td><td align="center" width="250"><a href="#database"><img src="docs/assets/menu/10.svg" width="160" height="64" alt="💾 Б а з а д а н н ы х"></a></td><td align="center" width="250"><a href="#history"><img src="docs/assets/menu/11.svg" width="160" height="64" alt="🕘 И с т о р и я"></a></td><td align="center" width="250"><a href="docs/INDEX.md"><img src="docs/assets/menu/12.svg" width="160" height="64" alt="📚 Д о к у м е н т а ц и я"></a></td></tr>
 </table>
 
 ---
@@ -176,12 +176,12 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 258 файлов, 34 каталога">
+<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 270 файлов, 35 каталогов">
 
-**258 файлов · 34 каталога.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+**270 файлов · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
-<summary><strong>📂 Все каталоги и корень · строк: 35</strong></summary>
+<summary><strong>📂 Все каталоги и корень · строк: 36</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
 <tr><td><a href="."><code>.</code></a></td><td>12</td><td>7</td></tr>
@@ -192,7 +192,8 @@
 <tr><td><a href="deploy/nginx"><code>deploy/nginx</code></a></td><td>1</td><td>1</td></tr>
 <tr><td><a href="deploy/nginx/errors"><code>deploy/nginx/errors</code></a></td><td>8</td><td>0</td></tr>
 <tr><td><a href="docs"><code>docs</code></a></td><td>14</td><td>2</td></tr>
-<tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>6</td><td>2</td></tr>
+<tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>6</td><td>3</td></tr>
+<tr><td><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td>12</td><td>0</td></tr>
 <tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td>9</td><td>0</td></tr>
 <tr><td><a href="docs/licenses"><code>docs/licenses</code></a></td><td>1</td><td>0</td></tr>

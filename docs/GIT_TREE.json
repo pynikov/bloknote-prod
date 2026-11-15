@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "5bfe124e36bcc6371baaa36908ba6c46a84b258123529bb6bf4ca303d3b4492b",
+  "pathset_sha256": "f2dbef4964d82d53d4c474e137863109b1b9bdd32778d8b6d9cd288c95819ae4",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -45,6 +45,18 @@
     "docs/REPOSITORY_INVENTORY.json",
     "docs/SCREEN_COVERAGE.md",
     "docs/assets/bloknote-logo.png",
+    "docs/assets/menu/01.svg",
+    "docs/assets/menu/02.svg",
+    "docs/assets/menu/03.svg",
+    "docs/assets/menu/04.svg",
+    "docs/assets/menu/05.svg",
+    "docs/assets/menu/06.svg",
+    "docs/assets/menu/07.svg",
+    "docs/assets/menu/08.svg",
+    "docs/assets/menu/09.svg",
+    "docs/assets/menu/10.svg",
+    "docs/assets/menu/11.svg",
+    "docs/assets/menu/12.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
     "docs/assets/readme-server-architecture.svg",
@@ -259,8 +271,8 @@
     "web/user/support.php",
     "web/user/view_question.php"
   ],
-  "file_count": 258,
-  "directory_count": 34,
+  "file_count": 270,
+  "directory_count": 35,
   "directories": [
     ".github",
     ".github/workflows",
@@ -270,6 +282,7 @@
     "deploy/nginx/errors",
     "docs",
     "docs/assets",
+    "docs/assets/menu",
     "docs/assets/technology-logos",
     "docs/assets/wdsr",
     "docs/licenses",
@@ -341,7 +354,12 @@
     {
       "path": "docs/assets",
       "direct_files": 6,
-      "direct_subdirectories": 2
+      "direct_subdirectories": 3
+    },
+    {
+      "path": "docs/assets/menu",
+      "direct_files": 12,
+      "direct_subdirectories": 0
     },
     {
       "path": "docs/assets/technology-logos",

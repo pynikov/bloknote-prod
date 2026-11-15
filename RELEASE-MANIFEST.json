@@ -45,8 +45,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 51742,
-      "sha256": "6491eb0458660a437603a95f0489e90fee383f62d28e98732256cff59503a14a"
+      "bytes": 51938,
+      "sha256": "d4a12d32b40ef55209694c3a1c3fa854dd05a8fecf2a1192f899848c56f0e30d"
     },
     {
       "path": "SECURITY.md",
@@ -150,28 +150,28 @@
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
-      "bytes": 3271,
-      "sha256": "2b3add5db6f114a306abf3bb20140facd3dbf142f9ca1494c08605cf5a4c1861"
+      "bytes": 3351,
+      "sha256": "1bf94c4c4bdc369d815089b0532daf9ae0be5e9b7813b4f8cbcb226e273617d9"
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "bytes": 39406,
-      "sha256": "fc40bdf08689f59d98119aafb384e511e8f88c0ac202663f7b711e1cfa5fc519"
+      "bytes": 41398,
+      "sha256": "f1007e86a6a4527a1ac576e81260f1caf0a709fc712fd5a4831e5c099c99a2b4"
     },
     {
       "path": "docs/GIT_DIRECTORIES.md",
-      "bytes": 4445,
-      "sha256": "a2ac157e5d6004294d6e4f6d9b4d123ddce09a59abca3361fcb8afc2f73318ff"
+      "bytes": 4550,
+      "sha256": "c15b9a7754c6d95459cf750abeaced0eec338a1a35ca1aa3997d9e566929f91b"
     },
     {
       "path": "docs/GIT_FILES.md",
-      "bytes": 46684,
-      "sha256": "0df2f2eae97aa352cffdafe58f26b36f478c8c05220021bc0a1f691afbd04651"
+      "bytes": 48858,
+      "sha256": "895bcb112e39349ee60082bb9bf9d415b0787d68155d4a5bab9c1a9b7f51148f"
     },
     {
       "path": "docs/GIT_TREE.json",
-      "bytes": 14483,
-      "sha256": "c30bdb4cfa30231a1f20b031f785ba4b6f8b3b01cdc682de6726e76460c7b0ac"
+      "bytes": 14985,
+      "sha256": "8b030a955ffc0e5090490736a8032699672e3d1c5d3f06c18a5d511da25434cc"
     },
     {
       "path": "docs/INDEX.md",
@@ -195,8 +195,8 @@
     },
     {
       "path": "docs/REPOSITORY_INVENTORY.json",
-      "bytes": 34610,
-      "sha256": "58b093f1067732f869c9ddab524da64334590f0e76676f33b2165681e0e20030"
+      "bytes": 36374,
+      "sha256": "35a052f1240500296e81b910470f55bdb9e6a2627a2731bc5dc7e3430cddec05"
     },
     {
       "path": "docs/SCREEN_COVERAGE.md",
@@ -207,6 +207,66 @@
       "path": "docs/assets/bloknote-logo.png",
       "bytes": 4751,
       "sha256": "2bf78239a073808e1fc82607eb685799caa1ccaa5befed7fe997fc0d429b49b9"
+    },
+    {
+      "path": "docs/assets/menu/01.svg",
+      "bytes": 475,
+      "sha256": "57b41603cbefeb38f59abac4c3d1a28e11d84718b31611f59e6e89de1c416bb6"
+    },
+    {
+      "path": "docs/assets/menu/02.svg",
+      "bytes": 555,
+      "sha256": "06b97a76527b65e28cadb7092d968bd7b94e125570f8f3da94be41a799a6c85a"
+    },
+    {
+      "path": "docs/assets/menu/03.svg",
+      "bytes": 537,
+      "sha256": "6a09a1f6a2919cbc535bcd8b33d995949219cc15a0843d365548b0eb5f776e90"
+    },
+    {
+      "path": "docs/assets/menu/04.svg",
+      "bytes": 499,
+      "sha256": "9dcb1957f289011e957809aa5ed8e6ae9e2db4e204a50ed2ff1b9d442ce124b7"
+    },
+    {
+      "path": "docs/assets/menu/05.svg",
+      "bytes": 555,
+      "sha256": "44f640cc144cda4da37a416462e5ad2e9a1e3a5442da1ca7c7195ecebad4dd64"
+    },
+    {
+      "path": "docs/assets/menu/06.svg",
+      "bytes": 493,
+      "sha256": "a3147294d1ecc3a38cff96338ba9e3a8514653beaad8e817aa6ed5137a54e2a3"
+    },
+    {
+      "path": "docs/assets/menu/07.svg",
+      "bytes": 573,
+      "sha256": "c873a3607105cf54893a16f54784949a6faf991684604951167c1fc2700c2899"
+    },
+    {
+      "path": "docs/assets/menu/08.svg",
+      "bytes": 555,
+      "sha256": "263071b54884c1b08d3afb200dfcfac25edb948be9efd175eeebfc5b9e3a5183"
+    },
+    {
+      "path": "docs/assets/menu/09.svg",
+      "bytes": 505,
+      "sha256": "67ea43cac58abcd795fc3f3cf406786b0b4e8f2ae536df0181c0eba8260044dc"
+    },
+    {
+      "path": "docs/assets/menu/10.svg",
+      "bytes": 505,
+      "sha256": "baa6a20953587913ae1087a8bbaf8313145a4e830d093b51ce9e386240b39abf"
+    },
+    {
+      "path": "docs/assets/menu/11.svg",
+      "bytes": 487,
+      "sha256": "94e3100a2381a0af5b79666e214118a32b022ec0826f78b9bbec8d0cc9d436e5"
+    },
+    {
+      "path": "docs/assets/menu/12.svg",
+      "bytes": 543,
+      "sha256": "02e991773728199b14f6aba416e399b5f0606c4472ac1bab0f6261f01054fedf"
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -225,8 +285,8 @@
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "bytes": 2292,
-      "sha256": "b9f55c71bbbe1bfe1dabe6731ef979f7bbad37cbd3e93274963b438afc6ab818"
+      "bytes": 2298,
+      "sha256": "434f274e3d131d92048ec4e42d3bc02d0fd993ca1ed8b693e7f4bc9c08aca57e"
     },
     {
       "path": "docs/assets/readme-technologies.svg",
