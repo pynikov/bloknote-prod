@@ -1,6 +1,6 @@
 # Полный файловый реестр Git
 
-Текущее дерево ветки main: 270 файлов · 35 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 282 файла · 35 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
 <table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="580">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и правила пробелов.</td></tr>
@@ -47,17 +47,29 @@
 <tr><td><a href="../docs/REPOSITORY_INVENTORY.json"><code>docs/REPOSITORY_INVENTORY.json</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/SCREEN_COVERAGE.md"><code>docs/SCREEN_COVERAGE.md</code></a></td><td>Карта экранов и операций.</td></tr>
 <tr><td><a href="../docs/assets/bloknote-logo.png"><code>docs/assets/bloknote-logo.png</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
+<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>

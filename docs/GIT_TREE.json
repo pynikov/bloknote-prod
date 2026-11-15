@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "f2dbef4964d82d53d4c474e137863109b1b9bdd32778d8b6d9cd288c95819ae4",
+  "pathset_sha256": "d73ab0e6fd3874759116405b8f036b06551334698827501d58f29a05a33bd5ab",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -45,17 +45,29 @@
     "docs/REPOSITORY_INVENTORY.json",
     "docs/SCREEN_COVERAGE.md",
     "docs/assets/bloknote-logo.png",
+    "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
+    "docs/assets/menu/02-mobile.svg",
     "docs/assets/menu/02.svg",
+    "docs/assets/menu/03-mobile.svg",
     "docs/assets/menu/03.svg",
+    "docs/assets/menu/04-mobile.svg",
     "docs/assets/menu/04.svg",
+    "docs/assets/menu/05-mobile.svg",
     "docs/assets/menu/05.svg",
+    "docs/assets/menu/06-mobile.svg",
     "docs/assets/menu/06.svg",
+    "docs/assets/menu/07-mobile.svg",
     "docs/assets/menu/07.svg",
+    "docs/assets/menu/08-mobile.svg",
     "docs/assets/menu/08.svg",
+    "docs/assets/menu/09-mobile.svg",
     "docs/assets/menu/09.svg",
+    "docs/assets/menu/10-mobile.svg",
     "docs/assets/menu/10.svg",
+    "docs/assets/menu/11-mobile.svg",
     "docs/assets/menu/11.svg",
+    "docs/assets/menu/12-mobile.svg",
     "docs/assets/menu/12.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
@@ -271,7 +283,7 @@
     "web/user/support.php",
     "web/user/view_question.php"
   ],
-  "file_count": 270,
+  "file_count": 282,
   "directory_count": 35,
   "directories": [
     ".github",
@@ -358,7 +370,7 @@
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 12,
+      "direct_files": 24,
       "direct_subdirectories": 0
     },
     {
