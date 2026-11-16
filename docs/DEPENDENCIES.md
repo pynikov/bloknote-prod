@@ -1,16 +1,16 @@
 # Технологии и зависимости
 
-<table width="100%"><thead><tr><th align="left" width="220">Технология</th><th align="left" width="220">Версия</th><th align="left" width="560">Применение</th></tr></thead><tbody>
-<tr><td>PHP</td><td>8.3.6</td><td>Страницы, сессии, mysqli, DOM и проверка доступа.</td></tr>
-<tr><td>MySQL</td><td>8.0.46</td><td>15 таблиц; InnoDB и utf8mb4_0900_ai_ci.</td></tr>
-<tr><td>Nginx</td><td>1.30.6</td><td>FastCGI, публичный корень и серверные ошибки.</td></tr>
-<tr><td>HTML5 / CSS3</td><td>Локальные ресурсы</td><td>Разметка, адаптивные стили и формы.</td></tr>
-<tr><td>JavaScript</td><td>Локальные скрипты</td><td>Навигация и диаграмма на главной.</td></tr>
-<tr><td>Chart.js</td><td>4.5.1</td><td>Годовые показатели по месяцам.</td></tr>
-<tr><td>Font Awesome Free</td><td>6.7.2</td><td>Иконки и локальные шрифты.</td></tr>
-<tr><td>Linux</td><td>Серверная среда</td><td>Nginx и PHP-FPM.</td></tr>
-<tr><td>Git / GitHub</td><td>Исходники</td><td>История выпуска и проверки состава.</td></tr>
-<tr><td>Python</td><td>3.10+; инструменты</td><td>Каталоги, контрольные суммы и HTTP-проверка.</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Технология</th><th width="250" align="left">Версия</th><th width="500" align="left">Применение</th></tr></thead><tbody>
+<tr><td align="left" valign="top">PHP</td><td align="right" valign="top">8.3.6</td><td align="left" valign="top">Страницы, сессии, mysqli, DOM и проверка доступа.</td></tr>
+<tr><td align="left" valign="top">MySQL</td><td align="right" valign="top">8.0.46</td><td align="left" valign="top">15 таблиц; InnoDB и utf8mb4_0900_ai_ci.</td></tr>
+<tr><td align="left" valign="top">Nginx</td><td align="right" valign="top">1.30.6</td><td align="left" valign="top">FastCGI, публичный корень и серверные ошибки.</td></tr>
+<tr><td align="left" valign="top">HTML5 / CSS3</td><td align="left" valign="top">Локальные ресурсы</td><td align="left" valign="top">Разметка, адаптивные стили и формы.</td></tr>
+<tr><td align="left" valign="top">JavaScript</td><td align="left" valign="top">Локальные скрипты</td><td align="left" valign="top">Навигация и диаграмма на главной.</td></tr>
+<tr><td align="left" valign="top">Chart.js</td><td align="right" valign="top">4.5.1</td><td align="left" valign="top">Годовые показатели по месяцам.</td></tr>
+<tr><td align="left" valign="top">Font Awesome Free</td><td align="right" valign="top">6.7.2</td><td align="left" valign="top">Иконки и локальные шрифты.</td></tr>
+<tr><td align="left" valign="top">Linux</td><td align="left" valign="top">Серверная среда</td><td align="left" valign="top">Nginx и PHP-FPM.</td></tr>
+<tr><td align="left" valign="top">Git / GitHub</td><td align="left" valign="top">Исходники</td><td align="left" valign="top">История выпуска и проверки состава.</td></tr>
+<tr><td align="left" valign="top">Python</td><td align="left" valign="top">3.10+; инструменты</td><td align="left" valign="top">Каталоги, контрольные суммы и HTTP-проверка.</td></tr>
 </tbody></table>
 
 ## PHP

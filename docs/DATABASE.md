@@ -4,22 +4,22 @@
 
 MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Все существующие строки включены в демонстрационную поставку.
 
-<table width="100%"><thead><tr><th width="240">Таблица</th><th width="100">Столбцов</th><th width="100">Записей</th><th width="560">Назначение</th></tr></thead><tbody>
-<tr><td><a href="#ads"><code>ads</code></a></td><td>2</td><td>0</td><td>Объявления на страницах сайта</td></tr>
-<tr><td><a href="#answers"><code>answers</code></a></td><td>6</td><td>431</td><td>Ответы к личным заметкам</td></tr>
-<tr><td><a href="#blog_attachments"><code>blog_attachments</code></a></td><td>8</td><td>0</td><td>Метаданные файлов публикаций</td></tr>
-<tr><td><a href="#blog_comments"><code>blog_comments</code></a></td><td>6</td><td>77</td><td>Комментарии и цепочки ответов к статьям</td></tr>
-<tr><td><a href="#blog_likes"><code>blog_likes</code></a></td><td>5</td><td>87</td><td>Оценки публикаций пользователями</td></tr>
-<tr><td><a href="#blog_posts"><code>blog_posts</code></a></td><td>11</td><td>38</td><td>Статьи, адреса публикаций и обложки</td></tr>
-<tr><td><a href="#files"><code>files</code></a></td><td>7</td><td>60</td><td>Метаданные вложений личных заметок</td></tr>
-<tr><td><a href="#notifications"><code>notifications</code></a></td><td>5</td><td>13</td><td>Общие уведомления кабинета</td></tr>
-<tr><td><a href="#questions"><code>questions</code></a></td><td>9</td><td>300</td><td>Личные заметки, категории, статусы и избранное</td></tr>
-<tr><td><a href="#site_counters"><code>site_counters</code></a></td><td>2</td><td>1</td><td>Поля настроек счётчиков</td></tr>
-<tr><td><a href="#site_favicon"><code>site_favicon</code></a></td><td>3</td><td>1</td><td>Ссылка на значок сайта</td></tr>
-<tr><td><a href="#site_meta"><code>site_meta</code></a></td><td>5</td><td>3</td><td>Заголовки и метаданные страниц</td></tr>
-<tr><td><a href="#support_messages"><code>support_messages</code></a></td><td>5</td><td>96</td><td>Сообщения в обращениях поддержки</td></tr>
-<tr><td><a href="#support_tickets"><code>support_tickets</code></a></td><td>6</td><td>24</td><td>Обращения и их состояние</td></tr>
-<tr><td><a href="#users"><code>users</code></a></td><td>10</td><td>30</td><td>Учётные записи и роли</td></tr>
+<table width="100%"><thead><tr><th align="left" width="240">Таблица</th><th align="left" width="100">Столбцов</th><th align="left" width="100">Записей</th><th align="left" width="560">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><a href="#ads"><code>ads</code></a></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="left" valign="top">Объявления на страницах сайта</td></tr>
+<tr><td align="left" valign="top"><a href="#answers"><code>answers</code></a></td><td align="right" valign="top">6</td><td align="right" valign="top">431</td><td align="left" valign="top">Ответы к личным заметкам</td></tr>
+<tr><td align="left" valign="top"><a href="#blog_attachments"><code>blog_attachments</code></a></td><td align="right" valign="top">8</td><td align="right" valign="top">0</td><td align="left" valign="top">Метаданные файлов публикаций</td></tr>
+<tr><td align="left" valign="top"><a href="#blog_comments"><code>blog_comments</code></a></td><td align="right" valign="top">6</td><td align="right" valign="top">77</td><td align="left" valign="top">Комментарии и цепочки ответов к статьям</td></tr>
+<tr><td align="left" valign="top"><a href="#blog_likes"><code>blog_likes</code></a></td><td align="right" valign="top">5</td><td align="right" valign="top">87</td><td align="left" valign="top">Оценки публикаций пользователями</td></tr>
+<tr><td align="left" valign="top"><a href="#blog_posts"><code>blog_posts</code></a></td><td align="right" valign="top">11</td><td align="right" valign="top">38</td><td align="left" valign="top">Статьи, адреса публикаций и обложки</td></tr>
+<tr><td align="left" valign="top"><a href="#files"><code>files</code></a></td><td align="right" valign="top">7</td><td align="right" valign="top">60</td><td align="left" valign="top">Метаданные вложений личных заметок</td></tr>
+<tr><td align="left" valign="top"><a href="#notifications"><code>notifications</code></a></td><td align="right" valign="top">5</td><td align="right" valign="top">13</td><td align="left" valign="top">Общие уведомления кабинета</td></tr>
+<tr><td align="left" valign="top"><a href="#questions"><code>questions</code></a></td><td align="right" valign="top">9</td><td align="right" valign="top">300</td><td align="left" valign="top">Личные заметки, категории, статусы и избранное</td></tr>
+<tr><td align="left" valign="top"><a href="#site_counters"><code>site_counters</code></a></td><td align="right" valign="top">2</td><td align="right" valign="top">1</td><td align="left" valign="top">Поля настроек счётчиков</td></tr>
+<tr><td align="left" valign="top"><a href="#site_favicon"><code>site_favicon</code></a></td><td align="right" valign="top">3</td><td align="right" valign="top">1</td><td align="left" valign="top">Ссылка на значок сайта</td></tr>
+<tr><td align="left" valign="top"><a href="#site_meta"><code>site_meta</code></a></td><td align="right" valign="top">5</td><td align="right" valign="top">3</td><td align="left" valign="top">Заголовки и метаданные страниц</td></tr>
+<tr><td align="left" valign="top"><a href="#support_messages"><code>support_messages</code></a></td><td align="right" valign="top">5</td><td align="right" valign="top">96</td><td align="left" valign="top">Сообщения в обращениях поддержки</td></tr>
+<tr><td align="left" valign="top"><a href="#support_tickets"><code>support_tickets</code></a></td><td align="right" valign="top">6</td><td align="right" valign="top">24</td><td align="left" valign="top">Обращения и их состояние</td></tr>
+<tr><td align="left" valign="top"><a href="#users"><code>users</code></a></td><td align="right" valign="top">10</td><td align="right" valign="top">30</td><td align="left" valign="top">Учётные записи и роли</td></tr>
 </tbody></table>
 
 ## Таблицы и столбцы
@@ -31,9 +31,9 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Объявления на страницах сайта.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>content</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>content</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
 </tbody></table>
 
 </details>
@@ -45,13 +45,13 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Ответы к личным заметкам.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>question_id</code></td><td><code>int</code></td><td>нет</td><td>INDEX</td><td><code>не задано</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>content</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>a_created</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>question_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">INDEX</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>content</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>a_created</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
 </tbody></table>
 
 </details>
@@ -63,15 +63,15 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Метаданные файлов публикаций.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>blog_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>original_name</code></td><td><code>varchar(255)</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>stored_name</code></td><td><code>varchar(255)</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>file_size</code></td><td><code>int</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>да</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
-<tr><td><code>download_count</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>0</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>blog_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>original_name</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>stored_name</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>file_size</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<tr><td align="left" valign="top"><code>download_count</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="right" valign="top"><code>0</code></td></tr>
 </tbody></table>
 
 </details>
@@ -83,13 +83,13 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Комментарии и цепочки ответов к статьям.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>blog_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>parent_id</code></td><td><code>int</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>content</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>да</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>blog_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>parent_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>content</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
 </tbody></table>
 
 </details>
@@ -101,12 +101,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Оценки публикаций пользователями.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>blog_id</code></td><td><code>int</code></td><td>нет</td><td>INDEX</td><td><code>не задано</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>INDEX</td><td><code>не задано</code></td></tr>
-<tr><td><code>value</code></td><td><code>tinyint</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>timestamp</code></td><td>да</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>blog_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">INDEX</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">INDEX</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>value</code></td><td align="left" valign="top"><code>tinyint</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
 </tbody></table>
 
 </details>
@@ -118,18 +118,18 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Статьи, адреса публикаций и обложки.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>title</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>slug</code></td><td><code>varchar(255)</code></td><td>нет</td><td>UNIQUE</td><td><code>не задано</code></td></tr>
-<tr><td><code>short_desc</code></td><td><code>text</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>full_text</code></td><td><code>longtext</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>tags</code></td><td><code>varchar(255)</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>thumbnail</code></td><td><code>varchar(255)</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>publish_date</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>да</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
-<tr><td><code>updated_at</code></td><td><code>datetime</code></td><td>да</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED on update CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>title</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>slug</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">UNIQUE</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>short_desc</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>full_text</code></td><td align="left" valign="top"><code>longtext</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>tags</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>thumbnail</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>publish_date</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED on update CURRENT_TIMESTAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -141,14 +141,14 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Метаданные вложений личных заметок.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>question_id</code></td><td><code>int</code></td><td>нет</td><td>INDEX</td><td><code>не задано</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>original_name</code></td><td><code>varchar(200)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>stored_name</code></td><td><code>varchar(100)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>size</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>uploaded_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>question_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">INDEX</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>original_name</code></td><td align="left" valign="top"><code>varchar(200)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>stored_name</code></td><td align="left" valign="top"><code>varchar(100)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>size</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>uploaded_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
 </tbody></table>
 
 </details>
@@ -160,12 +160,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Общие уведомления кабинета.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>title</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>message</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
-<tr><td><code>is_active</code></td><td><code>tinyint(1)</code></td><td>нет</td><td>—</td><td><code>1</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>title</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>message</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<tr><td align="left" valign="top"><code>is_active</code></td><td align="left" valign="top"><code>tinyint(1)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="right" valign="top"><code>1</code></td></tr>
 </tbody></table>
 
 </details>
@@ -177,16 +177,16 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Личные заметки, категории, статусы и избранное.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>INDEX</td><td><code>не задано</code></td></tr>
-<tr><td><code>title</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>description</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>category</code></td><td><code>varchar(100)</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>status</code></td><td><code>varchar(10)</code></td><td>нет</td><td>—</td><td><code>unsolved</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>is_favorite</code></td><td><code>tinyint(1)</code></td><td>нет</td><td>—</td><td><code>0</code></td></tr>
-<tr><td><code>q_created</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">INDEX</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>title</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>description</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>category</code></td><td align="left" valign="top"><code>varchar(100)</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>varchar(10)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>unsolved</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>is_favorite</code></td><td align="left" valign="top"><code>tinyint(1)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="right" valign="top"><code>0</code></td></tr>
+<tr><td align="left" valign="top"><code>q_created</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
 </tbody></table>
 
 </details>
@@ -198,9 +198,9 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Поля настроек счётчиков.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>code</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>code</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
 </tbody></table>
 
 </details>
@@ -212,10 +212,10 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Ссылка на значок сайта.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>tinyint unsigned</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>1</code></td></tr>
-<tr><td><code>url</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>updated_at</code></td><td><code>timestamp</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED on update CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>tinyint unsigned</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="right" valign="top"><code>1</code></td></tr>
+<tr><td align="left" valign="top"><code>url</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED on update CURRENT_TIMESTAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -227,12 +227,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Заголовки и метаданные страниц.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>page</code></td><td><code>varchar(50)</code></td><td>нет</td><td>UNIQUE</td><td><code>не задано</code></td></tr>
-<tr><td><code>meta_title</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>meta_description</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>meta_keywords</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>page</code></td><td align="left" valign="top"><code>varchar(50)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">UNIQUE</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>meta_title</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>meta_description</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>meta_keywords</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
 </tbody></table>
 
 </details>
@@ -244,12 +244,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Сообщения в обращениях поддержки.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>ticket_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>message</code></td><td><code>text</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>ticket_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>message</code></td><td align="left" valign="top"><code>text</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
 </tbody></table>
 
 </details>
@@ -261,13 +261,13 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Обращения и их состояние.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>user_id</code></td><td><code>int</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>subject</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>status</code></td><td><code>enum(&#x27;open&#x27;,&#x27;closed&#x27;)</code></td><td>нет</td><td>—</td><td><code>open</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
-<tr><td><code>updated_at</code></td><td><code>datetime</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>subject</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>enum(&#x27;open&#x27;,&#x27;closed&#x27;)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>open</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
 </tbody></table>
 
 </details>
@@ -279,17 +279,17 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Учётные записи и роли.
 
-<table width="100%"><thead><tr><th width="250">Столбец</th><th width="260">Тип</th><th width="90">NULL</th><th width="150">Ключ</th><th width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
-<tr><td><code>id</code></td><td><code>int</code></td><td>нет</td><td>PRIMARY KEY</td><td><code>не задано; auto_increment</code></td></tr>
-<tr><td><code>username</code></td><td><code>varchar(50)</code></td><td>нет</td><td>UNIQUE</td><td><code>не задано</code></td></tr>
-<tr><td><code>email</code></td><td><code>varchar(100)</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>password</code></td><td><code>varchar(255)</code></td><td>нет</td><td>—</td><td><code>не задано</code></td></tr>
-<tr><td><code>is_admin</code></td><td><code>tinyint(1)</code></td><td>нет</td><td>—</td><td><code>0</code></td></tr>
-<tr><td><code>active</code></td><td><code>tinyint(1)</code></td><td>нет</td><td>—</td><td><code>1</code></td></tr>
-<tr><td><code>created_at</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
-<tr><td><code>last_login</code></td><td><code>datetime</code></td><td>да</td><td>—</td><td><code>NULL</code></td></tr>
-<tr><td><code>date_reg</code></td><td><code>datetime</code></td><td>нет</td><td>—</td><td><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
-<tr><td><code>display_name</code></td><td><code>varchar(120)</code></td><td>нет</td><td>—</td><td><code></code></td></tr>
+<table width="100%"><thead><tr><th align="left" width="250">Столбец</th><th align="left" width="260">Тип</th><th align="left" width="90">NULL</th><th align="left" width="150">Ключ</th><th align="left" width="250">Значение по умолчанию и свойства</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">PRIMARY KEY</td><td align="left" valign="top"><code>не задано; auto_increment</code></td></tr>
+<tr><td align="left" valign="top"><code>username</code></td><td align="left" valign="top"><code>varchar(50)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">UNIQUE</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>email</code></td><td align="left" valign="top"><code>varchar(100)</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>password</code></td><td align="left" valign="top"><code>varchar(255)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>не задано</code></td></tr>
+<tr><td align="left" valign="top"><code>is_admin</code></td><td align="left" valign="top"><code>tinyint(1)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="right" valign="top"><code>0</code></td></tr>
+<tr><td align="left" valign="top"><code>active</code></td><td align="left" valign="top"><code>tinyint(1)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="right" valign="top"><code>1</code></td></tr>
+<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<tr><td align="left" valign="top"><code>last_login</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">да</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>NULL</code></td></tr>
+<tr><td align="left" valign="top"><code>date_reg</code></td><td align="left" valign="top"><code>datetime</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code>CURRENT_TIMESTAMP; DEFAULT_GENERATED</code></td></tr>
+<tr><td align="left" valign="top"><code>display_name</code></td><td align="left" valign="top"><code>varchar(120)</code></td><td align="left" valign="top">нет</td><td align="left" valign="top">—</td><td align="left" valign="top"><code></code></td></tr>
 </tbody></table>
 
 </details>
@@ -298,12 +298,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Сплошные линии ER-схемы соответствуют пяти ограничениям FOREIGN KEY. Логические связи приложения, например автор публикации или обращение и его сообщения, не являются внешними ключами схемы и показаны отдельно.
 
-<table width="100%"><thead><tr><th width="330">Дочерняя таблица и поле</th><th width="330">Родительская таблица и поле</th><th width="340">Правило</th></tr></thead><tbody>
-<tr><td><code>answers.question_id</code></td><td><code>questions.id</code></td><td><code>ON DELETE CASCADE</code></td></tr>
-<tr><td><code>blog_likes.blog_id</code></td><td><code>blog_posts.id</code></td><td><code>ON DELETE CASCADE,</code></td></tr>
-<tr><td><code>blog_likes.user_id</code></td><td><code>users.id</code></td><td><code>ON DELETE CASCADE</code></td></tr>
-<tr><td><code>files.question_id</code></td><td><code>questions.id</code></td><td><code>ON DELETE CASCADE</code></td></tr>
-<tr><td><code>questions.user_id</code></td><td><code>users.id</code></td><td><code>ON DELETE CASCADE</code></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Дочерняя таблица и поле</th><th width="250" align="left">Родительская таблица и поле</th><th width="500" align="left">Правило</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>answers.question_id</code></td><td align="left" valign="top"><code>questions.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top"><code>blog_likes.blog_id</code></td><td align="left" valign="top"><code>blog_posts.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE,</code></td></tr>
+<tr><td align="left" valign="top"><code>blog_likes.user_id</code></td><td align="left" valign="top"><code>users.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top"><code>files.question_id</code></td><td align="left" valign="top"><code>questions.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top"><code>questions.user_id</code></td><td align="left" valign="top"><code>users.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
 </tbody></table>
 
 Для восстановления используйте [руководство установки](INSTALL.md).

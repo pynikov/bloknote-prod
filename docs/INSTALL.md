@@ -7,30 +7,30 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Компонент</th>
-<th align="left" width="670">Требование</th>
+<th width="330" align="left">Компонент</th>
+<th width="670" align="left">Требование</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>PHP</td>
-<td>8.3; проверенная версия 8.3.6</td>
+<td align="left" valign="top">PHP</td>
+<td align="left" valign="top">8.3; проверенная версия 8.3.6</td>
 </tr>
 <tr>
-<td>Расширения PHP</td>
-<td>mysqli с mysqlnd, DOM/libxml, mbstring, fileinfo, session, JSON</td>
+<td align="left" valign="top">Расширения PHP</td>
+<td align="left" valign="top">mysqli с mysqlnd, DOM/libxml, mbstring, fileinfo, session, JSON</td>
 </tr>
 <tr>
-<td>База данных</td>
-<td>MySQL 8.0; проверенная версия 8.0.46</td>
+<td align="left" valign="top">База данных</td>
+<td align="left" valign="top">MySQL 8.0; проверенная версия 8.0.46</td>
 </tr>
 <tr>
-<td>Кодировка</td>
-<td>utf8mb4, сопоставление utf8mb4_0900_ai_ci</td>
+<td align="left" valign="top">Кодировка</td>
+<td align="left" valign="top">utf8mb4, сопоставление utf8mb4_0900_ai_ci</td>
 </tr>
 <tr>
-<td>Веб-сервер</td>
-<td>Nginx с PHP-FPM для постоянной установки; встроенный сервер PHP для локального запуска</td>
+<td align="left" valign="top">Веб-сервер</td>
+<td align="left" valign="top">Nginx с PHP-FPM для постоянной установки; встроенный сервер PHP для локального запуска</td>
 </tr>
 </tbody>
 </table>
