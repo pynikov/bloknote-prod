@@ -15,8 +15,8 @@
     },
     {
       "path": ".github/workflows/checks.yml",
-      "bytes": 3107,
-      "sha256": "ace813a015575e13f0f51823eb25267258510f0797bbb5ca3d63e2c92153ac15"
+      "bytes": 3157,
+      "sha256": "dd2341624c67487c176cd25e997010222cac62268a061b604bac21201952d733"
     },
     {
       "path": ".github/workflows/publication.yml",
