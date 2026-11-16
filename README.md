@@ -2,11 +2,11 @@
 
 <h1 align="center">Блокнот.ORG</h1>
 
-<p align="center"><strong>Заметки · Избранное · Публикации · Обращения</strong></p>
+<p align="center">Блокнот помогает вести личные заметки, сохранять избранное и публиковать статьи.</p>
 
-<p align="center"><strong>Версия 1.0.0</strong> &nbsp; · &nbsp; Веб-приложение для личных записей</p>
+<p align="center">Веб-приложение для личных записей · Версия 1.0.0</p>
 
-<p align="center"><a href="https://bloknote.wdsr.ru/"><strong>🚀 Открыть приложение</strong></a> &nbsp; · &nbsp; <a href="docs/INSTALLATION.md"><strong>🛠️ Установка</strong></a> &nbsp; · &nbsp; <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
+<p align="center"><a href="https://bloknote.wdsr.ru/"><strong>🚀 Открыть</strong></a> · <a href="https://bloknote.wdsr.ru/login.php"><strong>🔑 Демонстрация</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
@@ -14,30 +14,35 @@
 
 <table align="center" width="100%">
 <tr>
-<td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Описание приложения"></picture></a></td>
-<td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Основные экраны"></picture></a></td>
-<td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
-<td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура проекта"></picture></a></td>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/demo-mobile.svg"><img src="docs/assets/menu/demo.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/install-mobile.svg"><img src="docs/assets/menu/install.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Экраны"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
-<td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Рабочие разделы"></picture></a></td>
-<td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td>
-<td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
 </tr>
 <tr>
-<td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
-<td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные и связи"></picture></a></td>
-<td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История изменений"></picture></a></td>
-<td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
 </tr>
 </table>
 
 ---
 
 <a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-## 📌 Описание приложения
+## 📌 Обзор
 
 **Блокнот.ORG** объединяет личные записи, избранное и публикации в одном веб-приложении. На главной доступны показатели активности и материалы о сервисе. В кабинете пользователь просматривает заметки, ищет записи, открывает вложения и следит за обращениями в поддержку. Администратор работает с пользователями, публикациями и настройками сайта.
 
@@ -51,6 +56,15 @@
 <tr><td>Управление сайтом</td><td>Учётные записи, публикации, метаданные и общие показатели.</td></tr>
 </tbody></table>
 
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="demo"></a>
+<a id="-демонстрация"></a>
+
+## 🔑 Демонстрация
+
 <details>
 <summary><strong>🔑 Роли и доступ · 3 роли</strong></summary>
 
@@ -63,12 +77,23 @@
 </tbody></table>
 </details>
 
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="install"></a>
+<a id="-установка"></a>
+
+## 🛠️ Установка
+
+[Подготовка базы, настройка приложения и проверка запуска](docs/INSTALL.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -138,14 +163,14 @@
 <p><a href="screenshots/mobile/user/01-notes.jpg"><img src="screenshots/mobile/user/01-notes.jpg" width="900" alt="Блокнот.ORG — Кабинет на телефоне, Пользователь · ширина 390 px"></a></p>
 </details>
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="architecture"></a>
+<a id="-архитектура-комплекса"></a>
 
-## 🧭 Архитектура комплекса
+## 🧭 Архитектура
 
 <p><a href="docs/assets/readme-platform-architecture.svg"><img src="docs/assets/readme-platform-architecture.svg" width="1000" alt="Блокнот.ORG: посетитель, пользователь и администратор, приложение, MySQL и внешние вложения"></a></p>
 
@@ -188,12 +213,13 @@
 ---
 
 <a id="structure"></a>
+<a id="-структура-проекта"></a>
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 280 файлов, 35 каталогов">
+<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 286 файлов, 35 каталогов">
 
-**280 файлов · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+**286 файлов · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
 <summary><strong>📂 Все каталоги и корень · строк: 36</strong></summary>
@@ -206,9 +232,9 @@
 <tr><td><a href="deploy"><code>deploy</code></a></td><td>2</td><td>1</td></tr>
 <tr><td><a href="deploy/nginx"><code>deploy/nginx</code></a></td><td>1</td><td>1</td></tr>
 <tr><td><a href="deploy/nginx/errors"><code>deploy/nginx/errors</code></a></td><td>8</td><td>0</td></tr>
-<tr><td><a href="docs"><code>docs</code></a></td><td>15</td><td>2</td></tr>
+<tr><td><a href="docs"><code>docs</code></a></td><td>17</td><td>2</td></tr>
 <tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>6</td><td>3</td></tr>
-<tr><td><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td>24</td><td>0</td></tr>
+<tr><td><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td>28</td><td>0</td></tr>
 <tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td>9</td><td>0</td></tr>
 <tr><td><a href="docs/licenses"><code>docs/licenses</code></a></td><td>1</td><td>0</td></tr>
@@ -246,6 +272,7 @@
 ---
 
 <a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -269,12 +296,13 @@
 
 </details>
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="accounts"></a>
 <a id="workspaces"></a>
+<a id="-кабинеты-пользователей"></a>
 
 ## 👥 Кабинеты пользователей
 
@@ -307,9 +335,11 @@
 
 ---
 
+<a id="admin"></a>
 <a id="administration"></a>
+<a id="-административный-раздел"></a>
 
-## 🔐 Административный раздел
+## 🔐 Администрирование
 
 Администратор видит общую панель, пользователей, публикации и обращения.
 
@@ -334,14 +364,15 @@
 
 </details>
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="components"></a>
 <a id="backend"></a>
+<a id="-серверная-часть"></a>
 
-## 🔧 Серверная часть
+## 🔧 Компоненты
 
 Приложение формирует HTML-страницы и обслуживает формы, сессии и файлы. Самостоятельного REST API и мобильного клиента в составе нет.
 
@@ -434,15 +465,17 @@
 
 </details>
 
-Физические вложения подключаются внешними каталогами при необходимости; полный дамп сохраняет их метаданные. <a href="docs/INSTALLATION.md">Установка и конфигурация</a> · <a href="deploy/nginx/bloknote.conf.example">Пример Nginx</a>.
+Физические вложения подключаются внешними каталогами при необходимости; полный дамп сохраняет их метаданные. <a href="docs/INSTALL.md">Установка и конфигурация</a> · <a href="deploy/nginx/bloknote.conf.example">Пример Nginx</a>.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="stack"></a>
 <a id="technologies"></a>
+<a id="-технологии-разработки"></a>
 
-## 🧰 Технологии разработки
+## 🧰 Технологии
 
 <p><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="Настоящие логотипы девяти технологий Блокнот.ORG"></a></p>
 
@@ -470,9 +503,11 @@ Composer и npm для запуска не нужны. Полный состав
 
 ---
 
+<a id="data"></a>
 <a id="database"></a>
+<a id="-база-данных"></a>
 
-## 💾 База данных
+## 💾 Данные и хранение
 
 <p><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="Блокнот.ORG: 15 таблиц и 90 столбцов; внешние ключи и логические связи различены"></a></p>
 
@@ -508,6 +543,7 @@ Composer и npm для запуска не нужны. Полный состав
 ---
 
 <a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -519,7 +555,7 @@ Composer и npm для запуска не нужны. Полный состав
 
 <a href="LICENSE">WDSR Attribution License 1.0</a> · <a href="NOTICE">Уведомление правообладателя</a>.
 
-<p align="right"><a href="#sections">↑ К разделам</a></p>
+
 
 ---
 
@@ -551,3 +587,15 @@ Composer и npm для запуска не нужны. Полный состав
 <p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
 
 <!-- wdsr-attribution:end -->
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>

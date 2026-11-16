@@ -4,7 +4,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 import hashlib,json,re,subprocess,urllib.parse,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
-EXPECTED=['overview','screens','architecture','structure','public','workspaces','administration','backend','technologies','database','history']
+EXPECTED=['overview', 'demo', 'install', 'screens', 'architecture', 'structure', 'public', 'accounts', 'admin', 'components', 'stack', 'data', 'history', 'docs']
 class Markup(HTMLParser):
  def __init__(self):super().__init__();self.tables=0;self.details=0;self.images=[]
  def handle_starttag(self,tag,attrs):
@@ -14,9 +14,9 @@ class Markup(HTMLParser):
   if tag=='img':assert a.get('alt'),'У изображения нет описания';self.images.append(a.get('src'))
  def handle_endtag(self,tag):
   if tag=='details':self.details-=1;assert self.details>=0,'Некорректная вложенность details'
-readme=(ROOT/'README.md').read_text(encoding='utf8');assert len(re.findall(r'^## ',readme,re.M))==11,'Должно быть11основныхразделов'
+readme=(ROOT/'README.md').read_text(encoding='utf8');assert len(re.findall(r'^## ',readme,re.M))==14,'Должно быть 14 основных разделов'
 for anchor in EXPECTED:assert f'<a id="{anchor}"></a>' in readme and f'href="#{anchor}"' in readme,'Нет якоря '+anchor
-menu=re.search(r'<table align="center".*?</table>',readme,re.S);assert menu and len(re.findall('<td ',menu.group()))==12,'Меню должно содержать12ссылок'
+menu=re.search(r'<table align="center".*?</table>',readme,re.S);assert menu and len(re.findall('<td ',menu.group()))==14,'Меню должно содержать 14 ссылок'
 parser=Markup();parser.feed(readme);assert parser.details==0,'Не закрыт details'
 links=0
 for doc in ROOT.rglob('*.md'):

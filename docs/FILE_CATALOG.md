@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Состав выпуска 1.0.0. Файлов: **280**. Каталогов без корня: **35**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
+Состав выпуска 1.0.0. Файлов: **286**. Каталогов без корня: **35**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).
 
 <table width="100%"><thead><tr><th width="330">Файл</th><th width="670">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Описание и условия выпуска</td></tr>
@@ -39,37 +39,43 @@
 <tr><td><a href="../docs/GIT_FILES.md"><code>docs/GIT_FILES.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/GIT_TREE.json"><code>docs/GIT_TREE.json</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td>Документация</td></tr>
+<tr><td><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/INSTALLATION.md"><code>docs/INSTALLATION.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/MODULE_CATALOG.json"><code>docs/MODULE_CATALOG.json</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/MODULE_CATALOG.md"><code>docs/MODULE_CATALOG.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/REPOSITORY_INVENTORY.json"><code>docs/REPOSITORY_INVENTORY.json</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/SCREEN_COVERAGE.md"><code>docs/SCREEN_COVERAGE.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/UI_MAP.json"><code>docs/UI_MAP.json</code></a></td><td>Документация</td></tr>
+<tr><td><a href="../docs/USER_GUIDE.md"><code>docs/USER_GUIDE.md</code></a></td><td>Документация</td></tr>
 <tr><td><a href="../docs/assets/bloknote-logo.png"><code>docs/assets/bloknote-logo.png</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
-<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📌 Описание приложения</td></tr>
-<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Графическая кнопка: 📌 Описание приложения</td></tr>
-<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 💻 Основные экраны</td></tr>
-<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Графическая кнопка: 💻 Основные экраны</td></tr>
+<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📌 Обзор</td></tr>
+<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Графическая кнопка: 📌 Обзор</td></tr>
+<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 💻 Экраны</td></tr>
+<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Графическая кнопка: 💻 Экраны</td></tr>
 <tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🧭 Архитектура</td></tr>
 <tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Графическая кнопка: 🧭 Архитектура</td></tr>
-<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📂 Структура проекта</td></tr>
-<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Графическая кнопка: 📂 Структура проекта</td></tr>
+<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📂 Структура</td></tr>
+<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Графическая кнопка: 📂 Структура</td></tr>
 <tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🌐 Публичная часть</td></tr>
 <tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Графическая кнопка: 🌐 Публичная часть</td></tr>
-<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 👥 Рабочие разделы</td></tr>
-<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Графическая кнопка: 👥 Рабочие разделы</td></tr>
-<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔐 Администрирование</td></tr>
-<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Графическая кнопка: 🔐 Администрирование</td></tr>
-<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔧 Серверная часть</td></tr>
-<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Графическая кнопка: 🔧 Серверная часть</td></tr>
+<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 👥 Кабинеты</td></tr>
+<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Графическая кнопка: 👥 Кабинеты</td></tr>
+<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔐 Управление</td></tr>
+<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Графическая кнопка: 🔐 Управление</td></tr>
+<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔧 Компоненты</td></tr>
+<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Графическая кнопка: 🔧 Компоненты</td></tr>
 <tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🧰 Технологии</td></tr>
 <tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Графическая кнопка: 🧰 Технологии</td></tr>
-<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 💾 Данные и связи</td></tr>
-<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Графическая кнопка: 💾 Данные и связи</td></tr>
-<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🕘 История изменений</td></tr>
-<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Графическая кнопка: 🕘 История изменений</td></tr>
+<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 💾 Данные</td></tr>
+<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Графическая кнопка: 💾 Данные</td></tr>
+<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🕘 История</td></tr>
+<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Графическая кнопка: 🕘 История</td></tr>
 <tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 📚 Документация</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Графическая кнопка: 📚 Документация</td></tr>
+<tr><td><a href="../docs/assets/menu/demo-mobile.svg"><code>docs/assets/menu/demo-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🔑 Демо</td></tr>
+<tr><td><a href="../docs/assets/menu/demo.svg"><code>docs/assets/menu/demo.svg</code></a></td><td>Графическая кнопка: 🔑 Демо</td></tr>
+<tr><td><a href="../docs/assets/menu/install-mobile.svg"><code>docs/assets/menu/install-mobile.svg</code></a></td><td>Мобильная графическая кнопка: 🛠️ Установка</td></tr>
+<tr><td><a href="../docs/assets/menu/install.svg"><code>docs/assets/menu/install.svg</code></a></td><td>Графическая кнопка: 🛠️ Установка</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>
 <tr><td><a href="../docs/assets/readme-server-architecture.svg"><code>docs/assets/readme-server-architecture.svg</code></a></td><td>Иллюстрация или исходный логотип</td></tr>

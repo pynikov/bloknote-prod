@@ -306,4 +306,4 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 <tr><td><code>questions.user_id</code></td><td><code>users.id</code></td><td><code>ON DELETE CASCADE</code></td></tr>
 </tbody></table>
 
-Для восстановления используйте [руководство установки](INSTALLATION.md).
+Для восстановления используйте [руководство установки](INSTALL.md).

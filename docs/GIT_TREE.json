@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "45b4bd89ecafac213639af96b732df3edf52cdb3f6eb8ea5a11a0c6594edf6aa",
+  "pathset_sha256": "040da246df437e77f658012ffb975db48ffb408b71662f817d078dee96c66f3d",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -39,12 +39,14 @@
     "docs/GIT_FILES.md",
     "docs/GIT_TREE.json",
     "docs/INDEX.md",
+    "docs/INSTALL.md",
     "docs/INSTALLATION.md",
     "docs/MODULE_CATALOG.json",
     "docs/MODULE_CATALOG.md",
     "docs/REPOSITORY_INVENTORY.json",
     "docs/SCREEN_COVERAGE.md",
     "docs/UI_MAP.json",
+    "docs/USER_GUIDE.md",
     "docs/assets/bloknote-logo.png",
     "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
@@ -70,6 +72,10 @@
     "docs/assets/menu/11.svg",
     "docs/assets/menu/12-mobile.svg",
     "docs/assets/menu/12.svg",
+    "docs/assets/menu/demo-mobile.svg",
+    "docs/assets/menu/demo.svg",
+    "docs/assets/menu/install-mobile.svg",
+    "docs/assets/menu/install.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
     "docs/assets/readme-server-architecture.svg",
@@ -284,7 +290,7 @@
     "web/user/support.php",
     "web/user/view_question.php"
   ],
-  "file_count": 280,
+  "file_count": 286,
   "directory_count": 35,
   "directories": [
     ".github",
@@ -361,7 +367,7 @@
     },
     {
       "path": "docs",
-      "direct_files": 15,
+      "direct_files": 17,
       "direct_subdirectories": 2
     },
     {
@@ -371,7 +377,7 @@
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 24,
+      "direct_files": 28,
       "direct_subdirectories": 0
     },
     {

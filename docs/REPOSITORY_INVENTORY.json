@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 280,
+  "files_count": 286,
   "directories_count_excluding_root": 35,
   "files": [
     {
@@ -149,6 +149,10 @@
       "category": "Документация"
     },
     {
+      "path": "docs/INSTALL.md",
+      "category": "Документация"
+    },
+    {
       "path": "docs/INSTALLATION.md",
       "category": "Документация"
     },
@@ -173,24 +177,28 @@
       "category": "Документация"
     },
     {
+      "path": "docs/USER_GUIDE.md",
+      "category": "Документация"
+    },
+    {
       "path": "docs/assets/bloknote-logo.png",
       "category": "Иллюстрация или исходный логотип"
     },
     {
       "path": "docs/assets/menu/01-mobile.svg",
-      "category": "Мобильная графическая кнопка: 📌 Описание приложения"
+      "category": "Мобильная графическая кнопка: 📌 Обзор"
     },
     {
       "path": "docs/assets/menu/01.svg",
-      "category": "Графическая кнопка: 📌 Описание приложения"
+      "category": "Графическая кнопка: 📌 Обзор"
     },
     {
       "path": "docs/assets/menu/02-mobile.svg",
-      "category": "Мобильная графическая кнопка: 💻 Основные экраны"
+      "category": "Мобильная графическая кнопка: 💻 Экраны"
     },
     {
       "path": "docs/assets/menu/02.svg",
-      "category": "Графическая кнопка: 💻 Основные экраны"
+      "category": "Графическая кнопка: 💻 Экраны"
     },
     {
       "path": "docs/assets/menu/03-mobile.svg",
@@ -202,11 +210,11 @@
     },
     {
       "path": "docs/assets/menu/04-mobile.svg",
-      "category": "Мобильная графическая кнопка: 📂 Структура проекта"
+      "category": "Мобильная графическая кнопка: 📂 Структура"
     },
     {
       "path": "docs/assets/menu/04.svg",
-      "category": "Графическая кнопка: 📂 Структура проекта"
+      "category": "Графическая кнопка: 📂 Структура"
     },
     {
       "path": "docs/assets/menu/05-mobile.svg",
@@ -218,27 +226,27 @@
     },
     {
       "path": "docs/assets/menu/06-mobile.svg",
-      "category": "Мобильная графическая кнопка: 👥 Рабочие разделы"
+      "category": "Мобильная графическая кнопка: 👥 Кабинеты"
     },
     {
       "path": "docs/assets/menu/06.svg",
-      "category": "Графическая кнопка: 👥 Рабочие разделы"
+      "category": "Графическая кнопка: 👥 Кабинеты"
     },
     {
       "path": "docs/assets/menu/07-mobile.svg",
-      "category": "Мобильная графическая кнопка: 🔐 Администрирование"
+      "category": "Мобильная графическая кнопка: 🔐 Управление"
     },
     {
       "path": "docs/assets/menu/07.svg",
-      "category": "Графическая кнопка: 🔐 Администрирование"
+      "category": "Графическая кнопка: 🔐 Управление"
     },
     {
       "path": "docs/assets/menu/08-mobile.svg",
-      "category": "Мобильная графическая кнопка: 🔧 Серверная часть"
+      "category": "Мобильная графическая кнопка: 🔧 Компоненты"
     },
     {
       "path": "docs/assets/menu/08.svg",
-      "category": "Графическая кнопка: 🔧 Серверная часть"
+      "category": "Графическая кнопка: 🔧 Компоненты"
     },
     {
       "path": "docs/assets/menu/09-mobile.svg",
@@ -250,19 +258,19 @@
     },
     {
       "path": "docs/assets/menu/10-mobile.svg",
-      "category": "Мобильная графическая кнопка: 💾 Данные и связи"
+      "category": "Мобильная графическая кнопка: 💾 Данные"
     },
     {
       "path": "docs/assets/menu/10.svg",
-      "category": "Графическая кнопка: 💾 Данные и связи"
+      "category": "Графическая кнопка: 💾 Данные"
     },
     {
       "path": "docs/assets/menu/11-mobile.svg",
-      "category": "Мобильная графическая кнопка: 🕘 История изменений"
+      "category": "Мобильная графическая кнопка: 🕘 История"
     },
     {
       "path": "docs/assets/menu/11.svg",
-      "category": "Графическая кнопка: 🕘 История изменений"
+      "category": "Графическая кнопка: 🕘 История"
     },
     {
       "path": "docs/assets/menu/12-mobile.svg",
@@ -271,6 +279,22 @@
     {
       "path": "docs/assets/menu/12.svg",
       "category": "Графическая кнопка: 📚 Документация"
+    },
+    {
+      "path": "docs/assets/menu/demo-mobile.svg",
+      "category": "Мобильная графическая кнопка: 🔑 Демо"
+    },
+    {
+      "path": "docs/assets/menu/demo.svg",
+      "category": "Графическая кнопка: 🔑 Демо"
+    },
+    {
+      "path": "docs/assets/menu/install-mobile.svg",
+      "category": "Мобильная графическая кнопка: 🛠️ Установка"
+    },
+    {
+      "path": "docs/assets/menu/install.svg",
+      "category": "Графическая кнопка: 🛠️ Установка"
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -1130,7 +1154,7 @@
       "path": ".",
       "direct_files": 11,
       "direct_directories": 7,
-      "recursive_files": 280
+      "recursive_files": 286
     },
     {
       "path": ".github",
@@ -1170,21 +1194,21 @@
     },
     {
       "path": "docs",
-      "direct_files": 15,
+      "direct_files": 17,
       "direct_directories": 2,
-      "recursive_files": 66
+      "recursive_files": 72
     },
     {
       "path": "docs/assets",
       "direct_files": 6,
       "direct_directories": 3,
-      "recursive_files": 50
+      "recursive_files": 54
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 24,
+      "direct_files": 28,
       "direct_directories": 0,
-      "recursive_files": 24
+      "recursive_files": 28
     },
     {
       "path": "docs/assets/technology-logos",
