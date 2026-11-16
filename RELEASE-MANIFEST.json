@@ -45,8 +45,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 79640,
-      "sha256": "f00d930ab763125ff1e81aca92c19615f6c63a73ee6939d09050597cf615f8a2"
+      "bytes": 77631,
+      "sha256": "e64d3406fef22b688b4a0ef01d67728645ebb424600f10d38ffc34dbad4d48f0"
     },
     {
       "path": "SECURITY.md",
@@ -135,18 +135,18 @@
     },
     {
       "path": "docs/ARCHITECTURE.md",
-      "bytes": 6116,
-      "sha256": "e0d6bf6aece77bc03976523bccc89bb475aca417a03aa2aaf8c237434963b26a"
+      "bytes": 6001,
+      "sha256": "4b6040ccef691144a2066d7475db195c282c19f018c283d888c5924c534aea59"
     },
     {
       "path": "docs/DATABASE.md",
-      "bytes": 38704,
-      "sha256": "8e1078014ae83992471e294c5398f8055ef0986c58f6b5e0b86bfb35e08e70c7"
+      "bytes": 38661,
+      "sha256": "18d53b6f821b3108782f1fdcee0cd826808c7840b0b9f907e562ae26c97771cc"
     },
     {
       "path": "docs/DEPENDENCIES.md",
-      "bytes": 3727,
-      "sha256": "9cd05fcfd36ca3209500bb0271b6353c68776f572aecd82decc93325a375bd2d"
+      "bytes": 3161,
+      "sha256": "ba3b79d25f66f6a1f92782eefa9c40a3fe1c7b08ef92c81125c003642ea82bd9"
     },
     {
       "path": "docs/DIRECTORY_CATALOG.md",
@@ -155,18 +155,18 @@
     },
     {
       "path": "docs/FILE_CATALOG.md",
-      "bytes": 76587,
-      "sha256": "3c6ceb22be781555a9696eafee03244149645fe60958c3a9b29cd70fff0fcf68"
+      "bytes": 69903,
+      "sha256": "1adc8d2b2423b35a27db12c356318b4236baecd521553d55ac1858bc31c7c126"
     },
     {
       "path": "docs/GIT_DIRECTORIES.md",
-      "bytes": 9126,
-      "sha256": "65cfe4a9233c1747531a017f5d6949206eef692209dd95ffc65933073ffa8944"
+      "bytes": 8784,
+      "sha256": "3f78bb3842e00f5a8c6d2b9bb2ec20611483d78bebb29feb8609fb1be730355f"
     },
     {
       "path": "docs/GIT_FILES.md",
-      "bytes": 85228,
-      "sha256": "de9375b25386daf017df6950c6ad20d8cecfd9fdeeb008382a3691e92c7fd5dd"
+      "bytes": 78364,
+      "sha256": "6cef83087e641ec28ad592d726e76a558d8d6204e171b7a93bb8eb81eeb836ff"
     },
     {
       "path": "docs/GIT_TREE.json",
@@ -180,8 +180,8 @@
     },
     {
       "path": "docs/INSTALL.md",
-      "bytes": 11736,
-      "sha256": "e8144169d97c0de5b8c6230f3e3f8e75d3076513c8f89de36c6e67f0ae34a6f8"
+      "bytes": 11666,
+      "sha256": "1f1b3d951472ddf0127560512e13390d0dde40c2990329386d710a4994c0ac67"
     },
     {
       "path": "docs/INSTALLATION.md",
@@ -195,8 +195,8 @@
     },
     {
       "path": "docs/MODULE_CATALOG.md",
-      "bytes": 42934,
-      "sha256": "d5b3f29d5028011921e40bb76c016d48ab5243757017bc4939c34bd1dbe0e371"
+      "bytes": 41583,
+      "sha256": "15ede133b8e23af42350f41f4d8d69eb4b37804bad143db64204c05057a916be"
     },
     {
       "path": "docs/REPOSITORY_INVENTORY.json",
@@ -820,8 +820,8 @@
     },
     {
       "path": "tools/build-inventory.py",
-      "bytes": 5137,
-      "sha256": "4c077a295cb6a2564ad5c9abcc9e4c73cfa5d89ae27a5cddf1d8ad7aea5dea70"
+      "bytes": 5142,
+      "sha256": "f6762188587edbed450ead7c8c33bfb193564c96e910794c17349cd4feb212f9"
     },
     {
       "path": "tools/build-release.py",
@@ -850,8 +850,8 @@
     },
     {
       "path": "tools/refresh_repository_catalog.py",
-      "bytes": 12435,
-      "sha256": "a719a91eb243161a055ddbba6df06499c0a016a8dc9c923b8bd62621fbe47fe3"
+      "bytes": 12469,
+      "sha256": "2f93e8fb56b13f53f9aa24e2cfcfd5ea7d1ace251a398af27be4097f9bd187ab"
     },
     {
       "path": "tools/security_public_values.json",
@@ -865,8 +865,8 @@
     },
     {
       "path": "tools/table_layout.py",
-      "bytes": 3774,
-      "sha256": "5e1bffa7f71ca70ddd49d3a2d3bdb45360aacc58a297fb44717b2bb8b46de899"
+      "bytes": 7261,
+      "sha256": "1c303f8f30a6d667ca261d2ae345e493197d935f6ad3974146e35df0cf4b9264"
     },
     {
       "path": "web/.htaccess",

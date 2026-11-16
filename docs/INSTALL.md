@@ -8,29 +8,29 @@
 <thead>
 <tr>
 <th width="330" align="left">Компонент</th>
-<th width="670" align="left">Тре<wbr>бование</th>
+<th width="670" align="left">Тре&shy;бование</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%">PHP</td>
-<td align="left" valign="top" width="67%">8.3; про<wbr>вере<wbr>нная версия 8.3.6</td>
+<td align="left" valign="top" width="67%">8.3; про&shy;вере&shy;нная версия 8.3.6</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">Расши<wbr>рения PHP</td>
-<td align="left" valign="top" width="67%">mysqli с mysqlnd,<wbr> DOM/<wbr>libxml,<wbr> mbstr<wbr>ing,<wbr> filei<wbr>nfo,<wbr> session,<wbr> JSON</td>
+<td align="left" valign="top" width="33%">Расши&shy;рения PHP</td>
+<td align="left" valign="top" width="67%">mysqli с mysqlnd, DOM/libxml, mbstring, fileinfo, session, JSON</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%">База данных</td>
-<td align="left" valign="top" width="67%">MySQL 8.0; про<wbr>вере<wbr>нная версия 8.0.46</td>
+<td align="left" valign="top" width="67%">MySQL 8.0; про&shy;вере&shy;нная версия 8.0.46</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">Коди<wbr>ровка</td>
-<td align="left" valign="top" width="67%">utf8mb4,<wbr> сопо<wbr>ста<wbr>вление utf8m<wbr>b4_<wbr>0900_<wbr>ai_<wbr>ci</td>
+<td align="left" valign="top" width="33%">Коди&shy;ровка</td>
+<td align="left" valign="top" width="67%">utf8mb4, сопо&shy;ста&shy;вление utf8mb4_0900_ai_ci</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%">Веб-сервер</td>
-<td align="left" valign="top" width="67%">Nginx с PHP-<wbr>FPM для посто<wbr>янной уста<wbr>новки; встро<wbr>енный сервер PHP для лока<wbr>льного запуска</td>
+<td align="left" valign="top" width="67%">Nginx с PHP-FPM для посто&shy;янной уста&shy;новки; встро&shy;енный сервер PHP для лока&shy;льного запуска</td>
 </tr>
 </tbody>
 </table>

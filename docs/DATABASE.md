@@ -298,12 +298,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Сплошные линии ER-схемы соответствуют пяти ограничениям FOREIGN KEY. Логические связи приложения, например автор публикации или обращение и его сообщения, не являются внешними ключами схемы и показаны отдельно.
 
-<table width="100%"><thead><tr><th width="250" align="left">Доче<wbr>рняя таблица и поле</th><th width="250" align="left">Роди<wbr>тель<wbr>ская таблица и поле</th><th width="500" align="left">Правило</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>answe<wbr>rs.<wbr>quest<wbr>ion_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>quest<wbr>ions.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>blog_<wbr>likes.<wbr>blog_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>blog_<wbr>posts.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE,<wbr></code></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>blog_<wbr>likes.<wbr>user_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>users.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>files.<wbr>quest<wbr>ion_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>quest<wbr>ions.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>quest<wbr>ions.<wbr>user_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>users.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Доче&shy;рнее поле</th><th width="670" align="left">Связь</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="answers.question_id">answers · question id</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="questions.id">questions · id</a> · <code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="blog_likes.blog_id">blog likes · blog id</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="blog_posts.id">blog posts · id</a> · <code>ON DELETE CASCADE,</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="blog_likes.user_id">blog likes · user id</a></td><td align="left" valign="top" width="67%"><code>users.id</code> · <code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="files.question_id">files · question id</a></td><td align="left" valign="top" width="67%"><a href="../database/schema.sql" title="questions.id">questions · id</a> · <code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql" title="questions.user_id">questions · user id</a></td><td align="left" valign="top" width="67%"><code>users.id</code> · <code>ON DELETE CASCADE</code></td></tr>
 </tbody></table>
 
 Для восстановления используйте [руководство установки](INSTALL.md).

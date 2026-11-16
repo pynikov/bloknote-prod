@@ -43,7 +43,8 @@ def outputs():
     previous={}
     old=ROOT/FILES_PATH
     if old.exists():
-        for p,description in re.findall(r'<tr><td\b[^>]*>.*?<code>(.*?)</code>.*?</td><td\b[^>]*>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p.replace('<wbr>','')]=description
+        for href,description in re.findall(r'<tr><td\b[^>]*>.*?<a href="([^"]+)".*?</td><td\b[^>]*>(.*?)</td></tr>',old.read_text('utf8'),re.S):
+            previous[unquote(href).removeprefix('../')]=description
     def purpose(name):
         if '/menu/' in str(name).replace('\\','/') and str(name).endswith('.svg'):
             import xml.etree.ElementTree as ET
@@ -114,7 +115,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args();bad=[]
     for name,text in outputs().items():
         target=ROOT/name
-        if name.endswith('.md'):text=responsive_tables(text)
+        if name.endswith('.md'):text=responsive_tables(text,target)
         wanted=text.encode()
         if a.check:
             if not target.exists() or target.read_bytes()!=wanted:bad.append(name)
