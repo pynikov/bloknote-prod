@@ -12,6 +12,10 @@ def collect():
  paths.update([str(p.relative_to(ROOT)).replace('\\','/') for p in (OUT,DOC,DIRECTORIES)])
  return sorted(p for p in paths if (ROOT/p).is_file() or p in {OUT.relative_to(ROOT).as_posix(),DOC.relative_to(ROOT).as_posix(),DIRECTORIES.relative_to(ROOT).as_posix()})
 def category(path):
+ if '/menu/' in str(path).replace('\\','/') and str(path).endswith('.svg'):
+     import xml.etree.ElementTree as ET
+     _menu_title = ET.fromstring((ROOT/str(path)).read_bytes()).find('{http://www.w3.org/2000/svg}title')
+     return ('Мобильная графическая кнопка: ' if str(path).endswith('-mobile.svg') else 'Графическая кнопка: ') + (_menu_title.text or '')
  if path.startswith('web/assets/'):return 'Ресурс интерфейса'
  if path.startswith('web/'):return 'Веб-приложение'
  if path.startswith('database/'):return 'База данных'
@@ -35,7 +39,7 @@ for directory in sorted(dirs,key=lambda p:(p!='.',p)):
  rows.append({'path':directory,'direct_files':direct_files,'direct_directories':direct_dirs,'recursive_files':recursive_files})
 record={'release':(ROOT/'VERSION').read_text().strip(),'count_basis':'Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.','files_count':len(paths),'directories_count_excluding_root':len(dirs)-1,'files':[{'path':p,'category':category(p)} for p in paths],'directories':rows}
 write(OUT,json.dumps(record,ensure_ascii=False,indent=2)+'\n')
-body='# Полный каталог файлов\n\nСостав выпуска '+record['release']+'. Файлов: **'+str(len(paths))+'**. Каталогов без корня: **'+str(len(dirs)-1)+'**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).\n\n<table width="100%"><thead><tr><th width="750">Файл</th><th width="250">Назначение</th></tr></thead><tbody>\n'
+body='# Полный каталог файлов\n\nСостав выпуска '+record['release']+'. Файлов: **'+str(len(paths))+'**. Каталогов без корня: **'+str(len(dirs)-1)+'**. Перечень соответствует [машиночитаемому реестру](REPOSITORY_INVENTORY.json).\n\n<table width="100%"><thead><tr><th width="330">Файл</th><th width="670">Назначение</th></tr></thead><tbody>\n'
 for p in paths:body+='<tr><td><a href="../'+html.escape(p,quote=True)+'"><code>'+html.escape(p)+'</code></a></td><td>'+category(p)+'</td></tr>\n'
 write(DOC,body+'</tbody></table>\n')
 body='# Полный каталог папок\n\nПрямые количества учитывают только непосредственных детей каталога; рекурсивные включают его поддерево. Корень показан отдельно.\n\n<table width="100%"><thead><tr><th width="550">Каталог</th><th width="150">Файлов напрямую</th><th width="150">Подкаталогов напрямую</th><th width="150">Файлов рекурсивно</th></tr></thead><tbody>\n'

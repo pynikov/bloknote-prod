@@ -128,7 +128,7 @@
 
 Ссылки боковой панели открывают документацию; это внешние переходы браузера, а не интеграции API.
 
-<table width="100%"><thead><tr><th align="left" width="300">Справочник</th><th align="left" width="700">Назначение</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th align="left" width="330">Справочник</th><th align="left" width="670">Назначение</th></tr></thead><tbody>
 <tr><td><a href="https://httpd.apache.org/">Apache</a></td><td>Документация веб-сервера Apache.</td></tr>
 <tr><td><a href="https://www.gnu.org/software/bash/">Bash</a></td><td>Командная оболочка Unix/Linux.</td></tr>
 <tr><td><a href="https://coffeescript.org/">CoffeeScript</a></td><td>Язык, компилирующийся в JavaScript.</td></tr>

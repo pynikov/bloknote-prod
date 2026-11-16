@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "d73ab0e6fd3874759116405b8f036b06551334698827501d58f29a05a33bd5ab",
+  "pathset_sha256": "45b4bd89ecafac213639af96b732df3edf52cdb3f6eb8ea5a11a0c6594edf6aa",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -44,6 +44,7 @@
     "docs/MODULE_CATALOG.md",
     "docs/REPOSITORY_INVENTORY.json",
     "docs/SCREEN_COVERAGE.md",
+    "docs/UI_MAP.json",
     "docs/assets/bloknote-logo.png",
     "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
@@ -283,7 +284,7 @@
     "web/user/support.php",
     "web/user/view_question.php"
   ],
-  "file_count": 282,
+  "file_count": 280,
   "directory_count": 35,
   "directories": [
     ".github",
@@ -325,7 +326,7 @@
   "directory_rows": [
     {
       "path": ".",
-      "direct_files": 12,
+      "direct_files": 11,
       "direct_subdirectories": 7
     },
     {
@@ -335,7 +336,7 @@
     },
     {
       "path": ".github/workflows",
-      "direct_files": 3,
+      "direct_files": 2,
       "direct_subdirectories": 0
     },
     {
@@ -360,7 +361,7 @@
     },
     {
       "path": "docs",
-      "direct_files": 14,
+      "direct_files": 15,
       "direct_subdirectories": 2
     },
     {
@@ -430,7 +431,7 @@
     },
     {
       "path": "tools",
-      "direct_files": 11,
+      "direct_files": 10,
       "direct_subdirectories": 0
     },
     {

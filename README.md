@@ -13,9 +13,24 @@
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td><td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Основные экраны"></picture></a></td><td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td><td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td><td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Кабинеты"></picture></a></td><td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td><td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td><td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 База данных"></picture></a></td><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td></tr>
+<tr>
+<td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Описание приложения"></picture></a></td>
+<td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Основные экраны"></picture></a></td>
+<td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура проекта"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Рабочие разделы"></picture></a></td>
+<td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td>
+<td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные и связи"></picture></a></td>
+<td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История изменений"></picture></a></td>
+<td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
+</tr>
 </table>
 
 ---
@@ -176,22 +191,22 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 282 файла, 35 каталогов">
+<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 280 файлов, 35 каталогов">
 
-**282 файла · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+**280 файлов · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
 <summary><strong>📂 Все каталоги и корень · строк: 36</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="."><code>.</code></a></td><td>12</td><td>7</td></tr>
+<tr><td><a href="."><code>.</code></a></td><td>11</td><td>7</td></tr>
 <tr><td><a href=".github"><code>.github</code></a></td><td>0</td><td>1</td></tr>
-<tr><td><a href=".github/workflows"><code>.github/workflows</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href=".github/workflows"><code>.github/workflows</code></a></td><td>2</td><td>0</td></tr>
 <tr><td><a href="database"><code>database</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="deploy"><code>deploy</code></a></td><td>2</td><td>1</td></tr>
 <tr><td><a href="deploy/nginx"><code>deploy/nginx</code></a></td><td>1</td><td>1</td></tr>
 <tr><td><a href="deploy/nginx/errors"><code>deploy/nginx/errors</code></a></td><td>8</td><td>0</td></tr>
-<tr><td><a href="docs"><code>docs</code></a></td><td>14</td><td>2</td></tr>
+<tr><td><a href="docs"><code>docs</code></a></td><td>15</td><td>2</td></tr>
 <tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>6</td><td>3</td></tr>
 <tr><td><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td>24</td><td>0</td></tr>
 <tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>11</td><td>0</td></tr>
@@ -205,7 +220,7 @@
 <tr><td><a href="screenshots/mobile/user"><code>screenshots/mobile/user</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="screenshots/public"><code>screenshots/public</code></a></td><td>12</td><td>0</td></tr>
 <tr><td><a href="screenshots/user"><code>screenshots/user</code></a></td><td>11</td><td>0</td></tr>
-<tr><td><a href="tools"><code>tools</code></a></td><td>11</td><td>0</td></tr>
+<tr><td><a href="tools"><code>tools</code></a></td><td>10</td><td>0</td></tr>
 <tr><td><a href="web"><code>web</code></a></td><td>12</td><td>6</td></tr>
 <tr><td><a href="web/admin"><code>web/admin</code></a></td><td>5</td><td>0</td></tr>
 <tr><td><a href="web/assets"><code>web/assets</code></a></td><td>0</td><td>4</td></tr>

@@ -30,7 +30,7 @@
       "file": "public/02-about.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:31.992Z"
     },
     {
@@ -45,7 +45,7 @@
       "file": "public/03-blog.jpg",
       "image_width": 1440,
       "image_height": 2732,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:33.017Z"
     },
     {
@@ -60,7 +60,7 @@
       "file": "public/04-article.jpg",
       "image_width": 1440,
       "image_height": 1544,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:33.842Z"
     },
     {
@@ -75,7 +75,7 @@
       "file": "public/05-login.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:34.627Z"
     },
     {
@@ -90,7 +90,7 @@
       "file": "public/06-register.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:35.349Z"
     },
     {
@@ -105,7 +105,7 @@
       "file": "public/07-privacy.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:36.069Z"
     },
     {
@@ -120,7 +120,7 @@
       "file": "public/08-agreement.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:36.811Z"
     },
     {
@@ -135,7 +135,7 @@
       "file": "user/01-notes.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -149,7 +149,7 @@
       "file": "user/02-favorites.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -163,7 +163,7 @@
       "file": "user/03-new-note.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -177,7 +177,7 @@
       "file": "user/04-note.jpg",
       "image_width": 1440,
       "image_height": 1910,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -191,7 +191,7 @@
       "file": "user/05-edit-note.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -205,7 +205,7 @@
       "file": "user/04-notifications.jpg",
       "image_width": 1440,
       "image_height": 1390,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -219,7 +219,7 @@
       "file": "user/05-support.jpg",
       "image_width": 1440,
       "image_height": 3064,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -233,7 +233,7 @@
       "file": "user/06-logout.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -247,7 +247,7 @@
       "file": "user/09-missing-note.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -261,7 +261,7 @@
       "file": "user/10-protected-action.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -275,7 +275,7 @@
       "file": "user/11-invalid-request.jpg",
       "image_width": 1440,
       "image_height": 1000,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -289,7 +289,7 @@
       "file": "admin/01-dashboard.jpg",
       "image_width": 1440,
       "image_height": 2581,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -303,7 +303,7 @@
       "file": "admin/02-users.jpg",
       "image_width": 1440,
       "image_height": 2876,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -317,7 +317,7 @@
       "file": "admin/03-publications.jpg",
       "image_width": 1440,
       "image_height": 2320,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -331,7 +331,7 @@
       "file": "admin/04-new-publication.jpg",
       "image_width": 1440,
       "image_height": 1878,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -345,7 +345,7 @@
       "file": "admin/05-edit-publication.jpg",
       "image_width": 1440,
       "image_height": 1961,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -359,7 +359,7 @@
       "file": "admin/05-support.jpg",
       "image_width": 1440,
       "image_height": 4310,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -373,7 +373,7 @@
       "file": "admin/06-logout.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -387,7 +387,7 @@
       "file": "public/09-attachment-invalid.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:37.532Z"
     },
     {
@@ -402,7 +402,7 @@
       "file": "public/10-attachment-missing.jpg",
       "image_width": 1440,
       "image_height": 1284,
-      "method": "automated_web_qa",
+      "method": "Скриншот страницы браузера",
       "capturedAt": "2026-11-08T18:36:38.250Z"
     },
     {
@@ -465,7 +465,7 @@
       "file": "mobile/public/02-about.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -479,7 +479,7 @@
       "file": "mobile/public/03-blog.jpg",
       "image_width": 390,
       "image_height": 6440,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -493,7 +493,7 @@
       "file": "mobile/public/04-article.jpg",
       "image_width": 390,
       "image_height": 2150,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -507,7 +507,7 @@
       "file": "mobile/public/05-login.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -521,7 +521,7 @@
       "file": "mobile/public/06-register.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -535,7 +535,7 @@
       "file": "mobile/public/07-privacy.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -549,7 +549,7 @@
       "file": "mobile/public/08-agreement.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -563,7 +563,7 @@
       "file": "mobile/user/01-notes.jpg",
       "image_width": 390,
       "image_height": 6422,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -577,7 +577,7 @@
       "file": "mobile/user/02-favorites.jpg",
       "image_width": 390,
       "image_height": 6422,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -591,7 +591,7 @@
       "file": "mobile/user/03-new-note.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -605,7 +605,7 @@
       "file": "mobile/user/04-note.jpg",
       "image_width": 390,
       "image_height": 2709,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -619,7 +619,7 @@
       "file": "mobile/user/05-edit-note.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -633,7 +633,7 @@
       "file": "mobile/user/04-notifications.jpg",
       "image_width": 390,
       "image_height": 3681,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -647,7 +647,7 @@
       "file": "mobile/user/05-support.jpg",
       "image_width": 390,
       "image_height": 11024,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -661,7 +661,7 @@
       "file": "mobile/user/06-logout.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -675,7 +675,7 @@
       "file": "mobile/user/09-missing-note.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -689,7 +689,7 @@
       "file": "mobile/user/10-protected-action.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "пользователь",
@@ -703,7 +703,7 @@
       "file": "mobile/user/11-invalid-request.jpg",
       "image_width": 390,
       "image_height": 1000,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -717,7 +717,7 @@
       "file": "mobile/admin/01-dashboard.jpg",
       "image_width": 390,
       "image_height": 3198,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -731,7 +731,7 @@
       "file": "mobile/admin/02-users.jpg",
       "image_width": 390,
       "image_height": 15127,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -745,7 +745,7 @@
       "file": "mobile/admin/03-publications.jpg",
       "image_width": 390,
       "image_height": 14633,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -759,7 +759,7 @@
       "file": "mobile/admin/04-new-publication.jpg",
       "image_width": 390,
       "image_height": 2212,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -773,7 +773,7 @@
       "file": "mobile/admin/05-edit-publication.jpg",
       "image_width": 390,
       "image_height": 2327,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -787,7 +787,7 @@
       "file": "mobile/admin/05-support.jpg",
       "image_width": 390,
       "image_height": 13678,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "администратор",
@@ -801,7 +801,7 @@
       "file": "mobile/admin/06-logout.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -815,7 +815,7 @@
       "file": "mobile/public/09-attachment-invalid.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",
@@ -829,7 +829,7 @@
       "file": "mobile/public/10-attachment-missing.jpg",
       "image_width": 390,
       "image_height": 1632,
-      "method": "browser_capture"
+      "method": "Скриншот страницы браузера"
     },
     {
       "role": "посетитель",

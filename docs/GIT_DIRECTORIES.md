@@ -1,18 +1,18 @@
 # Полное дерево каталогов Git
 
-Текущее дерево ветки main: 282 файла · 35 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 280 файлов · 35 каталогов. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
 Прямые количества относятся только к непосредственным файлам и подкаталогам текущей строки. Полный машинный список: [GIT_TREE.json](GIT_TREE.json).
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="../."><code>.</code></a></td><td>12</td><td>7</td></tr>
+<tr><td><a href="../."><code>.</code></a></td><td>11</td><td>7</td></tr>
 <tr><td><a href="../.github"><code>.github</code></a></td><td>0</td><td>1</td></tr>
-<tr><td><a href="../.github/workflows"><code>.github/workflows</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href="../.github/workflows"><code>.github/workflows</code></a></td><td>2</td><td>0</td></tr>
 <tr><td><a href="../database"><code>database</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="../deploy"><code>deploy</code></a></td><td>2</td><td>1</td></tr>
 <tr><td><a href="../deploy/nginx"><code>deploy/nginx</code></a></td><td>1</td><td>1</td></tr>
 <tr><td><a href="../deploy/nginx/errors"><code>deploy/nginx/errors</code></a></td><td>8</td><td>0</td></tr>
-<tr><td><a href="../docs"><code>docs</code></a></td><td>14</td><td>2</td></tr>
+<tr><td><a href="../docs"><code>docs</code></a></td><td>15</td><td>2</td></tr>
 <tr><td><a href="../docs/assets"><code>docs/assets</code></a></td><td>6</td><td>3</td></tr>
 <tr><td><a href="../docs/assets/menu"><code>docs/assets/menu</code></a></td><td>24</td><td>0</td></tr>
 <tr><td><a href="../docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>11</td><td>0</td></tr>
@@ -26,7 +26,7 @@
 <tr><td><a href="../screenshots/mobile/user"><code>screenshots/mobile/user</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="../screenshots/public"><code>screenshots/public</code></a></td><td>12</td><td>0</td></tr>
 <tr><td><a href="../screenshots/user"><code>screenshots/user</code></a></td><td>11</td><td>0</td></tr>
-<tr><td><a href="../tools"><code>tools</code></a></td><td>11</td><td>0</td></tr>
+<tr><td><a href="../tools"><code>tools</code></a></td><td>10</td><td>0</td></tr>
 <tr><td><a href="../web"><code>web</code></a></td><td>12</td><td>6</td></tr>
 <tr><td><a href="../web/admin"><code>web/admin</code></a></td><td>5</td><td>0</td></tr>
 <tr><td><a href="../web/assets"><code>web/assets</code></a></td><td>0</td><td>4</td></tr>

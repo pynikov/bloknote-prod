@@ -12,7 +12,7 @@ TREE_PATH='docs/REPOSITORY_TREE.md' if SPECIAL else 'docs/GIT_DIRECTORIES.md'
 OUTPUTS=[JSON_PATH,FILES_PATH,TREE_PATH]
 def plural(n,a,b,c):return str(n)+' '+(a if n%10==1 and n%100!=11 else b if n%10 in [2,3,4] and n%100 not in [12,13,14] else c)
 def table(headers,rows):
-    n=len(headers);weights={2:[420,580],3:[650,175,175]}.get(n,[1000//n]*n)
+    n=len(headers);weights={2:[330,670],3:[650,175,175]}.get(n,[1000//n]*n)
     return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{escape(h)}</th>' for h,w in zip(headers,weights))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+v+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
 def outputs():
     raw=subprocess.check_output(['git','ls-files','-z','--cached','--others','--exclude-standard'],cwd=ROOT)
@@ -23,6 +23,10 @@ def outputs():
     if old.exists():
         for p,description in re.findall(r'<tr><td>.*?<code>(.*?)</code>.*?</td><td>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p]=description
     def purpose(name):
+        if '/menu/' in str(name).replace('\\','/') and str(name).endswith('.svg'):
+            import xml.etree.ElementTree as ET
+            _menu_title = ET.fromstring((ROOT/str(name)).read_bytes()).find('{http://www.w3.org/2000/svg}title')
+            return ('Мобильная графическая кнопка: ' if str(name).endswith('-mobile.svg') else 'Графическая кнопка: ') + (_menu_title.text or '')
         if name in previous:return previous[name]
         exact={'.editorconfig':'Единые кодировка, окончания строк и правила пробелов.','tools/refresh_repository_catalog.py':'Воспроизводимый пересчёт файлов и каталогов текущего Git-дерева.',JSON_PATH:'Машинный реестр всех файлов Git и прямых количеств каталогов.',FILES_PATH:'Полный перечень файлов Git с назначением каждой записи.',TREE_PATH:'Полное дерево каталогов и правила подсчёта.'}
         if name in exact:return exact[name]
