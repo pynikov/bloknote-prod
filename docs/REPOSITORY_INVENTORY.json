@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "count_basis": "Файлы Git, включая подготовленные к первому выпуску; игнорируемые локальные данные исключены. Корень учтён отдельной строкой, не дополнительным каталогом.",
-  "files_count": 288,
+  "files_count": 289,
   "directories_count_excluding_root": 35,
   "files": [
     {
@@ -697,6 +697,10 @@
       "category": "Инструмент сопровождения"
     },
     {
+      "path": "tools/table_layout.py",
+      "category": "Инструмент сопровождения"
+    },
+    {
       "path": "web/.htaccess",
       "category": "Веб-приложение"
     },
@@ -1162,7 +1166,7 @@
       "path": ".",
       "direct_files": 11,
       "direct_directories": 7,
-      "recursive_files": 288
+      "recursive_files": 289
     },
     {
       "path": ".github",
@@ -1286,9 +1290,9 @@
     },
     {
       "path": "tools",
-      "direct_files": 10,
+      "direct_files": 11,
       "direct_directories": 0,
-      "recursive_files": 10
+      "recursive_files": 11
     },
     {
       "path": "web",

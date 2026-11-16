@@ -3,25 +3,25 @@
 [Схема платформы](assets/readme-platform-architecture.svg) · [Серверная схема](assets/readme-server-architecture.svg) · [База данных](DATABASE.md)
 
 <table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Браузер</td><td align="left" valign="top">HTML и CSS, навигация, формы и график активности.</td></tr>
-<tr><td align="left" valign="top">Веб-сервер</td><td align="left" valign="top">Nginx, публичный корень web/ и запрет служебных путей.</td></tr>
-<tr><td align="left" valign="top">Приложение</td><td align="left" valign="top">PHP 8.3, сессии, права, страницы и серверные операции.</td></tr>
-<tr><td align="left" valign="top">База</td><td align="left" valign="top">MySQL 8.0: 15 таблиц, 90 столбцов и 1161 запись в демонстрационной базе.</td></tr>
-<tr><td align="left" valign="top">Внешние файлы</td><td align="left" valign="top">Необязательные каталоги вложений вне публичного корня.</td></tr>
-<tr><td align="left" valign="top">Сопровождение</td><td align="left" valign="top">Восстановление дампа, проверка состава и запуск приложения.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер</td><td align="left" valign="top" width="67%">HTML и CSS,<wbr> нави<wbr>гация,<wbr> формы и график акти<wbr>вности.</td></tr>
+<tr><td align="left" valign="top" width="33%">Веб-сервер</td><td align="left" valign="top" width="67%">Nginx,<wbr> публи<wbr>чный корень web/ и запрет слу<wbr>жебных путей.</td></tr>
+<tr><td align="left" valign="top" width="33%">При<wbr>ложение</td><td align="left" valign="top" width="67%">PHP 8.3,<wbr> сессии,<wbr> права,<wbr> стра<wbr>ницы и серве<wbr>рные опе<wbr>рации.</td></tr>
+<tr><td align="left" valign="top" width="33%">База</td><td align="left" valign="top" width="67%">MySQL 8.0: 15 таблиц,<wbr> 90 сто<wbr>лбцов и 1161 запись в демо<wbr>нстра<wbr>ционной базе.</td></tr>
+<tr><td align="left" valign="top" width="33%">Внешние файлы</td><td align="left" valign="top" width="67%">Нео<wbr>бяза<wbr>тельные ката<wbr>логи вло<wbr>жений вне публи<wbr>чного корня.</td></tr>
+<tr><td align="left" valign="top" width="33%">Сопро<wbr>вожде<wbr>ние</td><td align="left" valign="top" width="67%">Восста<wbr>новле<wbr>ние дампа,<wbr> про<wbr>верка состава и запуск при<wbr>ложения.</td></tr>
 </tbody></table>
 
 ## Обработка запросов
 
-<table width="100%"><thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Обработка</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Браузер → Nginx</td><td align="left" valign="top">Страницы и локальные ресурсы поступают по HTTP/HTTPS.</td></tr>
-<tr><td align="left" valign="top">Nginx → PHP-FPM</td><td align="left" valign="top">FastCGI передаёт запрос существующему PHP-файлу.</td></tr>
-<tr><td align="left" valign="top">Конфигурация → приложение</td><td align="left" valign="top">Параметры базы, адреса и каталогов читаются из приватного файла.</td></tr>
-<tr><td align="left" valign="top">Сессия → страница</td><td align="left" valign="top">Проверяются роль и доступ к собственным записям.</td></tr>
-<tr><td align="left" valign="top">Приложение → MySQL</td><td align="left" valign="top">Подготовленные запросы получают данные списка и карточек.</td></tr>
-<tr><td align="left" valign="top">Карточка → файл</td><td align="left" valign="top">Проверка владельца и пути предшествует выдаче байтов.</td></tr>
-<tr><td align="left" valign="top">Ошибка → ответ</td><td align="left" valign="top">Код HTTP сохраняется; ошибки Nginx и PHP оформляются отдельно.</td></tr>
-<tr><td align="left" valign="top">Браузер → справочник</td><td align="left" valign="top">Внешние ссылки ведут к документации языков без API-интеграции.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Обра<wbr>ботка</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Браузер → Nginx</td><td align="left" valign="top" width="67%">Стра<wbr>ницы и лока<wbr>льные ресурсы посту<wbr>пают по HTTP/<wbr>HTTPS.</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx → PHP-<wbr>FPM</td><td align="left" valign="top" width="67%">Fast<wbr>CGI пере<wbr>даёт запрос суще<wbr>ству<wbr>ющему PHP-файлу.</td></tr>
+<tr><td align="left" valign="top" width="33%">Конфи<wbr>гурация → при<wbr>ложение</td><td align="left" valign="top" width="67%">Пара<wbr>метры базы,<wbr> адреса и ката<wbr>логов чита<wbr>ются из при<wbr>ватного файла.</td></tr>
+<tr><td align="left" valign="top" width="33%">Сессия → стра<wbr>ница</td><td align="left" valign="top" width="67%">Про<wbr>веря<wbr>ются роль и доступ к собс<wbr>твенным записям.</td></tr>
+<tr><td align="left" valign="top" width="33%">При<wbr>ложение → MySQL</td><td align="left" valign="top" width="67%">Подго<wbr>товле<wbr>нные запросы полу<wbr>чают данные списка и карто<wbr>чек.</td></tr>
+<tr><td align="left" valign="top" width="33%">Карто<wbr>чка → файл</td><td align="left" valign="top" width="67%">Про<wbr>верка вла<wbr>дельца и пути пре<wbr>дше<wbr>ствует выдаче байтов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Ошибка → ответ</td><td align="left" valign="top" width="67%">Код HTTP сохра<wbr>няется; ошибки Nginx и PHP офо<wbr>рмля<wbr>ются отде<wbr>льно.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер → спра<wbr>вочник</td><td align="left" valign="top" width="67%">Внешние ссылки ведут к доку<wbr>мента<wbr>ции языков без API-инте<wbr>грации.</td></tr>
 </tbody></table>
 
 ## Размещение
@@ -30,12 +30,12 @@
 
 ## Конфигурация
 
-<table width="100%"><thead><tr><th width="330" align="left">Параметр</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top">db_host / db_user / db_pass / db_name</td><td align="left" valign="top">Подключение к MySQL.</td></tr>
-<tr><td align="left" valign="top">base_url</td><td align="left" valign="top">Адрес установки для проверки Origin.</td></tr>
-<tr><td align="left" valign="top">cookie_secure</td><td align="left" valign="top">Признак HTTPS для сессионной cookie.</td></tr>
-<tr><td align="left" valign="top">session_path</td><td align="left" valign="top">Приватный каталог сессий.</td></tr>
-<tr><td align="left" valign="top">upload_dir / blog_upload_dir</td><td align="left" valign="top">Необязательные внешние каталоги вложений.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Пара<wbr>метр</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">db_<wbr>host / db_<wbr>user / db_<wbr>pass / db_<wbr>name</td><td align="left" valign="top" width="67%">Подклю<wbr>чение к MySQL.</td></tr>
+<tr><td align="left" valign="top" width="33%">base_<wbr>url</td><td align="left" valign="top" width="67%">Адрес уста<wbr>новки для про<wbr>верки Origin.</td></tr>
+<tr><td align="left" valign="top" width="33%">cookie_<wbr>secure</td><td align="left" valign="top" width="67%">Признак HTTPS для сесси<wbr>онной cookie.</td></tr>
+<tr><td align="left" valign="top" width="33%">sessi<wbr>on_<wbr>path</td><td align="left" valign="top" width="67%">При<wbr>ватный каталог сессий.</td></tr>
+<tr><td align="left" valign="top" width="33%">upload_<wbr>dir / blog_<wbr>upload_<wbr>dir</td><td align="left" valign="top" width="67%">Нео<wbr>бяза<wbr>тельные внешние ката<wbr>логи вло<wbr>жений.</td></tr>
 </tbody></table>
 
 Секретные значения конфигурации не входят в репозиторий. [Инструкция установки](INSTALL.md) содержит пример и команды запуска.

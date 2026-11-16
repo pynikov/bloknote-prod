@@ -298,12 +298,12 @@ MySQL 8.0, InnoDB, utf8mb4, сопоставление utf8mb4_0900_ai_ci. Вс�
 
 Сплошные линии ER-схемы соответствуют пяти ограничениям FOREIGN KEY. Логические связи приложения, например автор публикации или обращение и его сообщения, не являются внешними ключами схемы и показаны отдельно.
 
-<table width="100%"><thead><tr><th width="250" align="left">Дочерняя таблица и поле</th><th width="250" align="left">Родительская таблица и поле</th><th width="500" align="left">Правило</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>answers.question_id</code></td><td align="left" valign="top"><code>questions.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
-<tr><td align="left" valign="top"><code>blog_likes.blog_id</code></td><td align="left" valign="top"><code>blog_posts.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE,</code></td></tr>
-<tr><td align="left" valign="top"><code>blog_likes.user_id</code></td><td align="left" valign="top"><code>users.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
-<tr><td align="left" valign="top"><code>files.question_id</code></td><td align="left" valign="top"><code>questions.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
-<tr><td align="left" valign="top"><code>questions.user_id</code></td><td align="left" valign="top"><code>users.id</code></td><td align="left" valign="top"><code>ON DELETE CASCADE</code></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Доче<wbr>рняя таблица и поле</th><th width="250" align="left">Роди<wbr>тель<wbr>ская таблица и поле</th><th width="500" align="left">Правило</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%"><code>answe<wbr>rs.<wbr>quest<wbr>ion_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>quest<wbr>ions.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>blog_<wbr>likes.<wbr>blog_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>blog_<wbr>posts.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE,<wbr></code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>blog_<wbr>likes.<wbr>user_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>users.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>files.<wbr>quest<wbr>ion_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>quest<wbr>ions.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>quest<wbr>ions.<wbr>user_<wbr>id</code></td><td align="left" valign="top" width="25%"><code>users.<wbr>id</code></td><td align="left" valign="top" width="50%"><code>ON DELETE CASCADE</code></td></tr>
 </tbody></table>
 
 Для восстановления используйте [руководство установки](INSTALL.md).

@@ -48,12 +48,12 @@
 
 **Рабочий путь:** главная → выбор кабинета → список заметок → поиск или избранное → карточка записи и ответы.
 
-<table width="100%"><thead><tr><th width="330" align="left">Направление</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Личные заметки</td><td align="left" valign="top">Записи с категориями, датами, статусами и избранным.</td></tr>
-<tr><td align="left" valign="top">Ответы и вложения</td><td align="left" valign="top">Связанные материалы в карточке заметки.</td></tr>
-<tr><td align="left" valign="top">Публикации</td><td align="left" valign="top">Каталог статей, теги, комментарии и отдельные страницы материалов.</td></tr>
-<tr><td align="left" valign="top">Обращения</td><td align="left" valign="top">Переписка пользователя с поддержкой и состояние обращений.</td></tr>
-<tr><td align="left" valign="top">Управление сайтом</td><td align="left" valign="top">Учётные записи, публикации, метаданные и общие показатели.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Напра<wbr>вление</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Личные заметки</td><td align="left" valign="top" width="67%">Записи с кате<wbr>гориями,<wbr> датами,<wbr> ста<wbr>тусами и избра<wbr>нным.</td></tr>
+<tr><td align="left" valign="top" width="33%">Ответы и вло<wbr>жения</td><td align="left" valign="top" width="67%">Свя<wbr>занные мате<wbr>риалы в карто<wbr>чке заметки.</td></tr>
+<tr><td align="left" valign="top" width="33%">Публи<wbr>кации</td><td align="left" valign="top" width="67%">Каталог статей,<wbr> теги,<wbr> комме<wbr>нтарии и отде<wbr>льные стра<wbr>ницы мате<wbr>риалов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Обра<wbr>щения</td><td align="left" valign="top" width="67%">Пере<wbr>писка поль<wbr>зова<wbr>теля с подде<wbr>ржкой и состо<wbr>яние обра<wbr>щений.</td></tr>
+<tr><td align="left" valign="top" width="33%">Упра<wbr>вление сайтом</td><td align="left" valign="top" width="67%">Учётные записи,<wbr> публи<wbr>кации,<wbr> мета<wbr>данные и общие пока<wbr>затели.</td></tr>
 </tbody></table>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -72,10 +72,10 @@
 
 На <a href="https://bloknote.wdsr.ru/login.php">странице входа</a> выберите кабинет без ввода пароля.
 
-<table width="100%"><thead><tr><th width="250" align="left">Роль</th><th width="250" align="left">Рабочее пространство</th><th width="500" align="left">Доступ в демонстрации</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Посетитель</td><td align="left" valign="top">Главная, описание сервиса, блог и правовые документы.</td><td align="left" valign="top">Публичный просмотр.</td></tr>
-<tr><td align="left" valign="top">Пользователь</td><td align="left" valign="top">Личные заметки, избранное, уведомления и поддержка.</td><td align="left" valign="top" rowspan="2">Просмотр заполненных кабинетов и форм. Сохранение, загрузка, отправка сообщений и удаление отключены сервером.</td></tr>
-<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Показатели сайта, пользователи, публикации и настройки.</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Роль</th><th width="250" align="left">Рабочее про<wbr>стра<wbr>нство</th><th width="500" align="left">Доступ в демо<wbr>нстра<wbr>ции</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%">Посе<wbr>титель</td><td align="left" valign="top" width="25%">Главная,<wbr> опи<wbr>сание сервиса,<wbr> блог и пра<wbr>вовые доку<wbr>менты.</td><td align="left" valign="top" width="50%">Публи<wbr>чный про<wbr>смотр.</td></tr>
+<tr><td align="left" valign="top" width="25%">Поль<wbr>зова<wbr>тель</td><td align="left" valign="top" width="25%">Личные заметки,<wbr> избра<wbr>нное,<wbr> уве<wbr>домле<wbr>ния и подде<wbr>ржка.</td><td align="left" valign="top" rowspan="2" width="50%">Про<wbr>смотр запо<wbr>лненных каби<wbr>нетов и форм. Сохра<wbr>нение,<wbr> загру<wbr>зка,<wbr> отпра<wbr>вка соо<wbr>бщений и уда<wbr>ление отклю<wbr>чены серве<wbr>ром.</td></tr>
+<tr><td align="left" valign="top">Адми<wbr>нистра<wbr>тор</td><td align="left" valign="top">Пока<wbr>затели сайта,<wbr> поль<wbr>зова<wbr>тели,<wbr> публи<wbr>кации и наст<wbr>ройки.</td></tr>
 </tbody></table>
 </details>
 
@@ -182,12 +182,12 @@ PHP обрабатывает страницы заметок и обращени
 <summary><strong>🧩 Компоненты платформы · 6 компонентов</strong></summary>
 
 <table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Браузер</td><td align="left" valign="top">HTML и CSS, навигация, формы и график активности.</td></tr>
-<tr><td align="left" valign="top">Веб-сервер</td><td align="left" valign="top">Nginx, публичный корень web/ и запрет служебных путей.</td></tr>
-<tr><td align="left" valign="top">Приложение</td><td align="left" valign="top">PHP 8.3, сессии, права, страницы и серверные операции.</td></tr>
-<tr><td align="left" valign="top">База</td><td align="left" valign="top">MySQL 8.0: 15 таблиц, 90 столбцов и 1161 запись в демонстрационной базе.</td></tr>
-<tr><td align="left" valign="top">Внешние файлы</td><td align="left" valign="top">Необязательные каталоги вложений вне публичного корня.</td></tr>
-<tr><td align="left" valign="top">Сопровождение</td><td align="left" valign="top">Восстановление дампа, проверка состава и запуск приложения.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер</td><td align="left" valign="top" width="67%">HTML и CSS,<wbr> нави<wbr>гация,<wbr> формы и график акти<wbr>вности.</td></tr>
+<tr><td align="left" valign="top" width="33%">Веб-сервер</td><td align="left" valign="top" width="67%">Nginx,<wbr> публи<wbr>чный корень web/ и запрет слу<wbr>жебных путей.</td></tr>
+<tr><td align="left" valign="top" width="33%">При<wbr>ложение</td><td align="left" valign="top" width="67%">PHP 8.3,<wbr> сессии,<wbr> права,<wbr> стра<wbr>ницы и серве<wbr>рные опе<wbr>рации.</td></tr>
+<tr><td align="left" valign="top" width="33%">База</td><td align="left" valign="top" width="67%">MySQL 8.0: 15 таблиц,<wbr> 90 сто<wbr>лбцов и 1161 запись в демо<wbr>нстра<wbr>ционной базе.</td></tr>
+<tr><td align="left" valign="top" width="33%">Внешние файлы</td><td align="left" valign="top" width="67%">Нео<wbr>бяза<wbr>тельные ката<wbr>логи вло<wbr>жений вне публи<wbr>чного корня.</td></tr>
+<tr><td align="left" valign="top" width="33%">Сопро<wbr>вожде<wbr>ние</td><td align="left" valign="top" width="67%">Восста<wbr>новле<wbr>ние дампа,<wbr> про<wbr>верка состава и запуск при<wbr>ложения.</td></tr>
 </tbody></table>
 
 </details>
@@ -197,15 +197,15 @@ PHP обрабатывает страницы заметок и обращени
 <details>
 <summary><strong>🔧 Потоки серверной части · 8 потоков</strong></summary>
 
-<table width="100%"><thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Обработка</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Браузер → Nginx</td><td align="left" valign="top">Страницы и локальные ресурсы поступают по HTTP/HTTPS.</td></tr>
-<tr><td align="left" valign="top">Nginx → PHP-FPM</td><td align="left" valign="top">FastCGI передаёт запрос существующему PHP-файлу.</td></tr>
-<tr><td align="left" valign="top">Конфигурация → приложение</td><td align="left" valign="top">Параметры базы, адреса и каталогов читаются из приватного файла.</td></tr>
-<tr><td align="left" valign="top">Сессия → страница</td><td align="left" valign="top">Проверяются роль и доступ к собственным записям.</td></tr>
-<tr><td align="left" valign="top">Приложение → MySQL</td><td align="left" valign="top">Подготовленные запросы получают данные списка и карточек.</td></tr>
-<tr><td align="left" valign="top">Карточка → файл</td><td align="left" valign="top">Проверка владельца и пути предшествует выдаче байтов.</td></tr>
-<tr><td align="left" valign="top">Ошибка → ответ</td><td align="left" valign="top">Код HTTP сохраняется; ошибки Nginx и PHP оформляются отдельно.</td></tr>
-<tr><td align="left" valign="top">Браузер → справочник</td><td align="left" valign="top">Внешние ссылки ведут к документации языков без API-интеграции.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Обра<wbr>ботка</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Браузер → Nginx</td><td align="left" valign="top" width="67%">Стра<wbr>ницы и лока<wbr>льные ресурсы посту<wbr>пают по HTTP/<wbr>HTTPS.</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx → PHP-<wbr>FPM</td><td align="left" valign="top" width="67%">Fast<wbr>CGI пере<wbr>даёт запрос суще<wbr>ству<wbr>ющему PHP-файлу.</td></tr>
+<tr><td align="left" valign="top" width="33%">Конфи<wbr>гурация → при<wbr>ложение</td><td align="left" valign="top" width="67%">Пара<wbr>метры базы,<wbr> адреса и ката<wbr>логов чита<wbr>ются из при<wbr>ватного файла.</td></tr>
+<tr><td align="left" valign="top" width="33%">Сессия → стра<wbr>ница</td><td align="left" valign="top" width="67%">Про<wbr>веря<wbr>ются роль и доступ к собс<wbr>твенным записям.</td></tr>
+<tr><td align="left" valign="top" width="33%">При<wbr>ложение → MySQL</td><td align="left" valign="top" width="67%">Подго<wbr>товле<wbr>нные запросы полу<wbr>чают данные списка и карто<wbr>чек.</td></tr>
+<tr><td align="left" valign="top" width="33%">Карто<wbr>чка → файл</td><td align="left" valign="top" width="67%">Про<wbr>верка вла<wbr>дельца и пути пре<wbr>дше<wbr>ствует выдаче байтов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Ошибка → ответ</td><td align="left" valign="top" width="67%">Код HTTP сохра<wbr>няется; ошибки Nginx и PHP офо<wbr>рмля<wbr>ются отде<wbr>льно.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер → спра<wbr>вочник</td><td align="left" valign="top" width="67%">Внешние ссылки ведут к доку<wbr>мента<wbr>ции языков без API-инте<wbr>грации.</td></tr>
 </tbody></table>
 
 </details>
@@ -223,50 +223,50 @@ PHP обрабатывает страницы заметок и обращени
 
 Главные точки входа и каталоги показывают, где искать код приложения, конфигурацию и документацию.
 
-<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 288 файлов, 35 каталогов">
+<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 289 файлов, 35 каталогов">
 
-**288 файлов · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+**289 файлов · 35 каталогов.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
 <summary><strong>📂 Все каталоги и корень · строк: 36</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Каталог</th><th width="250" align="left">Файлов напрямую</th><th width="500" align="left">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><a href="."><code>.</code></a></td><td align="right" valign="top">11</td><td align="right" valign="top">7</td></tr>
-<tr><td align="left" valign="top"><a href=".github"><code>.github</code></a></td><td align="right" valign="top">0</td><td align="right" valign="top">1</td></tr>
-<tr><td align="left" valign="top"><a href=".github/workflows"><code>.github/workflows</code></a></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="database"><code>database</code></a></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="deploy"><code>deploy</code></a></td><td align="right" valign="top">2</td><td align="right" valign="top">1</td></tr>
-<tr><td align="left" valign="top"><a href="deploy/nginx"><code>deploy/nginx</code></a></td><td align="right" valign="top">1</td><td align="right" valign="top">1</td></tr>
-<tr><td align="left" valign="top"><a href="deploy/nginx/errors"><code>deploy/nginx/errors</code></a></td><td align="right" valign="top">8</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="docs"><code>docs</code></a></td><td align="right" valign="top">17</td><td align="right" valign="top">2</td></tr>
-<tr><td align="left" valign="top"><a href="docs/assets"><code>docs/assets</code></a></td><td align="right" valign="top">8</td><td align="right" valign="top">3</td></tr>
-<tr><td align="left" valign="top"><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td align="right" valign="top">28</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td align="right" valign="top">11</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td align="right" valign="top">9</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="docs/licenses"><code>docs/licenses</code></a></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots"><code>screenshots</code></a></td><td align="right" valign="top">2</td><td align="right" valign="top">4</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/admin"><code>screenshots/admin</code></a></td><td align="right" valign="top">7</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/mobile"><code>screenshots/mobile</code></a></td><td align="right" valign="top">0</td><td align="right" valign="top">3</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/mobile/admin"><code>screenshots/mobile/admin</code></a></td><td align="right" valign="top">7</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/mobile/public"><code>screenshots/mobile/public</code></a></td><td align="right" valign="top">12</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/mobile/user"><code>screenshots/mobile/user</code></a></td><td align="right" valign="top">11</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/public"><code>screenshots/public</code></a></td><td align="right" valign="top">12</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="screenshots/user"><code>screenshots/user</code></a></td><td align="right" valign="top">11</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="tools"><code>tools</code></a></td><td align="right" valign="top">10</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web"><code>web</code></a></td><td align="right" valign="top">12</td><td align="right" valign="top">6</td></tr>
-<tr><td align="left" valign="top"><a href="web/admin"><code>web/admin</code></a></td><td align="right" valign="top">5</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets"><code>web/assets</code></a></td><td align="right" valign="top">0</td><td align="right" valign="top">4</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/css"><code>web/assets/css</code></a></td><td align="right" valign="top">27</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/img"><code>web/assets/img</code></a></td><td align="right" valign="top">39</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/js"><code>web/assets/js</code></a></td><td align="right" valign="top">4</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/vendor"><code>web/assets/vendor</code></a></td><td align="right" valign="top">1</td><td align="right" valign="top">1</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/vendor/fontawesome"><code>web/assets/vendor/fontawesome</code></a></td><td align="right" valign="top">1</td><td align="right" valign="top">2</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/vendor/fontawesome/css"><code>web/assets/vendor/fontawesome/css</code></a></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/assets/vendor/fontawesome/webfonts"><code>web/assets/vendor/fontawesome/webfonts</code></a></td><td align="right" valign="top">4</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/blog"><code>web/blog</code></a></td><td align="right" valign="top">5</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/core"><code>web/core</code></a></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/templates"><code>web/templates</code></a></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><a href="web/user"><code>web/user</code></a></td><td align="right" valign="top">10</td><td align="right" valign="top">0</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Каталог</th><th width="250" align="left">Файлов напря<wbr>мую</th><th width="500" align="left">Подка<wbr>талогов напря<wbr>мую</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%"><a href="."><code>.</code></a></td><td align="right" valign="top" width="25%">11</td><td align="right" valign="top" width="50%">7</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href=".github"><code>.github</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href=".github/workflows"><code>.github/<wbr>workf<wbr>lows</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="database"><code>datab<wbr>ase</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="deploy"><code>deploy</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="deploy/nginx"><code>deploy/<wbr>nginx</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="deploy/nginx/errors"><code>deploy/<wbr>nginx/<wbr>errors</code></a></td><td align="right" valign="top" width="25%">8</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs"><code>docs</code></a></td><td align="right" valign="top" width="25%">17</td><td align="right" valign="top" width="50%">2</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets"><code>docs/<wbr>assets</code></a></td><td align="right" valign="top" width="25%">8</td><td align="right" valign="top" width="50%">3</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/menu"><code>docs/<wbr>assets/<wbr>menu</code></a></td><td align="right" valign="top" width="25%">28</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/technology-logos"><code>docs/<wbr>assets/<wbr>techn<wbr>ology<wbr>-<wbr>logos</code></a></td><td align="right" valign="top" width="25%">11</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/wdsr"><code>docs/<wbr>assets/<wbr>wdsr</code></a></td><td align="right" valign="top" width="25%">9</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/licenses"><code>docs/<wbr>licen<wbr>ses</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots"><code>scree<wbr>nshot<wbr>s</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">4</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/admin"><code>scree<wbr>nshot<wbr>s/<wbr>admin</code></a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/mobile"><code>scree<wbr>nshot<wbr>s/<wbr>mobile</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">3</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/mobile/admin"><code>scree<wbr>nshot<wbr>s/<wbr>mobile/<wbr>admin</code></a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/mobile/public"><code>scree<wbr>nshot<wbr>s/<wbr>mobile/<wbr>public</code></a></td><td align="right" valign="top" width="25%">12</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/mobile/user"><code>scree<wbr>nshot<wbr>s/<wbr>mobile/<wbr>user</code></a></td><td align="right" valign="top" width="25%">11</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/public"><code>scree<wbr>nshot<wbr>s/<wbr>public</code></a></td><td align="right" valign="top" width="25%">12</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/user"><code>scree<wbr>nshot<wbr>s/<wbr>user</code></a></td><td align="right" valign="top" width="25%">11</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="tools"><code>tools</code></a></td><td align="right" valign="top" width="25%">11</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web"><code>web</code></a></td><td align="right" valign="top" width="25%">12</td><td align="right" valign="top" width="50%">6</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/admin"><code>web/<wbr>admin</code></a></td><td align="right" valign="top" width="25%">5</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets"><code>web/<wbr>assets</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">4</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/css"><code>web/<wbr>assets/<wbr>css</code></a></td><td align="right" valign="top" width="25%">27</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/img"><code>web/<wbr>assets/<wbr>img</code></a></td><td align="right" valign="top" width="25%">39</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/js"><code>web/<wbr>assets/<wbr>js</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor"><code>web/<wbr>assets/<wbr>vendor</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fontawesome"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonta<wbr>wesom<wbr>e</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">2</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fontawesome/css"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonta<wbr>wesom<wbr>e/<wbr>css</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/assets/vendor/fontawesome/webfonts"><code>web/<wbr>assets/<wbr>vendor/<wbr>fonta<wbr>wesom<wbr>e/<wbr>webfo<wbr>nts</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/blog"><code>web/<wbr>blog</code></a></td><td align="right" valign="top" width="25%">5</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/core"><code>web/<wbr>core</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/templates"><code>web/<wbr>templ<wbr>ates</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user"><code>web/<wbr>user</code></a></td><td align="right" valign="top" width="25%">10</td><td align="right" valign="top" width="50%">0</td></tr>
 </tbody></table>
 
 </details>
@@ -287,17 +287,17 @@ PHP обрабатывает страницы заметок и обращени
 <details>
 <summary><strong>🌐 Публичные страницы и выдача файлов · 10 записей</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назначение</th><th width="500" align="left">Реализация</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Главная</td><td align="left" valign="top">Описание сервиса, общие показатели и график активности по месяцам.</td><td align="left" valign="top"><a href="web/index.php"><code>web/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">О проекте</td><td align="left" valign="top">Назначение Блокнота и основные возможности.</td><td align="left" valign="top"><a href="web/about.php"><code>web/about.php</code></a></td></tr>
-<tr><td align="left" valign="top">Каталог публикаций</td><td align="left" valign="top">Статьи, поиск по материалам и переход в полный текст.</td><td align="left" valign="top"><a href="web/blog/index.php"><code>web/blog/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">Публикация</td><td align="left" valign="top">Текст статьи, теги, комментарии и сведения о вложениях.</td><td align="left" valign="top"><a href="web/blog/view.php"><code>web/blog/view.php</code></a></td></tr>
-<tr><td align="left" valign="top">Файл публикации</td><td align="left" valign="top">Выдача существующего вложения по ID с проверкой пути.</td><td align="left" valign="top"><a href="web/blog/download.php"><code>web/blog/download.php</code></a></td></tr>
-<tr><td align="left" valign="top">Выбор кабинета</td><td align="left" valign="top">Выбор роли и создание сессии.</td><td align="left" valign="top"><a href="web/login.php"><code>web/login.php</code></a></td></tr>
-<tr><td align="left" valign="top">О демоверсии</td><td align="left" valign="top">Переход к доступным демонстрационным кабинетам.</td><td align="left" valign="top"><a href="web/register.php"><code>web/register.php</code></a></td></tr>
-<tr><td align="left" valign="top">Политика данных</td><td align="left" valign="top">Описание данных демонстрации.</td><td align="left" valign="top"><a href="web/privacy.php"><code>web/privacy.php</code></a></td></tr>
-<tr><td align="left" valign="top">Условия использования</td><td align="left" valign="top">Правила доступа и использования.</td><td align="left" valign="top"><a href="web/agreement.php"><code>web/agreement.php</code></a></td></tr>
-<tr><td align="left" valign="top">Подтверждение выхода</td><td align="left" valign="top">Подтверждение и завершение сессии.</td><td align="left" valign="top"><a href="web/logout.php"><code>web/logout.php</code></a></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назна<wbr>чение</th><th width="500" align="left">Реа<wbr>лизация</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%">Главная</td><td align="left" valign="top" width="25%">Опи<wbr>сание сервиса,<wbr> общие пока<wbr>затели и график акти<wbr>вности по месяцам.</td><td align="left" valign="top" width="50%"><a href="web/index.php"><code>web/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">О проекте</td><td align="left" valign="top" width="25%">Назна<wbr>чение Бло<wbr>кнота и осно<wbr>вные возмо<wbr>жности.</td><td align="left" valign="top" width="50%"><a href="web/about.php"><code>web/<wbr>about.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Каталог публи<wbr>каций</td><td align="left" valign="top" width="25%">Статьи,<wbr> поиск по мате<wbr>риалам и переход в полный текст.</td><td align="left" valign="top" width="50%"><a href="web/blog/index.php"><code>web/<wbr>blog/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Публи<wbr>кация</td><td align="left" valign="top" width="25%">Текст статьи,<wbr> теги,<wbr> комме<wbr>нтарии и све<wbr>дения о вло<wbr>жениях.</td><td align="left" valign="top" width="50%"><a href="web/blog/view.php"><code>web/<wbr>blog/<wbr>view.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Файл публи<wbr>кации</td><td align="left" valign="top" width="25%">Выдача суще<wbr>ству<wbr>ющего вло<wbr>жения по ID с про<wbr>веркой пути.</td><td align="left" valign="top" width="50%"><a href="web/blog/download.php"><code>web/<wbr>blog/<wbr>downl<wbr>oad.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Выбор каби<wbr>нета</td><td align="left" valign="top" width="25%">Выбор роли и созда<wbr>ние сессии.</td><td align="left" valign="top" width="50%"><a href="web/login.php"><code>web/<wbr>login.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">О демо<wbr>версии</td><td align="left" valign="top" width="25%">Переход к досту<wbr>пным демо<wbr>нстра<wbr>ционным каби<wbr>нетам.</td><td align="left" valign="top" width="50%"><a href="web/register.php"><code>web/<wbr>regis<wbr>ter.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Поли<wbr>тика данных</td><td align="left" valign="top" width="25%">Опи<wbr>сание данных демо<wbr>нстра<wbr>ции.</td><td align="left" valign="top" width="50%"><a href="web/privacy.php"><code>web/<wbr>priva<wbr>cy.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Условия испо<wbr>льзо<wbr>вания</td><td align="left" valign="top" width="25%">Правила доступа и испо<wbr>льзо<wbr>вания.</td><td align="left" valign="top" width="50%"><a href="web/agreement.php"><code>web/<wbr>agree<wbr>ment.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Подтве<wbr>рждение выхода</td><td align="left" valign="top" width="25%">Подтве<wbr>рждение и заве<wbr>ршение сессии.</td><td align="left" valign="top" width="50%"><a href="web/logout.php"><code>web/<wbr>logout.<wbr>php</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -317,20 +317,20 @@ PHP обрабатывает страницы заметок и обращени
 <details>
 <summary><strong>👥 Рабочие разделы пользователя · 13 записей</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назначение</th><th width="500" align="left">Реализация</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Мои заметки</td><td align="left" valign="top">Таблица личных записей с датами, категориями и статусами.</td><td align="left" valign="top"><a href="web/user/dashboard.php"><code>web/user/dashboard.php</code></a></td></tr>
-<tr><td align="left" valign="top">Поиск и фильтры</td><td align="left" valign="top">Поиск по тексту, категория, статус, диапазон дат и серверная пагинация.</td><td align="left" valign="top"><a href="web/user/dashboard.php"><code>web/user/dashboard.php</code></a></td></tr>
-<tr><td align="left" valign="top">Избранное</td><td align="left" valign="top">Режим избранных записей с сохранением текущего поиска.</td><td align="left" valign="top"><a href="web/user/dashboard.php"><code>web/user/dashboard.php</code></a></td></tr>
-<tr><td align="left" valign="top">Карточка заметки</td><td align="left" valign="top">Описание, ответы, состояние записи и вложения.</td><td align="left" valign="top"><a href="web/user/view_question.php"><code>web/user/view_question.php</code></a></td></tr>
-<tr><td align="left" valign="top">Скачивание вложения</td><td align="left" valign="top">Чтение файла после проверки владельца записи и разрешённого каталога.</td><td align="left" valign="top"><a href="web/user/download.php"><code>web/user/download.php</code></a></td></tr>
-<tr><td align="left" valign="top">Новая заметка</td><td align="left" valign="top">Форма заголовка, текста, категории, статуса и вложений.</td><td align="left" valign="top"><a href="web/user/new_question.php"><code>web/user/new_question.php</code></a></td></tr>
-<tr><td align="left" valign="top">Редактирование заметки</td><td align="left" valign="top">Заполненная форма выбранной личной записи.</td><td align="left" valign="top"><a href="web/user/edit_question.php"><code>web/user/edit_question.php</code></a></td></tr>
-<tr><td align="left" valign="top">Уведомления</td><td align="left" valign="top">Лента объявлений и событий сайта.</td><td align="left" valign="top"><a href="web/user/notifications.php"><code>web/user/notifications.php</code></a></td></tr>
-<tr><td align="left" valign="top">Обращения</td><td align="left" valign="top">История обращений и переписка пользователя.</td><td align="left" valign="top"><a href="web/user/support.php"><code>web/user/support.php</code></a></td></tr>
-<tr><td align="left" valign="top">Форма обращения</td><td align="left" valign="top">Тема и исходное сообщение.</td><td align="left" valign="top"><a href="web/user/support.php"><code>web/user/support.php</code></a></td></tr>
-<tr><td align="left" valign="top">Ответ в обращении</td><td align="left" valign="top">Форма сообщения внутри выбранного обращения.</td><td align="left" valign="top"><a href="web/user/support.php"><code>web/user/support.php</code></a></td></tr>
-<tr><td align="left" valign="top">Навигация по кабинетам</td><td align="left" valign="top">Верхнее меню и панель выбора роли.</td><td align="left" valign="top"><a href="web/templates/header.php"><code>web/templates/header.php</code></a></td></tr>
-<tr><td align="left" valign="top">Справочники</td><td align="left" valign="top">25 ссылок на документацию языков и технологий.</td><td align="left" valign="top"><a href="web/templates/sidebar.php"><code>web/templates/sidebar.php</code></a></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назна<wbr>чение</th><th width="500" align="left">Реа<wbr>лизация</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%">Мои заметки</td><td align="left" valign="top" width="25%">Таблица личных записей с датами,<wbr> кате<wbr>гориями и ста<wbr>тусами.</td><td align="left" valign="top" width="50%"><a href="web/user/dashboard.php"><code>web/<wbr>user/<wbr>dashb<wbr>oard.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Поиск и фильтры</td><td align="left" valign="top" width="25%">Поиск по тексту,<wbr> кате<wbr>гория,<wbr> статус,<wbr> диа<wbr>пазон дат и серве<wbr>рная паги<wbr>нация.</td><td align="left" valign="top" width="50%"><a href="web/user/dashboard.php"><code>web/<wbr>user/<wbr>dashb<wbr>oard.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Избра<wbr>нное</td><td align="left" valign="top" width="25%">Режим избра<wbr>нных записей с сохра<wbr>нением теку<wbr>щего поиска.</td><td align="left" valign="top" width="50%"><a href="web/user/dashboard.php"><code>web/<wbr>user/<wbr>dashb<wbr>oard.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Карто<wbr>чка заметки</td><td align="left" valign="top" width="25%">Опи<wbr>сание,<wbr> ответы,<wbr> состо<wbr>яние записи и вло<wbr>жения.</td><td align="left" valign="top" width="50%"><a href="web/user/view_question.php"><code>web/<wbr>user/<wbr>view_<wbr>quest<wbr>ion.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Ска<wbr>чивание вло<wbr>жения</td><td align="left" valign="top" width="25%">Чтение файла после про<wbr>верки вла<wbr>дельца записи и разре<wbr>шённого ката<wbr>лога.</td><td align="left" valign="top" width="50%"><a href="web/user/download.php"><code>web/<wbr>user/<wbr>downl<wbr>oad.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Новая заметка</td><td align="left" valign="top" width="25%">Форма заго<wbr>ловка,<wbr> текста,<wbr> кате<wbr>гории,<wbr> статуса и вло<wbr>жений.</td><td align="left" valign="top" width="50%"><a href="web/user/new_question.php"><code>web/<wbr>user/<wbr>new_<wbr>quest<wbr>ion.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Реда<wbr>кти<wbr>рование заметки</td><td align="left" valign="top" width="25%">Запо<wbr>лненная форма выбра<wbr>нной личной записи.</td><td align="left" valign="top" width="50%"><a href="web/user/edit_question.php"><code>web/<wbr>user/<wbr>edit_<wbr>quest<wbr>ion.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Уве<wbr>домле<wbr>ния</td><td align="left" valign="top" width="25%">Лента объя<wbr>влений и событий сайта.</td><td align="left" valign="top" width="50%"><a href="web/user/notifications.php"><code>web/<wbr>user/<wbr>notif<wbr>icati<wbr>ons.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Обра<wbr>щения</td><td align="left" valign="top" width="25%">История обра<wbr>щений и пере<wbr>писка поль<wbr>зова<wbr>теля.</td><td align="left" valign="top" width="50%"><a href="web/user/support.php"><code>web/<wbr>user/<wbr>suppo<wbr>rt.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Форма обра<wbr>щения</td><td align="left" valign="top" width="25%">Тема и исхо<wbr>дное соо<wbr>бщение.</td><td align="left" valign="top" width="50%"><a href="web/user/support.php"><code>web/<wbr>user/<wbr>suppo<wbr>rt.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Ответ в обра<wbr>щении</td><td align="left" valign="top" width="25%">Форма соо<wbr>бщения внутри выбра<wbr>нного обра<wbr>щения.</td><td align="left" valign="top" width="50%"><a href="web/user/support.php"><code>web/<wbr>user/<wbr>suppo<wbr>rt.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Нави<wbr>гация по каби<wbr>нетам</td><td align="left" valign="top" width="25%">Верхнее меню и панель выбора роли.</td><td align="left" valign="top" width="50%"><a href="web/templates/header.php"><code>web/<wbr>templ<wbr>ates/<wbr>header.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Спра<wbr>вочники</td><td align="left" valign="top" width="25%">25 ссылок на доку<wbr>мента<wbr>цию языков и техно<wbr>логий.</td><td align="left" valign="top" width="50%"><a href="web/templates/sidebar.php"><code>web/<wbr>templ<wbr>ates/<wbr>sideb<wbr>ar.<wbr>php</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -352,20 +352,20 @@ PHP обрабатывает страницы заметок и обращени
 <details>
 <summary><strong>🔐 Административные разделы и формы · 13 записей</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назначение</th><th width="500" align="left">Реализация</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Общие показатели</td><td align="left" valign="top">Десять показателей по пользователям, заметкам, ответам и статусам.</td><td align="left" valign="top"><a href="web/admin/index.php"><code>web/admin/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">Метаданные главной</td><td align="left" valign="top">Поля заголовка, описания и ключевых слов.</td><td align="left" valign="top"><a href="web/admin/index.php"><code>web/admin/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">Значок сайта</td><td align="left" valign="top">Поле адреса favicon.</td><td align="left" valign="top"><a href="web/admin/index.php"><code>web/admin/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">Общее уведомление</td><td align="left" valign="top">Форма заголовка и текста объявления.</td><td align="left" valign="top"><a href="web/admin/index.php"><code>web/admin/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">Поля счётчиков</td><td align="left" valign="top">Поле кода аналитики; исполнение кода из базы отключено.</td><td align="left" valign="top"><a href="web/admin/index.php"><code>web/admin/index.php</code></a></td></tr>
-<tr><td align="left" valign="top">Пользователи</td><td align="left" valign="top">Реестр учётных записей и признаки их активности.</td><td align="left" valign="top"><a href="web/admin/users.php"><code>web/admin/users.php</code></a></td></tr>
-<tr><td align="left" valign="top">Добавление пользователя</td><td align="left" valign="top">Форма имени, почты и пароля.</td><td align="left" valign="top"><a href="web/admin/users.php"><code>web/admin/users.php</code></a></td></tr>
-<tr><td align="left" valign="top">Состояние учётной записи</td><td align="left" valign="top">Адреса блокировки, разблокировки и удаления пользователя.</td><td align="left" valign="top"><a href="web/admin/user_action.php"><code>web/admin/user_action.php</code></a></td></tr>
-<tr><td align="left" valign="top">Публикации</td><td align="left" valign="top">Реестр статей с датами и переходами к редактору.</td><td align="left" valign="top"><a href="web/admin/blog_list.php"><code>web/admin/blog_list.php</code></a></td></tr>
-<tr><td align="left" valign="top">Новая публикация</td><td align="left" valign="top">Заголовок, адрес, анонс, текст, теги и дата публикации.</td><td align="left" valign="top"><a href="web/admin/blog_edit.php"><code>web/admin/blog_edit.php</code></a></td></tr>
-<tr><td align="left" valign="top">Редактор публикации</td><td align="left" valign="top">Заполненная форма, обложка и файлы существующего материала.</td><td align="left" valign="top"><a href="web/admin/blog_edit.php"><code>web/admin/blog_edit.php</code></a></td></tr>
-<tr><td align="left" valign="top">Поддержка</td><td align="left" valign="top">Обзор обращений, ответов и формы удаления обращения.</td><td align="left" valign="top"><a href="web/user/support.php"><code>web/user/support.php</code></a></td></tr>
-<tr><td align="left" valign="top">Управление уведомлениями</td><td align="left" valign="top">Лента уведомлений с административными действиями.</td><td align="left" valign="top"><a href="web/user/notifications.php"><code>web/user/notifications.php</code></a></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назна<wbr>чение</th><th width="500" align="left">Реа<wbr>лизация</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%">Общие пока<wbr>затели</td><td align="left" valign="top" width="25%">Десять пока<wbr>зателей по поль<wbr>зова<wbr>телям,<wbr> заме<wbr>ткам,<wbr> ответам и ста<wbr>тусам.</td><td align="left" valign="top" width="50%"><a href="web/admin/index.php"><code>web/<wbr>admin/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Мета<wbr>данные главной</td><td align="left" valign="top" width="25%">Поля заго<wbr>ловка,<wbr> опи<wbr>сания и клю<wbr>чевых слов.</td><td align="left" valign="top" width="50%"><a href="web/admin/index.php"><code>web/<wbr>admin/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Значок сайта</td><td align="left" valign="top" width="25%">Поле адреса favic<wbr>on.</td><td align="left" valign="top" width="50%"><a href="web/admin/index.php"><code>web/<wbr>admin/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Общее уве<wbr>домле<wbr>ние</td><td align="left" valign="top" width="25%">Форма заго<wbr>ловка и текста объя<wbr>вления.</td><td align="left" valign="top" width="50%"><a href="web/admin/index.php"><code>web/<wbr>admin/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Поля счё<wbr>тчиков</td><td align="left" valign="top" width="25%">Поле кода ана<wbr>литики; испо<wbr>лнение кода из базы отклю<wbr>чено.</td><td align="left" valign="top" width="50%"><a href="web/admin/index.php"><code>web/<wbr>admin/<wbr>index.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Поль<wbr>зова<wbr>тели</td><td align="left" valign="top" width="25%">Реестр учётных записей и при<wbr>знаки их акти<wbr>вности.</td><td align="left" valign="top" width="50%"><a href="web/admin/users.php"><code>web/<wbr>admin/<wbr>users.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Доба<wbr>вление поль<wbr>зова<wbr>теля</td><td align="left" valign="top" width="25%">Форма имени,<wbr> почты и пароля.</td><td align="left" valign="top" width="50%"><a href="web/admin/users.php"><code>web/<wbr>admin/<wbr>users.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Состо<wbr>яние учётной записи</td><td align="left" valign="top" width="25%">Адреса бло<wbr>кировки,<wbr> разбло<wbr>кировки и уда<wbr>ления поль<wbr>зова<wbr>теля.</td><td align="left" valign="top" width="50%"><a href="web/admin/user_action.php"><code>web/<wbr>admin/<wbr>user_<wbr>action.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Публи<wbr>кации</td><td align="left" valign="top" width="25%">Реестр статей с датами и пере<wbr>ходами к реда<wbr>ктору.</td><td align="left" valign="top" width="50%"><a href="web/admin/blog_list.php"><code>web/<wbr>admin/<wbr>blog_<wbr>list.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Новая публи<wbr>кация</td><td align="left" valign="top" width="25%">Заго<wbr>ловок,<wbr> адрес,<wbr> анонс,<wbr> текст,<wbr> теги и дата публи<wbr>кации.</td><td align="left" valign="top" width="50%"><a href="web/admin/blog_edit.php"><code>web/<wbr>admin/<wbr>blog_<wbr>edit.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Реда<wbr>ктор публи<wbr>кации</td><td align="left" valign="top" width="25%">Запо<wbr>лненная форма,<wbr> обложка и файлы суще<wbr>ству<wbr>ющего мате<wbr>риала.</td><td align="left" valign="top" width="50%"><a href="web/admin/blog_edit.php"><code>web/<wbr>admin/<wbr>blog_<wbr>edit.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Подде<wbr>ржка</td><td align="left" valign="top" width="25%">Обзор обра<wbr>щений,<wbr> ответов и формы уда<wbr>ления обра<wbr>щения.</td><td align="left" valign="top" width="50%"><a href="web/user/support.php"><code>web/<wbr>user/<wbr>suppo<wbr>rt.<wbr>php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%">Упра<wbr>вление уве<wbr>домле<wbr>ниями</td><td align="left" valign="top" width="25%">Лента уве<wbr>домле<wbr>ний с адми<wbr>нистра<wbr>тивными дей<wbr>ствиями.</td><td align="left" valign="top" width="50%"><a href="web/user/notifications.php"><code>web/<wbr>user/<wbr>notif<wbr>icati<wbr>ons.<wbr>php</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -418,41 +418,41 @@ PHP обрабатывает страницы заметок и обращени
 <details>
 <summary><strong>🔧 Все PHP-компоненты · 34 файла</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Файл</th><th width="250" align="left">Назначение</th><th width="500" align="left">Контекст</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><a href="web/about.php"><code>web/about.php</code></a></td><td align="left" valign="top">Назначение Блокнота и основные возможности.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/admin/blog_edit.php"><code>web/admin/blog_edit.php</code></a></td><td align="left" valign="top">Заполненная форма, обложка и файлы существующего материала.</td><td align="left" valign="top">администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/admin/blog_list.php"><code>web/admin/blog_list.php</code></a></td><td align="left" valign="top">Реестр статей с датами и переходами к редактору.</td><td align="left" valign="top">администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/admin/index.php"><code>web/admin/index.php</code></a></td><td align="left" valign="top">Поле кода аналитики; исполнение кода из базы отключено.</td><td align="left" valign="top">администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/admin/user_action.php"><code>web/admin/user_action.php</code></a></td><td align="left" valign="top">Адреса блокировки, разблокировки и удаления пользователя.</td><td align="left" valign="top">администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/admin/users.php"><code>web/admin/users.php</code></a></td><td align="left" valign="top">Форма имени, почты и пароля.</td><td align="left" valign="top">администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/agreement.php"><code>web/agreement.php</code></a></td><td align="left" valign="top">Правила доступа и использования.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/blog/add_comment.php"><code>web/blog/add_comment.php</code></a></td><td align="left" valign="top">Обработчик действия; фактический HTTP-код 403.</td><td align="left" valign="top">пользователь или администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/blog/download.php"><code>web/blog/download.php</code></a></td><td align="left" valign="top">Выдача существующего вложения по ID с проверкой пути.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/blog/index.php"><code>web/blog/index.php</code></a></td><td align="left" valign="top">Статьи, поиск по материалам и переход в полный текст.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/blog/like.php"><code>web/blog/like.php</code></a></td><td align="left" valign="top">Обработчик действия; фактический HTTP-код 403.</td><td align="left" valign="top">пользователь или администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/blog/view.php"><code>web/blog/view.php</code></a></td><td align="left" valign="top">Текст статьи, теги, комментарии и сведения о вложениях.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/config.php"><code>web/config.php</code></a></td><td align="left" valign="top">Загрузка приватной конфигурации, соединение mysqli и проверка действующей сессии.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/core/functions.php"><code>web/core/functions.php</code></a></td><td align="left" valign="top">Обработка внешних ссылок и общей HTML-выдачи.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/core/portfolio.php"><code>web/core/portfolio.php</code></a></td><td align="left" valign="top">Проверки доступа, Origin/CSRF, режим демонстрации, фильтр HTML и оформление ошибок.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/core/wdsr-attribution.php"><code>web/core/wdsr-attribution.php</code></a></td><td align="left" valign="top">Уведомление правообладателя WDSR.RU.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/index.php"><code>web/index.php</code></a></td><td align="left" valign="top">Описание сервиса, общие показатели и график активности по месяцам.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/login.php"><code>web/login.php</code></a></td><td align="left" valign="top">Выбор роли и создание сессии.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/logout.php"><code>web/logout.php</code></a></td><td align="left" valign="top">Подтверждение и завершение сессии.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/privacy.php"><code>web/privacy.php</code></a></td><td align="left" valign="top">Описание данных демонстрации.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/register.php"><code>web/register.php</code></a></td><td align="left" valign="top">Переход к доступным демонстрационным кабинетам.</td><td align="left" valign="top">публичный доступ</td></tr>
-<tr><td align="left" valign="top"><a href="web/templates/footer.php"><code>web/templates/footer.php</code></a></td><td align="left" valign="top">Подвал сайта и уведомление правообладателя.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/templates/header.php"><code>web/templates/header.php</code></a></td><td align="left" valign="top">Метаданные, стили, меню и выбор кабинета.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/templates/sidebar.php"><code>web/templates/sidebar.php</code></a></td><td align="left" valign="top">Справочники языков и технологий.</td><td align="left" valign="top">внутренний компонент</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/add_answer.php"><code>web/user/add_answer.php</code></a></td><td align="left" valign="top">Обработчик действия; фактический HTTP-код 403.</td><td align="left" valign="top">пользователь или администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/dashboard.php"><code>web/user/dashboard.php</code></a></td><td align="left" valign="top">Режим избранных записей с сохранением текущего поиска.</td><td align="left" valign="top">пользователь</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/delete_file.php"><code>web/user/delete_file.php</code></a></td><td align="left" valign="top">Обработчик действия; фактический HTTP-код 403.</td><td align="left" valign="top">пользователь или администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/download.php"><code>web/user/download.php</code></a></td><td align="left" valign="top">Чтение файла после проверки владельца записи и разрешённого каталога.</td><td align="left" valign="top">пользователь</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/edit_question.php"><code>web/user/edit_question.php</code></a></td><td align="left" valign="top">Заполненная форма выбранной личной записи.</td><td align="left" valign="top">пользователь</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/favorite.php"><code>web/user/favorite.php</code></a></td><td align="left" valign="top">Обработчик действия; фактический HTTP-код 403.</td><td align="left" valign="top">пользователь или администратор</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/new_question.php"><code>web/user/new_question.php</code></a></td><td align="left" valign="top">Форма заголовка, текста, категории, статуса и вложений.</td><td align="left" valign="top">пользователь</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/notifications.php"><code>web/user/notifications.php</code></a></td><td align="left" valign="top">Лента объявлений и событий сайта.</td><td align="left" valign="top">пользователь</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/support.php"><code>web/user/support.php</code></a></td><td align="left" valign="top">Форма сообщения внутри выбранного обращения.</td><td align="left" valign="top">пользователь</td></tr>
-<tr><td align="left" valign="top"><a href="web/user/view_question.php"><code>web/user/view_question.php</code></a></td><td align="left" valign="top">Описание, ответы, состояние записи и вложения.</td><td align="left" valign="top">пользователь</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Файл</th><th width="250" align="left">Назна<wbr>чение</th><th width="500" align="left">Конт<wbr>екст</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%"><a href="web/about.php"><code>web/<wbr>about.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Назна<wbr>чение Бло<wbr>кнота и осно<wbr>вные возмо<wbr>жности.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/admin/blog_edit.php"><code>web/<wbr>admin/<wbr>blog_<wbr>edit.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Запо<wbr>лненная форма,<wbr> обложка и файлы суще<wbr>ству<wbr>ющего мате<wbr>риала.</td><td align="left" valign="top" width="50%">адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/admin/blog_list.php"><code>web/<wbr>admin/<wbr>blog_<wbr>list.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Реестр статей с датами и пере<wbr>ходами к реда<wbr>ктору.</td><td align="left" valign="top" width="50%">адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/admin/index.php"><code>web/<wbr>admin/<wbr>index.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Поле кода ана<wbr>литики; испо<wbr>лнение кода из базы отклю<wbr>чено.</td><td align="left" valign="top" width="50%">адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/admin/user_action.php"><code>web/<wbr>admin/<wbr>user_<wbr>action.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Адреса бло<wbr>кировки,<wbr> разбло<wbr>кировки и уда<wbr>ления поль<wbr>зова<wbr>теля.</td><td align="left" valign="top" width="50%">адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/admin/users.php"><code>web/<wbr>admin/<wbr>users.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Форма имени,<wbr> почты и пароля.</td><td align="left" valign="top" width="50%">адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/agreement.php"><code>web/<wbr>agree<wbr>ment.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Правила доступа и испо<wbr>льзо<wbr>вания.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/blog/add_comment.php"><code>web/<wbr>blog/<wbr>add_<wbr>comme<wbr>nt.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Обра<wbr>ботчик дей<wbr>ствия; факти<wbr>ческий HTTP-код 403.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель или адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/blog/download.php"><code>web/<wbr>blog/<wbr>downl<wbr>oad.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Выдача суще<wbr>ству<wbr>ющего вло<wbr>жения по ID с про<wbr>веркой пути.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/blog/index.php"><code>web/<wbr>blog/<wbr>index.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Статьи,<wbr> поиск по мате<wbr>риалам и переход в полный текст.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/blog/like.php"><code>web/<wbr>blog/<wbr>like.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Обра<wbr>ботчик дей<wbr>ствия; факти<wbr>ческий HTTP-код 403.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель или адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/blog/view.php"><code>web/<wbr>blog/<wbr>view.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Текст статьи,<wbr> теги,<wbr> комме<wbr>нтарии и све<wbr>дения о вло<wbr>жениях.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/config.php"><code>web/<wbr>config.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Загру<wbr>зка при<wbr>ватной конфи<wbr>гурации,<wbr> сое<wbr>динение mysqli и про<wbr>верка дей<wbr>ству<wbr>ющей сессии.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/core/functions.php"><code>web/<wbr>core/<wbr>funct<wbr>ions.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Обра<wbr>ботка внешних ссылок и общей HTML-выдачи.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/core/portfolio.php"><code>web/<wbr>core/<wbr>portf<wbr>olio.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Про<wbr>верки доступа,<wbr> Origin/<wbr>CSRF,<wbr> режим демо<wbr>нстра<wbr>ции,<wbr> фильтр HTML и офо<wbr>рмление ошибок.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/core/wdsr-attribution.php"><code>web/<wbr>core/<wbr>wdsr-<wbr>attri<wbr>butio<wbr>n.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Уве<wbr>домле<wbr>ние пра<wbr>воо<wbr>бла<wbr>дателя WDSR.<wbr>RU.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/index.php"><code>web/<wbr>index.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Опи<wbr>сание сервиса,<wbr> общие пока<wbr>затели и график акти<wbr>вности по месяцам.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/login.php"><code>web/<wbr>login.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Выбор роли и созда<wbr>ние сессии.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/logout.php"><code>web/<wbr>logout.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Подтве<wbr>рждение и заве<wbr>ршение сессии.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/privacy.php"><code>web/<wbr>priva<wbr>cy.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Опи<wbr>сание данных демо<wbr>нстра<wbr>ции.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/register.php"><code>web/<wbr>regis<wbr>ter.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Переход к досту<wbr>пным демо<wbr>нстра<wbr>ционным каби<wbr>нетам.</td><td align="left" valign="top" width="50%">публи<wbr>чный доступ</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/templates/footer.php"><code>web/<wbr>templ<wbr>ates/<wbr>footer.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Подвал сайта и уве<wbr>домле<wbr>ние пра<wbr>воо<wbr>бла<wbr>дателя.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/templates/header.php"><code>web/<wbr>templ<wbr>ates/<wbr>header.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Мета<wbr>данные,<wbr> стили,<wbr> меню и выбор каби<wbr>нета.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/templates/sidebar.php"><code>web/<wbr>templ<wbr>ates/<wbr>sideb<wbr>ar.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Спра<wbr>вочники языков и техно<wbr>логий.</td><td align="left" valign="top" width="50%">вну<wbr>тренний компо<wbr>нент</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/add_answer.php"><code>web/<wbr>user/<wbr>add_<wbr>answer.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Обра<wbr>ботчик дей<wbr>ствия; факти<wbr>ческий HTTP-код 403.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель или адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/dashboard.php"><code>web/<wbr>user/<wbr>dashb<wbr>oard.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Режим избра<wbr>нных записей с сохра<wbr>нением теку<wbr>щего поиска.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/delete_file.php"><code>web/<wbr>user/<wbr>delete_<wbr>file.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Обра<wbr>ботчик дей<wbr>ствия; факти<wbr>ческий HTTP-код 403.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель или адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/download.php"><code>web/<wbr>user/<wbr>downl<wbr>oad.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Чтение файла после про<wbr>верки вла<wbr>дельца записи и разре<wbr>шённого ката<wbr>лога.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/edit_question.php"><code>web/<wbr>user/<wbr>edit_<wbr>quest<wbr>ion.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Запо<wbr>лненная форма выбра<wbr>нной личной записи.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/favorite.php"><code>web/<wbr>user/<wbr>favor<wbr>ite.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Обра<wbr>ботчик дей<wbr>ствия; факти<wbr>ческий HTTP-код 403.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель или адми<wbr>нистра<wbr>тор</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/new_question.php"><code>web/<wbr>user/<wbr>new_<wbr>quest<wbr>ion.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Форма заго<wbr>ловка,<wbr> текста,<wbr> кате<wbr>гории,<wbr> статуса и вло<wbr>жений.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/notifications.php"><code>web/<wbr>user/<wbr>notif<wbr>icati<wbr>ons.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Лента объя<wbr>влений и событий сайта.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/support.php"><code>web/<wbr>user/<wbr>suppo<wbr>rt.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Форма соо<wbr>бщения внутри выбра<wbr>нного обра<wbr>щения.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="web/user/view_question.php"><code>web/<wbr>user/<wbr>view_<wbr>quest<wbr>ion.<wbr>php</code></a></td><td align="left" valign="top" width="25%">Опи<wbr>сание,<wbr> ответы,<wbr> состо<wbr>яние записи и вло<wbr>жения.</td><td align="left" valign="top" width="50%">поль<wbr>зова<wbr>тель</td></tr>
 </tbody></table>
 
 </details>
@@ -461,12 +461,12 @@ PHP обрабатывает страницы заметок и обращени
 <summary><strong>🕒 Запуск и расписания</strong></summary>
 
 <table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Приложение</td><td align="left" valign="top">HTTP-запросы через Nginx/PHP-FPM; локально через deploy/php-router.php.</td></tr>
-<tr><td align="left" valign="top">Демонстрационная база</td><td align="left" valign="top">Ручное восстановление database/demo.sql в отдельную MySQL-базу.</td></tr>
-<tr><td align="left" valign="top">Фоновые задания</td><td align="left" valign="top">Штатные cron и systemd-таймеры приложению не требуются.</td></tr>
-<tr><td align="left" valign="top">Проверка данных</td><td align="left" valign="top">tools/check-demo-data.php читает структуру и строки, сообщает наличие необязательных файлов.</td></tr>
-<tr><td align="left" valign="top">Общие веб-компоненты</td><td align="left" valign="top">tools/check-web-regressions.py проверяет canonical и оформление отказов без подключения к базе.</td></tr>
-<tr><td align="left" valign="top">Состав выпуска</td><td align="left" valign="top">tools/build-inventory.py, build-diagrams.py и build-release.py обновляют каталоги и контрольные суммы.</td></tr>
+<tr><td align="left" valign="top" width="33%">При<wbr>ложение</td><td align="left" valign="top" width="67%">HTTP-запросы через Nginx/<wbr>PHP-<wbr>FPM; лока<wbr>льно через deploy/<wbr>php-<wbr>router.<wbr>php.</td></tr>
+<tr><td align="left" valign="top" width="33%">Демо<wbr>нстра<wbr>ционная база</td><td align="left" valign="top" width="67%">Ручное восста<wbr>новле<wbr>ние datab<wbr>ase/<wbr>demo.<wbr>sql в отде<wbr>льную MySQL-базу.</td></tr>
+<tr><td align="left" valign="top" width="33%">Фоновые задания</td><td align="left" valign="top" width="67%">Штатные cron и syste<wbr>md-таймеры при<wbr>ложению не тре<wbr>буются.</td></tr>
+<tr><td align="left" valign="top" width="33%">Про<wbr>верка данных</td><td align="left" valign="top" width="67%">tools/<wbr>check-<wbr>demo-<wbr>data.<wbr>php читает стру<wbr>ктуру и строки,<wbr> соо<wbr>бщает наличие нео<wbr>бяза<wbr>тельных файлов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Общие веб-компо<wbr>ненты</td><td align="left" valign="top" width="67%">tools/<wbr>check-<wbr>web-<wbr>regre<wbr>ssion<wbr>s.<wbr>py про<wbr>веряет canon<wbr>ical и офо<wbr>рмление отказов без подклю<wbr>чения к базе.</td></tr>
+<tr><td align="left" valign="top" width="33%">Состав выпуска</td><td align="left" valign="top" width="67%">tools/<wbr>build-<wbr>inven<wbr>tory.<wbr>py,<wbr> build-<wbr>diagr<wbr>ams.<wbr>py и build-<wbr>relea<wbr>se.<wbr>py обно<wbr>вляют ката<wbr>логи и контро<wbr>льные суммы.</td></tr>
 </tbody></table>
 
 </details>
@@ -496,16 +496,16 @@ PHP и MySQL обслуживают заметки, публикации и об
 <table width="100%">
 <thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top">PHP</td><td align="left" valign="top">8.3.6. Страницы, сессии, mysqli, DOM и проверка доступа.</td></tr>
-<tr><td align="left" valign="top">MySQL</td><td align="left" valign="top">8.0.46. 15 таблиц; InnoDB и utf8mb4_0900_ai_ci.</td></tr>
-<tr><td align="left" valign="top">Nginx</td><td align="left" valign="top">1.30.6. FastCGI, публичный корень и серверные ошибки.</td></tr>
-<tr><td align="left" valign="top">HTML5 / CSS3</td><td align="left" valign="top">Локальные ресурсы. Разметка, адаптивные стили и формы.</td></tr>
-<tr><td align="left" valign="top">JavaScript</td><td align="left" valign="top">Локальные скрипты. Навигация и диаграмма на главной.</td></tr>
-<tr><td align="left" valign="top">Chart.js</td><td align="left" valign="top">4.5.1. Годовые показатели по месяцам.</td></tr>
-<tr><td align="left" valign="top">Font Awesome Free</td><td align="left" valign="top">6.7.2. Иконки и локальные шрифты.</td></tr>
-<tr><td align="left" valign="top">Linux</td><td align="left" valign="top">Серверная среда. Nginx и PHP-FPM.</td></tr>
-<tr><td align="left" valign="top">Git / GitHub</td><td align="left" valign="top">Исходники. История выпуска и проверки состава.</td></tr>
-<tr><td align="left" valign="top">Python</td><td align="left" valign="top">3.10+; инструменты. Каталоги, контрольные суммы и HTTP-проверка.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP</td><td align="left" valign="top" width="67%">8.3.6. Стра<wbr>ницы,<wbr> сессии,<wbr> mysqli,<wbr> DOM и про<wbr>верка доступа.</td></tr>
+<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">8.<wbr>0.<wbr>46. 15 таблиц; InnoDB и utf8m<wbr>b4_<wbr>0900_<wbr>ai_<wbr>ci.</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx</td><td align="left" valign="top" width="67%">1.<wbr>30.<wbr>6. Fast<wbr>CGI,<wbr> публи<wbr>чный корень и серве<wbr>рные ошибки.</td></tr>
+<tr><td align="left" valign="top" width="33%">HTML5 / CSS3</td><td align="left" valign="top" width="67%">Лока<wbr>льные ресурсы. Разме<wbr>тка,<wbr> ада<wbr>птивные стили и формы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Java<wbr>Script</td><td align="left" valign="top" width="67%">Лока<wbr>льные скрипты. Нави<wbr>гация и диа<wbr>грамма на главной.</td></tr>
+<tr><td align="left" valign="top" width="33%">Chart.<wbr>js</td><td align="left" valign="top" width="67%">4.5.1. Годовые пока<wbr>затели по месяцам.</td></tr>
+<tr><td align="left" valign="top" width="33%">Font Awesome Free</td><td align="left" valign="top" width="67%">6.7.2. Иконки и лока<wbr>льные шрифты.</td></tr>
+<tr><td align="left" valign="top" width="33%">Linux</td><td align="left" valign="top" width="67%">Серве<wbr>рная среда. Nginx и PHP-<wbr>FPM.</td></tr>
+<tr><td align="left" valign="top" width="33%">Git / GitHub</td><td align="left" valign="top" width="67%">Исхо<wbr>дники. История выпуска и про<wbr>верки состава.</td></tr>
+<tr><td align="left" valign="top" width="33%">Python</td><td align="left" valign="top" width="67%">3.10+<wbr>; инстру<wbr>менты. Ката<wbr>логи,<wbr> контро<wbr>льные суммы и HTTP-про<wbr>верка.</td></tr>
 </tbody></table>
 
 Для запуска достаточно PHP и MySQL. [Зависимости](docs/DEPENDENCIES.md) · [Источники и лицензии](THIRD_PARTY_NOTICES.md).
@@ -565,7 +565,7 @@ PHP и MySQL обслуживают заметки, публикации и об
 Изменения сгруппированы по выпускам. Для каждого указаны затронутые функции.
 
 <table width="100%"><thead><tr><th width="250" align="left">Дата</th><th width="250" align="left">Версия</th><th width="500" align="left">Состав выпуска</th></tr></thead><tbody>
-<tr><td align="left" valign="top">8 ноября 2026</td><td align="right" valign="top">1.0.0</td><td align="left" valign="top">Первый выпуск репозитория: веб-приложение, демонстрационная база, развёртывание и документация. Понятная русская навигация и оформленные сообщения о недоступных вложениях.</td></tr>
+<tr><td align="left" valign="top" width="25%">8 ноября 2026</td><td align="right" valign="top" width="25%">1.0.0</td><td align="left" valign="top" width="50%">Первый выпуск репо<wbr>зитория: веб-при<wbr>ложение,<wbr> демо<wbr>нстра<wbr>ционная база,<wbr> развё<wbr>рты<wbr>вание и доку<wbr>мента<wbr>ция. Поня<wbr>тная русская нави<wbr>гация и офо<wbr>рмле<wbr>нные соо<wbr>бщения о недо<wbr>ступных вло<wbr>жениях.</td></tr>
 </tbody></table>
 
 <a href="CHANGELOG.md">История выпусков</a> · <a href="RELEASE-MANIFEST.json">Контрольные суммы состава</a>.

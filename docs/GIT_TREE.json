@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "cff99c68ca6b3a85dc6307a0b90b8b3f2133b3153d1ae5ec6564533b5f297cb7",
+  "pathset_sha256": "864eb5692671b7753fb68a70cad389a0c1684e6cdba9810d667f9fc4629e7b47",
   "files": [
     ".editorconfig",
     ".gitattributes",
@@ -176,6 +176,7 @@
     "tools/refresh_repository_catalog.py",
     "tools/security_public_values.json",
     "tools/smoke.py",
+    "tools/table_layout.py",
     "web/.htaccess",
     "web/about.php",
     "web/admin/blog_edit.php",
@@ -292,7 +293,7 @@
     "web/user/support.php",
     "web/user/view_question.php"
   ],
-  "file_count": 288,
+  "file_count": 289,
   "directory_count": 35,
   "directories": [
     ".github",
@@ -439,7 +440,7 @@
     },
     {
       "path": "tools",
-      "direct_files": 10,
+      "direct_files": 11,
       "direct_subdirectories": 0
     },
     {
