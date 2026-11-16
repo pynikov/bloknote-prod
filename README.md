@@ -460,7 +460,7 @@ PHP обрабатывает страницы заметок и обращени
 <details>
 <summary><strong>🕒 Запуск и расписания</strong></summary>
 
-<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Запуск и результат</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
 <tr><td align="left" valign="top">Приложение</td><td align="left" valign="top">HTTP-запросы через Nginx/PHP-FPM; локально через deploy/php-router.php.</td></tr>
 <tr><td align="left" valign="top">Демонстрационная база</td><td align="left" valign="top">Ручное восстановление database/demo.sql в отдельную MySQL-базу.</td></tr>
 <tr><td align="left" valign="top">Фоновые задания</td><td align="left" valign="top">Штатные cron и systemd-таймеры приложению не требуются.</td></tr>
