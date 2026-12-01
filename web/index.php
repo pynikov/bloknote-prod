@@ -271,4 +271,5 @@ include __DIR__.'/templates/header.php';
 </div>
 <script src="/assets/vendor/chart.umd.min.js" defer></script>
 <script src="/assets/js/home-chart.js" defer></script>
+<script src="/assets/project-notice.js" defer></script>
 <?php include __DIR__.'/templates/footer.php';?>
